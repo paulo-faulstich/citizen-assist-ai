@@ -1,0 +1,363 @@
+{
+  "versao": 1,
+  "temas": [
+    {
+      "id": "govbr",
+      "nome": "Conta GOV.BR",
+      "subtemas": [
+        "acesso",
+        "confiabilidade",
+        "seguranca",
+        "assinatura"
+      ],
+      "relacionados": [
+        "documentos",
+        "trabalho"
+      ]
+    },
+    {
+      "id": "documentos",
+      "nome": "Documentos: CPF e CIN",
+      "subtemas": [
+        "cpf",
+        "identidade"
+      ],
+      "relacionados": [
+        "govbr",
+        "trabalho"
+      ]
+    },
+    {
+      "id": "trabalho",
+      "nome": "Trabalho e emprego",
+      "subtemas": [
+        "carteira",
+        "seguro",
+        "abono",
+        "emprego"
+      ],
+      "relacionados": [
+        "govbr",
+        "documentos"
+      ]
+    }
+  ],
+  "registros": [
+    {
+      "id": "G01",
+      "tema": "govbr",
+      "subtema": "acesso",
+      "titulo": "Criar conta GOV.BR",
+      "perguntas": [
+        "Como criar conta gov.br?",
+        "Como cadastrar conta gov.br?",
+        "Primeiro acesso ao gov.br"
+      ],
+      "palavras_chave": [
+        "criar conta",
+        "cadastrar conta",
+        "primeiro acesso"
+      ],
+      "orientacao": "Entre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.",
+      "fonte": "Criar sua conta GOV.BR",
+      "referencia": "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br",
+      "verificado_em": "2026-11-08",
+      "aviso": "Não informe CPF ou senha neste protótipo."
+    },
+    {
+      "id": "G02",
+      "tema": "govbr",
+      "subtema": "acesso",
+      "titulo": "Recuperar senha GOV.BR",
+      "perguntas": [
+        "Esqueci minha senha gov.br",
+        "Como recuperar senha da conta gov.br?",
+        "Não lembro a senha gov.br"
+      ],
+      "palavras_chave": [
+        "recuperar senha",
+        "esqueci senha",
+        "redefinir senha"
+      ],
+      "orientacao": "Na entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.",
+      "fonte": "Recuperar senha da conta gov.br",
+      "referencia": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
+      "verificado_em": "2026-11-08",
+      "aviso": "Os métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente."
+    },
+    {
+      "id": "G03",
+      "tema": "govbr",
+      "subtema": "confiabilidade",
+      "titulo": "Consultar e aumentar nível da conta",
+      "perguntas": [
+        "Quais os níveis da conta gov.br?",
+        "Como aumentar nível da conta gov.br?",
+        "Como mudar de bronze para prata ou ouro?"
+      ],
+      "palavras_chave": [
+        "nivel conta",
+        "bronze prata ouro",
+        "aumentar nivel"
+      ],
+      "orientacao": "A conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.",
+      "fonte": "Saiba mais sobre os níveis da conta gov.br",
+      "referencia": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
+      "verificado_em": "2026-11-08",
+      "aviso": "A possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade."
+    },
+    {
+      "id": "G04",
+      "tema": "govbr",
+      "subtema": "seguranca",
+      "titulo": "Ativar verificação em duas etapas",
+      "perguntas": [
+        "Como ativar verificação em duas etapas?",
+        "Como proteger minha conta gov.br com duas etapas?",
+        "Como habilitar autenticação em dois fatores gov.br?"
+      ],
+      "palavras_chave": [
+        "verificacao duas etapas",
+        "autenticacao dois fatores",
+        "ativar 2fa"
+      ],
+      "orientacao": "No aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.",
+      "fonte": "Ativar a verificação em duas etapas",
+      "referencia": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas",
+      "verificado_em": "2026-11-08",
+      "aviso": "Consulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo."
+    },
+    {
+      "id": "G05",
+      "tema": "govbr",
+      "subtema": "assinatura",
+      "titulo": "Assinar documento pelo GOV.BR",
+      "perguntas": [
+        "Como assinar documento digital pelo gov.br?",
+        "Como usar assinatura eletrônica gov.br?",
+        "Onde assinar documento online?"
+      ],
+      "palavras_chave": [
+        "assinar documento",
+        "assinatura eletronica",
+        "assinatura digital"
+      ],
+      "orientacao": "A assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.",
+      "fonte": "Assinatura Eletrônica",
+      "referencia": "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica",
+      "verificado_em": "2026-11-08",
+      "aviso": "Confirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos."
+    },
+    {
+      "id": "D01",
+      "tema": "documentos",
+      "subtema": "cpf",
+      "titulo": "Consultar situação cadastral do CPF",
+      "perguntas": [
+        "Como consultar situação cadastral do CPF?",
+        "Onde verificar situação do CPF?",
+        "Como saber se CPF está regular?"
+      ],
+      "palavras_chave": [
+        "situacao cpf",
+        "consultar cpf",
+        "cpf regular"
+      ],
+      "orientacao": "Na página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.",
+      "fonte": "Meu CPF — Receita Federal",
+      "referencia": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf",
+      "verificado_em": "2026-11-08",
+      "aviso": "Situação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente."
+    },
+    {
+      "id": "D02",
+      "tema": "documentos",
+      "subtema": "cpf",
+      "titulo": "Atualizar dados do CPF",
+      "perguntas": [
+        "Como atualizar dados do CPF?",
+        "Como corrigir cadastro do CPF?",
+        "Onde alterar endereço do CPF?"
+      ],
+      "palavras_chave": [
+        "atualizar cpf",
+        "corrigir cpf",
+        "alterar endereco cpf"
+      ],
+      "orientacao": "Consulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.",
+      "fonte": "Atualizar CPF",
+      "referencia": "https://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas",
+      "verificado_em": "2026-11-08",
+      "aviso": "Confira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente."
+    },
+    {
+      "id": "D03",
+      "tema": "documentos",
+      "subtema": "cpf",
+      "titulo": "Emitir comprovante de inscrição no CPF",
+      "perguntas": [
+        "Como emitir comprovante do CPF?",
+        "Como imprimir cartão do CPF?",
+        "Onde obter segunda via do CPF?"
+      ],
+      "palavras_chave": [
+        "comprovante cpf",
+        "cartao cpf",
+        "segunda via cpf"
+      ],
+      "orientacao": "Use o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.",
+      "fonte": "Obter Cartão de CPF",
+      "referencia": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf",
+      "verificado_em": "2026-11-08",
+      "aviso": "Preencha dados pessoais apenas no serviço oficial, nunca neste protótipo."
+    },
+    {
+      "id": "D04",
+      "tema": "documentos",
+      "subtema": "cpf",
+      "titulo": "Solicitar primeira inscrição no CPF",
+      "perguntas": [
+        "Como fazer primeira inscrição no CPF?",
+        "Como solicitar primeiro CPF?",
+        "Onde me inscrever no CPF?"
+      ],
+      "palavras_chave": [
+        "primeiro cpf",
+        "inscricao cpf",
+        "inscrever cpf"
+      ],
+      "orientacao": "Acesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.",
+      "fonte": "Inscrever Cidadão no Cadastro de Pessoas Físicas",
+      "referencia": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
+      "verificado_em": "2026-11-08",
+      "aviso": "Requisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior."
+    },
+    {
+      "id": "D05",
+      "tema": "documentos",
+      "subtema": "identidade",
+      "titulo": "Encontrar órgão emissor da CIN",
+      "perguntas": [
+        "Onde emitir Carteira de Identidade Nacional?",
+        "Como tirar nova identidade CIN?",
+        "Onde solicitar CIN?"
+      ],
+      "palavras_chave": [
+        "carteira identidade nacional",
+        "nova identidade",
+        "emitir cin"
+      ],
+      "orientacao": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para agendamento e documentação.",
+      "fonte": "Onde emitir a nova Carteira de Identidade",
+      "referencia": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
+      "verificado_em": "2026-11-08",
+      "aviso": "Este assistente não informa agenda local nem garante emissão imediata."
+    },
+    {
+      "id": "T01",
+      "tema": "trabalho",
+      "subtema": "carteira",
+      "titulo": "Acessar Carteira de Trabalho Digital",
+      "perguntas": [
+        "Como obter Carteira de Trabalho Digital?",
+        "Onde acessar CTPS digital?",
+        "Como tirar carteira de trabalho?"
+      ],
+      "palavras_chave": [
+        "carteira trabalho digital",
+        "ctps digital",
+        "obter carteira trabalho"
+      ],
+      "orientacao": "Acesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.",
+      "fonte": "Obter a Carteira de Trabalho",
+      "referencia": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
+      "verificado_em": "2026-11-08",
+      "aviso": "Dados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos."
+    },
+    {
+      "id": "T02",
+      "tema": "trabalho",
+      "subtema": "seguro",
+      "titulo": "Solicitar seguro-desemprego",
+      "perguntas": [
+        "Como solicitar seguro desemprego?",
+        "Onde pedir seguro desemprego?",
+        "Como requerer seguro desemprego?"
+      ],
+      "palavras_chave": [
+        "solicitar seguro desemprego",
+        "pedir seguro desemprego",
+        "requerer seguro desemprego"
+      ],
+      "orientacao": "Consulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.",
+      "fonte": "Solicitar o Seguro-Desemprego",
+      "referencia": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+      "verificado_em": "2026-11-08",
+      "aviso": "O assistente não decide se você tem direito ao benefício nem calcula valores."
+    },
+    {
+      "id": "T03",
+      "tema": "trabalho",
+      "subtema": "seguro",
+      "titulo": "Acompanhar pedido de seguro-desemprego",
+      "perguntas": [
+        "Como acompanhar pedido de seguro desemprego?",
+        "Onde consultar parcelas do seguro desemprego?",
+        "Como ver andamento do seguro desemprego?"
+      ],
+      "palavras_chave": [
+        "acompanhar seguro desemprego",
+        "consultar parcelas",
+        "andamento seguro"
+      ],
+      "orientacao": "A liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.",
+      "fonte": "Solicitar o Seguro-Desemprego",
+      "referencia": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+      "verificado_em": "2026-11-08",
+      "aviso": "O protótipo não acessa pedidos pessoais nem confirma pagamentos."
+    },
+    {
+      "id": "T04",
+      "tema": "trabalho",
+      "subtema": "abono",
+      "titulo": "Consultar informações do abono salarial",
+      "perguntas": [
+        "Onde consultar abono salarial?",
+        "Como consultar PIS PASEP?",
+        "Onde ver calendário do abono salarial?"
+      ],
+      "palavras_chave": [
+        "consultar abono salarial",
+        "pis pasep",
+        "calendario abono"
+      ],
+      "orientacao": "Use a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.",
+      "fonte": "Receber o Abono Salarial",
+      "referencia": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial",
+      "verificado_em": "2026-11-08",
+      "aviso": "Calendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento."
+    },
+    {
+      "id": "T05",
+      "tema": "trabalho",
+      "subtema": "emprego",
+      "titulo": "Buscar vagas no Portal Emprega Brasil",
+      "perguntas": [
+        "Como buscar vagas de emprego?",
+        "Onde procurar emprego no SINE?",
+        "Como acessar Portal Emprega Brasil?"
+      ],
+      "palavras_chave": [
+        "vagas emprego",
+        "procurar emprego",
+        "sine",
+        "emprega brasil"
+      ],
+      "orientacao": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis.",
+      "fonte": "Acessar Portal Emprega Brasil — Trabalhador",
+      "referencia": "https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador",
+      "verificado_em": "2026-11-08",
+      "aviso": "O assistente não envia currículos nem garante vagas ou contratação."
+    }
+  ]
+}

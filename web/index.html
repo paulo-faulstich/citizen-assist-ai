@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Orientações sobre serviços públicos, com fontes e limites claros. Protótipo acadêmico local.">
+  <meta name="theme-color" content="#edf6ff">
+  <title>Citizen Assist AI — orientação cidadã</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="ambient" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#b3e3fc" stop-opacity=".05"/><stop offset=".45" stop-color="#a0d9fb" stop-opacity=".65"/><stop offset=".8" stop-color="#c8edff" stop-opacity=".4"/><stop offset="1" stop-color="#7bc8f5" stop-opacity=".4"/></linearGradient>
+      <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white" stop-opacity=".8"/><stop offset=".5" stop-color="white" stop-opacity=".1"/><stop offset="1" stop-color="#e3f7ff" stop-opacity=".65"/></linearGradient>
+      <filter id="soft"><feGaussianBlur stdDeviation="1.5"/></filter>
+    </defs>
+    <path d="M1700 -220C1720 245 1030 205 1092 424S1710 641 1720 1160" stroke="url(#ribbon)" stroke-width="340" fill="none" filter="url(#soft)"/>
+    <path d="M1528 -220C1540 175 866 205 920 440S1520 675 1550 1160" stroke="url(#edge)" stroke-width="2" fill="none"/>
+  </svg>
+  <a class="skip" href="#pergunta" data-i18n="pular">Ir para a consulta</a>
+  <header class="header">
+    <a href="/" class="brand" aria-label="Citizen Assist AI, início" data-i18n-attr="aria-label:marca_aria"><img src="/favicon.svg" alt="" width="44" height="42"><span class="brand-copy"><strong>Citizen Assist AI</strong><small data-i18n="marca_sub">Orientação sobre serviços públicos digitais</small></span></a>
+    <div class="header-actions"><div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:idioma_aria"><button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" aria-label="Português">PT</button><button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button></div><button id="ajuda" class="help-button" type="button" aria-haspopup="dialog" data-i18n="ajuda">Ajuda</button></div>
+  </header>
+  <main class="page">
+    <div class="workspace" data-view="home">
+      <section id="inicio" aria-labelledby="titulo">
+        <h1 id="titulo" data-i18n="titulo">Como posso ajudar você?</h1>
+        <p class="intro-copy" data-i18n="intro">Orientações sobre conta GOV.BR, documentos e trabalho.</p>
+        <div class="shortcuts" aria-label="Orientações em destaque" data-i18n-attr="aria-label:atalhos_aria">
+          <button type="button" class="shortcut" data-id="G02" disabled><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="13" width="20" height="16" rx="3"/><path d="M10 13V8a6 6 0 0 1 12 0v5M16 20v3"/><circle cx="16" cy="19" r="1"/></svg><span data-i18n="atalho_G02">Recuperar senha GOV.BR</span></button>
+          <button type="button" class="shortcut" data-id="D03" disabled><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="19" height="26" rx="3"/><path d="M12 10h9M12 16h9M12 22h5M4 8v16"/></svg><span data-i18n="atalho_D03">Emitir comprovante do CPF</span></button>
+          <button type="button" class="shortcut" data-id="T01" disabled><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="3"/><path d="M6 7h20M6 25h20m-10-14 5 5-5 5-5-5 5-5Z"/></svg><span data-i18n="atalho_T01">Acessar Carteira de Trabalho</span></button>
+          <button type="button" class="shortcut" data-id="T04" disabled><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="21" cy="8" rx="8" ry="4"/><path d="M13 8v8M29 8v11c0 2-3 4-8 4M29 13c0 2-3 4-8 4"/><ellipse cx="11" cy="20" rx="8" ry="4"/><path d="M3 20v5c0 2 3 4 8 4s8-2 8-4v-5"/></svg><span data-i18n="atalho_T04">Consultar abono salarial</span></button>
+        </div>
+        <button id="ver-assuntos" class="browse-link" type="button" disabled><span class="browse-label" data-i18n="ver_assuntos">Ver todos os assuntos</span> <span class="browse-arrow" aria-hidden="true">→</span></button>
+      </section>
+      <section id="resultado" class="result-panel glass" aria-label="Resultado da consulta" data-i18n-attr="aria-label:resultado_aria" hidden></section>
+      <form id="formulario" novalidate>
+        <label class="sr-only" for="pergunta" data-i18n="rotulo_pergunta">Sua pergunta</label>
+        <div class="query-box">
+          <textarea id="pergunta" name="pergunta" rows="1" maxlength="1000" autocomplete="off" spellcheck="false" aria-describedby="privacidade" placeholder="Ou escreva sua dúvida…"></textarea>
+          <button id="consultar" class="submit" type="submit" disabled><span class="sr-only">Buscar orientação</span><svg viewBox="0 0 24 24" width="25" height="25" fill="none" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        <p id="privacidade" data-i18n="privacidade">Não compartilhe dados pessoais.</p>
+      </form>
+      <nav id="navegacao-assuntos" class="subject-nav" aria-label="Navegação por assunto" data-i18n-attr="aria-label:nav_aria" hidden><p id="temas-titulo">Ou navegue por assunto</p><div id="temas" class="theme-pills" aria-busy="true"></div></nav>
+      <p id="status" class="sr-only" role="status" aria-live="polite"></p>
+      <noscript><p class="no-script">Ative o JavaScript do navegador para consultar as orientações.</p></noscript>
+    </div>
+  </main>
+  <footer class="footer" data-i18n="rodape">Protótipo acadêmico · FIAP 2026.2</footer>
+  <dialog id="dialogo" class="glass" aria-labelledby="ajuda-titulo">
+    <div class="dialog-heading"><h2 id="ajuda-titulo" data-i18n="ajuda_titulo">Como usar o assistente</h2><button id="fechar-ajuda" class="close-button" type="button" aria-label="Fechar ajuda" data-i18n-attr="aria-label:fechar_ajuda">×</button></div>
+    <p data-i18n="ajuda_1">Escolha um dos atalhos ou escreva o serviço e a ação que procura, como “emitir comprovante do CPF”. Pressione Enter ou o botão de envio para buscar.</p>
+    <p data-i18n="ajuda_2">Em <strong>Ver todos os assuntos</strong>, você encontra as orientações sobre conta GOV.BR, documentos e trabalho. A marca no topo leva de volta ao início.</p>
+    <p data-i18n="ajuda_3">Se houver várias possibilidades, escolha a orientação que corresponde à sua dúvida. Se a base não tiver uma resposta, tente reformular ou navegue por assunto.</p>
+    <p data-i18n="ajuda_4">Na resposta, alterne entre <strong>Compacta</strong> e <strong>Detalhada</strong>. Abra a fonte oficial para conferir as condições atualizadas.</p>
+    <div class="notice"><h3 data-i18n="ajuda_dados_titulo">Cuide dos seus dados</h3><p data-i18n="ajuda_dados">Não informe documentos, senhas ou contatos. As perguntas não são salvas pelo aplicativo; o navegador e o sistema podem manter seus próprios registros.</p></div>
+    <p class="help-limit" data-i18n="ajuda_limite">Este protótipo acadêmico não tem vínculo com órgãos públicos. Orienta a encontrar serviços, sem consultar seus dados, confirmar pagamentos ou decidir se você tem direito a um benefício.</p>
+  </dialog>
+</body>
+</html>

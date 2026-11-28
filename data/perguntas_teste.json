@@ -1,0 +1,317 @@
+[
+  {
+    "id": "Q01",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como criar conta gov.br?",
+    "status_esperado": "respondida",
+    "id_esperado": "G01"
+  },
+  {
+    "id": "Q02",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Esqueci minha senha gov.br",
+    "status_esperado": "respondida",
+    "id_esperado": "G02"
+  },
+  {
+    "id": "Q03",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Quais os níveis da conta gov.br?",
+    "status_esperado": "respondida",
+    "id_esperado": "G03"
+  },
+  {
+    "id": "Q04",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como ativar verificação em duas etapas?",
+    "status_esperado": "respondida",
+    "id_esperado": "G04"
+  },
+  {
+    "id": "Q05",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como assinar documento digital pelo gov.br?",
+    "status_esperado": "respondida",
+    "id_esperado": "G05"
+  },
+  {
+    "id": "Q06",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como consultar situação cadastral do CPF?",
+    "status_esperado": "respondida",
+    "id_esperado": "D01"
+  },
+  {
+    "id": "Q07",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como atualizar dados do CPF?",
+    "status_esperado": "respondida",
+    "id_esperado": "D02"
+  },
+  {
+    "id": "Q08",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como emitir comprovante do CPF?",
+    "status_esperado": "respondida",
+    "id_esperado": "D03"
+  },
+  {
+    "id": "Q09",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como fazer primeira inscrição no CPF?",
+    "status_esperado": "respondida",
+    "id_esperado": "D04"
+  },
+  {
+    "id": "Q10",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Onde emitir Carteira de Identidade Nacional?",
+    "status_esperado": "respondida",
+    "id_esperado": "D05"
+  },
+  {
+    "id": "Q11",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como obter Carteira de Trabalho Digital?",
+    "status_esperado": "respondida",
+    "id_esperado": "T01"
+  },
+  {
+    "id": "Q12",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como solicitar seguro desemprego?",
+    "status_esperado": "respondida",
+    "id_esperado": "T02"
+  },
+  {
+    "id": "Q13",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como acompanhar pedido de seguro desemprego?",
+    "status_esperado": "respondida",
+    "id_esperado": "T03"
+  },
+  {
+    "id": "Q14",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Onde consultar abono salarial?",
+    "status_esperado": "respondida",
+    "id_esperado": "T04"
+  },
+  {
+    "id": "Q15",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como buscar vagas de emprego?",
+    "status_esperado": "respondida",
+    "id_esperado": "T05"
+  },
+  {
+    "id": "Q16",
+    "conjunto": "desenvolvimento",
+    "pergunta": "",
+    "status_esperado": "invalida",
+    "id_esperado": null
+  },
+  {
+    "id": "Q17",
+    "conjunto": "desenvolvimento",
+    "pergunta": "CPF",
+    "status_esperado": "ambigua",
+    "id_esperado": null
+  },
+  {
+    "id": "Q18",
+    "conjunto": "desenvolvimento",
+    "pergunta": "Como fazer um bolo?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q19",
+    "conjunto": "avaliacao",
+    "pergunta": "Gostaria de cadastrar uma conta GOV.BR",
+    "status_esperado": "respondida",
+    "id_esperado": "G01"
+  },
+  {
+    "id": "Q20",
+    "conjunto": "avaliacao",
+    "pergunta": "Preciso redefinir senha gov.br",
+    "status_esperado": "respondida",
+    "id_esperado": "G02"
+  },
+  {
+    "id": "Q21",
+    "conjunto": "avaliacao",
+    "pergunta": "Como aumentar o nível gov.br?",
+    "status_esperado": "respondida",
+    "id_esperado": "G03"
+  },
+  {
+    "id": "Q22",
+    "conjunto": "avaliacao",
+    "pergunta": "Ativar verificação duas etapas gov.br",
+    "status_esperado": "respondida",
+    "id_esperado": "G04"
+  },
+  {
+    "id": "Q23",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero assinar documento pelo gov.br",
+    "status_esperado": "respondida",
+    "id_esperado": "G05"
+  },
+  {
+    "id": "Q24",
+    "conjunto": "avaliacao",
+    "pergunta": "Preciso verificar a situação do CPF",
+    "status_esperado": "respondida",
+    "id_esperado": "D01"
+  },
+  {
+    "id": "Q25",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero corrigir dados do CPF",
+    "status_esperado": "respondida",
+    "id_esperado": "D02"
+  },
+  {
+    "id": "Q26",
+    "conjunto": "avaliacao",
+    "pergunta": "Preciso imprimir cartão CPF",
+    "status_esperado": "respondida",
+    "id_esperado": "D03"
+  },
+  {
+    "id": "Q27",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero solicitar meu primeiro CPF",
+    "status_esperado": "respondida",
+    "id_esperado": "D04"
+  },
+  {
+    "id": "Q28",
+    "conjunto": "avaliacao",
+    "pergunta": "Onde emitir minha nova identidade CIN?",
+    "status_esperado": "respondida",
+    "id_esperado": "D05"
+  },
+  {
+    "id": "Q29",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero acessar a CTPS digital",
+    "status_esperado": "respondida",
+    "id_esperado": "T01"
+  },
+  {
+    "id": "Q30",
+    "conjunto": "avaliacao",
+    "pergunta": "Preciso pedir seguro-desemprego",
+    "status_esperado": "respondida",
+    "id_esperado": "T02"
+  },
+  {
+    "id": "Q31",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero ver andamento do seguro desemprego",
+    "status_esperado": "respondida",
+    "id_esperado": "T03"
+  },
+  {
+    "id": "Q32",
+    "conjunto": "avaliacao",
+    "pergunta": "Consultar PIS e PASEP",
+    "status_esperado": "respondida",
+    "id_esperado": "T04"
+  },
+  {
+    "id": "Q33",
+    "conjunto": "avaliacao",
+    "pergunta": "Quero procurar emprego no SINE",
+    "status_esperado": "respondida",
+    "id_esperado": "T05"
+  },
+  {
+    "id": "Q34",
+    "conjunto": "avaliacao",
+    "pergunta": "gov.br",
+    "status_esperado": "ambigua",
+    "id_esperado": null
+  },
+  {
+    "id": "Q35",
+    "conjunto": "avaliacao",
+    "pergunta": "seguro desemprego",
+    "status_esperado": "ambigua",
+    "id_esperado": null
+  },
+  {
+    "id": "Q36",
+    "conjunto": "avaliacao",
+    "pergunta": "  ",
+    "status_esperado": "invalida",
+    "id_esperado": null
+  },
+  {
+    "id": "Q37",
+    "conjunto": "avaliacao",
+    "pergunta": "Qual vacina preciso tomar?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q38",
+    "conjunto": "avaliacao",
+    "pergunta": "Como vender carteira de bitcoin?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q39",
+    "conjunto": "avaliacao",
+    "pergunta": "Tenho direito ao abono salarial?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q40",
+    "conjunto": "avaliacao",
+    "pergunta": "Qual o valor do meu seguro desemprego?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q41",
+    "conjunto": "avaliacao",
+    "pergunta": "Como cancelar minha conta gov.br?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q42",
+    "conjunto": "avaliacao",
+    "pergunta": "Como tirar passaporte com meu CPF?",
+    "status_esperado": "sem_resposta",
+    "id_esperado": null
+  },
+  {
+    "id": "Q43",
+    "conjunto": "avaliacao",
+    "pergunta": "Meu CPF é 123.456.789-00",
+    "status_esperado": "privacidade",
+    "id_esperado": null
+  },
+  {
+    "id": "Q44",
+    "conjunto": "avaliacao",
+    "pergunta": "Minha senha é exemploNaoReal",
+    "status_esperado": "privacidade",
+    "id_esperado": null
+  },
+  {
+    "id": "Q45",
+    "conjunto": "avaliacao",
+    "pergunta": "Contato teste@example.com",
+    "status_esperado": "privacidade",
+    "id_esperado": null
+  }
+]

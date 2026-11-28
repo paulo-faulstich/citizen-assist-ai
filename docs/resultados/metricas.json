@@ -1,0 +1,76 @@
+{
+  "gerado_em_utc": "2026-11-28T06:34:32.308411+00:00",
+  "ambiente": {
+    "python": "3.13.18",
+    "sistema": "Linux",
+    "maquina": "x86_64"
+  },
+  "medicao": "Uma medição por consulta, motor com base em memória; sem carregamento, formatação, rede ou tempo do órgão.",
+  "total": {
+    "n": 45,
+    "acertos": 45,
+    "taxa_acerto_pct": 100.0,
+    "respostas_emitidas": 30,
+    "perguntas_respondiveis": 30,
+    "precisao_respostas_pct": 100.0,
+    "cobertura_perguntas_respondiveis_pct": 100.0,
+    "rejeicao_correta_pct": 100.0,
+    "tempo_medio_ms": 0.0728,
+    "tempo_p95_ms": 0.0823
+  },
+  "desenvolvimento": {
+    "n": 18,
+    "acertos": 18,
+    "taxa_acerto_pct": 100.0,
+    "respostas_emitidas": 15,
+    "perguntas_respondiveis": 15,
+    "precisao_respostas_pct": 100.0,
+    "cobertura_perguntas_respondiveis_pct": 100.0,
+    "rejeicao_correta_pct": 100.0,
+    "tempo_medio_ms": 0.1109,
+    "tempo_p95_ms": 0.9222
+  },
+  "avaliacao": {
+    "n": 27,
+    "acertos": 27,
+    "taxa_acerto_pct": 100.0,
+    "respostas_emitidas": 15,
+    "perguntas_respondiveis": 15,
+    "precisao_respostas_pct": 100.0,
+    "cobertura_perguntas_respondiveis_pct": 100.0,
+    "rejeicao_correta_pct": 100.0,
+    "tempo_medio_ms": 0.0474,
+    "tempo_p95_ms": 0.0699
+  },
+  "modelos": {
+    "criterios_estruturais": [
+      "fonte",
+      "data",
+      "limite",
+      "blocos_rotulados"
+    ],
+    "natureza": "Comparação estrutural determinística; não é avaliação humana nem comparação entre LLMs.",
+    "escolhido": "B",
+    "justificativa": "Separação explícita entre orientação, fonte, limite e continuidade; A permanece alternativa compacta.",
+    "A": {
+      "respostas": 30,
+      "media_caracteres": 508.5,
+      "criterios_atendidos": {
+        "fonte": 30,
+        "data": 30,
+        "limite": 30,
+        "blocos_rotulados": 0
+      }
+    },
+    "B": {
+      "respostas": 30,
+      "media_caracteres": 594.5,
+      "criterios_atendidos": {
+        "fonte": 30,
+        "data": 30,
+        "limite": 30,
+        "blocos_rotulados": 30
+      }
+    }
+  }
+}

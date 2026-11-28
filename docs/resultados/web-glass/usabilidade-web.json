@@ -1,0 +1,91 @@
+{
+  "verificado_em": "2026-11-28T06:34:43.632Z",
+  "metodo": "Roteiro automatizado em Chromium/Playwright; não é pesquisa com usuários.",
+  "participantes_humanos": 0,
+  "total": 15,
+  "concluidas": 15,
+  "viewports": [
+    {
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 720
+    }
+  ],
+  "tarefas": [
+    {
+      "tarefa": "Início: quatro atalhos, Ajuda e navegação explícita por assunto",
+      "sucesso": true
+    },
+    {
+      "tarefa": "1280×800: propósito explícito e consulta visível sem rolar a página",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Atalho G02: resposta, fonte e data",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Atalho D03: resposta, fonte e data",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Atalho T01: resposta, fonte e data",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Atalho T04: resposta, fonte e data",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Navegação hierárquica alcança as 15 orientações e retorna ao início",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Compacta e Detalhada mantêm orientação, aviso, fonte e data",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Sem resultado orienta reformulação e navegação por assunto",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Pergunta ampla oferece escolhas; entrada vazia permite tentar novamente",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Privacidade: limpa dado sintético, não ecoa e não persiste",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Ajuda abre e fecha por Escape; consulta por teclado leva foco à resposta",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Falha de conexão permite nova consulta sem guardar a pergunta",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Tela de 390px: início, resposta e assuntos sem corte horizontal",
+      "sucesso": true
+    },
+    {
+      "tarefa": "Tela de 320px: início, resposta e assuntos sem corte horizontal",
+      "sucesso": true
+    }
+  ],
+  "limites": [
+    "Sem leitor de tela ou participantes humanos.",
+    "Safari e Firefox não testados."
+  ]
+}
