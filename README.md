@@ -15,7 +15,7 @@ say, the official source and the date that source was checked. When it has no en
 
 Walkthrough of the interface, in English, recorded on the local app:
 
-https://github.com/user-attachments/assets/75d97935-2872-4b61-b65b-141ac8a43743
+https://github.com/user-attachments/assets/6a38c8da-7222-4a9e-a8ec-0c52d32b6cf6
 
 ## The problem
 
