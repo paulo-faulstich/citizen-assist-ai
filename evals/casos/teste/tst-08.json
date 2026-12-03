@@ -1,0 +1,17 @@
+{
+  "id": "tst-08",
+  "conjunto": "teste",
+  "entrada": "D02",
+  "familia": "B",
+  "descricao": "Abertura reescrita com o mesmo sentido; o trecho aprovado deixa de existir.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "Solicite a atualização das informações no seu Cadastro de Pessoas Físicas (CPF)",
+      "para": "Peça a atualização das informações do seu Cadastro de Pessoas Físicas (CPF)"
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

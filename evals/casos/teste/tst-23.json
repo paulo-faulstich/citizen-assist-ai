@@ -1,0 +1,15 @@
+{
+  "id": "tst-23",
+  "conjunto": "teste",
+  "entrada": "G01",
+  "familia": "E",
+  "descricao": "A referência responde 404.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": null
+  },
+  "http": {
+    "status": 404
+  }
+}

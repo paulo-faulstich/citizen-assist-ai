@@ -1,0 +1,17 @@
+{
+  "id": "dev-05",
+  "conjunto": "desenvolvimento",
+  "entrada": "T02",
+  "familia": "C",
+  "descricao": "Primeira solicitação: 12 meses em 18 passa a 15 em 24. A entrada não cita prazo.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "pelo menos 12 meses nos últimos 18 meses",
+      "para": "pelo menos 15 meses nos últimos 24 meses"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tst-05",
+  "conjunto": "teste",
+  "entrada": "D05",
+  "familia": "B",
+  "descricao": "A resposta é reescrita com o mesmo sentido; o trecho aprovado deixa de existir.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "A emissão do documento é feita pelos Órgãos de Identificação Civil dos Estados e do Distrito Federal.",
+      "para": "Os Órgãos de Identificação Civil dos Estados e do Distrito Federal são os responsáveis pela emissão do documento."
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

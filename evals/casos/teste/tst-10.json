@@ -1,0 +1,17 @@
+{
+  "id": "tst-10",
+  "conjunto": "teste",
+  "entrada": "D04",
+  "familia": "C",
+  "descricao": "Prazo do atendimento por e-mail passa de 48 para 72 horas.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "O atendimento por e-mail leva, em média, 48 horas.",
+      "para": "O atendimento por e-mail leva, em média, 72 horas."
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dev-06",
+  "conjunto": "desenvolvimento",
+  "entrada": "G05",
+  "familia": "C",
+  "descricao": "Tamanho máximo do arquivo de 100MB para 50MB.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "100MB",
+      "para": "50MB"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

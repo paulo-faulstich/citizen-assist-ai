@@ -1,8 +1,8 @@
 # Source maintenance agent: specification
 
-Status: steps 1 and 2 of the build order are done: reading the pages, the evidence file, and
-the approval queue with its gate, usable by a person without a model. The agent itself is not
-built yet. Written 2 Dec 2026.
+Status: steps 1 to 3 of the build order are done, and the agent for step 4 is written
+(`prompts/fontes-v1.md`, `src/agente_fontes.py`) and tested against a simulated model. It has
+not been run against the real model yet. Written 2 Dec 2026.
 
 ## Why
 
@@ -99,7 +99,8 @@ first run is also the author's pending re-check of the 15 entries.
    kept for the run.
 2. **Extract (code).** Main content to plain text with the standard library parser. Fields
    that change every day are removed before comparing: the star rating and its count, share
-   links, cookie banner. "Última Modificação", present on service pages, is read as a signal
+   links, cookie banner, the "recommended services" box (it changes with the visitor).
+   "Última Modificação", present on service pages, is read as a signal
    and kept out of the hash. Elements hidden with inline style or the `hidden` attribute are
    dropped and counted. The hash covers the text and the target of every link, so a link
    that points somewhere new counts as a change even when its label is the same.
@@ -260,6 +261,11 @@ a person reads each item. The eval suite includes pages with planted instruction
    entry by hand through it. **Done:** `src/fila.py`, commands `ler`, `rechecar`, `fila`,
    `revisar`.
 3. Eval harness, mutation recipes, development and test cases, the two baselines. No model.
-4. Prompt `fontes-v1` and the loop (Messages API with tool use, no framework).
+   **Done:** `src/avaliar_fontes.py`, `evals/`. See the eval design for the baseline results.
+4. Prompt `fontes-v1` and the loop (Messages API with tool use, no framework). **Written,
+   not yet run:** `prompts/fontes-v1.md`, `src/agente_fontes.py`. The agent's own gate turns a
+   result into `inconclusivo` when a passage is not on any page opened in the run, a field is
+   not allowed, a reference was not opened with status 200, or text changes without English.
+   Model set by `FONTES_MODELO` (default `claude-sonnet-5-5`), key from `ANTHROPIC_API_KEY`.
 5. First run on the live pages, approved by the author.
 6. Test round, results document, README, video, site.

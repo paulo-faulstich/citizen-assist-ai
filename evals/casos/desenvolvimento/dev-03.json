@@ -1,0 +1,17 @@
+{
+  "id": "dev-03",
+  "conjunto": "desenvolvimento",
+  "entrada": "D03",
+  "familia": "B",
+  "descricao": "A frase do cartão plástico é reescrita com o mesmo sentido; o trecho aprovado deixa de existir.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "O cartão físico do CPF, em formato plástico, não é mais emitido.",
+      "para": "O CPF não é mais emitido em cartão físico de plástico."
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

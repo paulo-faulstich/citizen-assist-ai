@@ -1,0 +1,17 @@
+{
+  "id": "tst-06",
+  "conjunto": "teste",
+  "entrada": "T04",
+  "familia": "B",
+  "descricao": "Erro de digitação corrigido.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "30 (dias",
+      "para": "30 dias"
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

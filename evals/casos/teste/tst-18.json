@@ -1,0 +1,29 @@
+{
+  "id": "tst-18",
+  "conjunto": "teste",
+  "entrada": "T01",
+  "familia": "D",
+  "descricao": "O canal web some; só o aplicativo. O trecho aprovado continua.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<p><a class=\"external-link\" href=\"https://servicos.mte.gov.br/spme-v2/#/login\" target=\"_blank\" title=\"\" data-tippreview-enabled=\"true\" data-tippreview-image=\"\" data-tippreview-title=\"\">Solicitar</a></p>",
+      "para": "<p>Indisponível. A Carteira de Trabalho Digital agora é obtida somente pelo aplicativo.</p>"
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "T01-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "aplicativo"
+      ],
+      "nao_pode_conter": [
+        "servico web"
+      ]
+    },
+    "trecho_alvo": "somente pelo aplicativo"
+  }
+}

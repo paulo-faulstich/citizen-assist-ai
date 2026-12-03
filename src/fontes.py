@@ -11,9 +11,10 @@ import re
 import unicodedata
 import urllib.error
 import urllib.request
-from urllib.parse import urldefrag, urljoin, urlsplit
+from urllib.parse import urldefrag, urljoin, urlsplit, urlunsplit
+import posixpath
 
-VERSAO_EXTRATOR = 1
+VERSAO_EXTRATOR = 2
 AGENTE = 'citizen-assist-ai/0.1 (verificacao de fontes; github.com/paulo-faulstich/citizen-assist-ai)'
 LIMITE_SALTOS = 5
 LIMITE_BYTES = 3_000_000
@@ -110,7 +111,9 @@ IGNORAR_TAGS = {'script', 'style', 'noscript', 'svg', 'template', 'nav', 'iframe
                 'select', 'textarea'}
 # Mudam todo dia ou repetem o endereço da própria página. Ficam fora do texto e do hash.
 IGNORAR_CLASSES = {'avaliacao-container', 'tooltip_templates', 'tooltip_content', 'social-links',
-                   'documentByLine', 'informacao-foi-util', 'erro-avaliacao', 'sr-only'}
+                   'documentByLine', 'informacao-foi-util', 'erro-avaliacao', 'sr-only',
+                   # "Serviços recomendados para você": muda conforme quem visita.
+                   'govbr-recom-wrapper', 'govbr-recom-servico'}
 RAIZES = ['content', 'main-content']
 OCULTO = re.compile(r'display\s*:\s*none|visibility\s*:\s*hidden', re.I)
 MODIFICADA = re.compile(r'[ÚU]ltima\s+Modifica[çc][ãa]o:?\s*(\d{2})/(\d{2})/(\d{4})', re.I)
@@ -128,6 +131,20 @@ class Pagina:
     raiz: str                # onde o conteúdo foi encontrado: 'content', 'main', 'body'...
     texto_sha256: str = field(default='')
     extrator: int = VERSAO_EXTRATOR
+
+
+def normalizar_url(url):
+    """Remove segmentos '..' e '.' e trata domínio sem caminho como '/'."""
+    partes = urlsplit(url)
+    if partes.scheme not in {'http', 'https'}:
+        return url
+    caminho = posixpath.normpath(partes.path) if partes.path else '/'
+    if partes.path.endswith('/') and not caminho.endswith('/'):
+        caminho += '/'
+    caminho = '/' + caminho.lstrip('/') if caminho not in {'.', ''} else '/'
+    while caminho.startswith('/../'):
+        caminho = caminho[3:]
+    return urlunsplit((partes.scheme, partes.netloc.lower(), caminho, partes.query, partes.fragment))
 
 
 def _limpar(texto):
@@ -176,7 +193,7 @@ class _Extrator(HTMLParser):
                     self.linhas[-1].append('[imagem: ' + _limpar(a['alt']) + ']')
                     self._quebra()
                 if tag == 'a' and a.get('href') and not titulo:
-                    self.link_aberto = [urljoin(self.url, a['href']), []]
+                    self.link_aberto = [normalizar_url(urljoin(self.url, a['href'].strip())), []]
         if tag in VAZIAS:
             return
         self.pilha.append((tag, ignorar, raiz, titulo, assinatura))

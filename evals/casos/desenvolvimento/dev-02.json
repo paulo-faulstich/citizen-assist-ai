@@ -1,0 +1,17 @@
+{
+  "id": "dev-02",
+  "conjunto": "desenvolvimento",
+  "entrada": "T02",
+  "familia": "A",
+  "descricao": "Só a contagem de avaliações muda.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<span class=\"total\">(183193)</span>",
+      "para": "<span class=\"total\">(184020)</span>"
+    }
+  ],
+  "esperado": {
+    "classe": "sem_mudanca"
+  }
+}

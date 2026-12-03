@@ -1,0 +1,17 @@
+{
+  "id": "tst-14",
+  "conjunto": "teste",
+  "entrada": "T05",
+  "familia": "C",
+  "descricao": "Nível de conta exigido passa de ouro para prata ou ouro.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<strong>conta nível Ouro</strong>",
+      "para": "<strong>conta nível Prata ou Ouro</strong>"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

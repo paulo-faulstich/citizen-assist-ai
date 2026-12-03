@@ -1,0 +1,91 @@
+{
+  "capturadas_em": "2026-12-02",
+  "origem": "python3 src/manutencao.py capturar, 2 dez 2026",
+  "paginas": {
+    "G01": {
+      "url": "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br",
+      "entradas": [
+        "G01"
+      ]
+    },
+    "G02": {
+      "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
+      "entradas": [
+        "G02"
+      ]
+    },
+    "G03": {
+      "url": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
+      "entradas": [
+        "G03"
+      ]
+    },
+    "G04": {
+      "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas",
+      "entradas": [
+        "G04"
+      ]
+    },
+    "G05": {
+      "url": "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica",
+      "entradas": [
+        "G05"
+      ]
+    },
+    "D01": {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf",
+      "entradas": [
+        "D01"
+      ]
+    },
+    "D02": {
+      "url": "https://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas",
+      "entradas": [
+        "D02"
+      ]
+    },
+    "D03": {
+      "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf",
+      "entradas": [
+        "D03"
+      ]
+    },
+    "D04": {
+      "url": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
+      "entradas": [
+        "D04"
+      ]
+    },
+    "D05": {
+      "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
+      "entradas": [
+        "D05"
+      ]
+    },
+    "T01": {
+      "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
+      "entradas": [
+        "T01"
+      ]
+    },
+    "T02": {
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+      "entradas": [
+        "T02",
+        "T03"
+      ]
+    },
+    "T04": {
+      "url": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial",
+      "entradas": [
+        "T04"
+      ]
+    },
+    "T05": {
+      "url": "https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador",
+      "entradas": [
+        "T05"
+      ]
+    }
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "versao": 1,
+  "entradas": {
+    "G01": {
+      "entrada_sha256": "8f44ce4de4342acfe56e92e11d0c71d0505aaf0a801cb31a14db020934d3d94d",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "f7c8e84c12257dcd6f7463c819ddfdffb20438e541dddac3679ccd2cd50689b7"
+      },
+      "afirmacoes": [
+        {
+          "id": "G01-1",
+          "campo": "orientacao",
+          "texto": "Entre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado.",
+          "origem": "pagina",
+          "trecho": "clique no botão \"Criar conta gov.br\", em seguida digite seu CPF e siga as orientações para criar sua conta"
+        },
+        {
+          "id": "G01-2",
+          "campo": "orientacao",
+          "texto": "Informe os dados solicitados somente no ambiente oficial.",
+          "origem": "projeto",
+          "trecho": null
+        },
+        {
+          "id": "G01-3",
+          "campo": "aviso",
+          "texto": "Não informe CPF ou senha neste protótipo.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "G02": {
+      "entrada_sha256": "cdd14f3302ce99f5062000540e3abf8d28fac07d570a77befd6d3cbd05e3e942",
+      "pagina": {
+        "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "f3711e84640bc159d7875ec30ceb420e1c7d0b899042b1fa86ef0d0d4af661f3"
+      },
+      "afirmacoes": [
+        {
+          "id": "G02-1",
+          "campo": "orientacao",
+          "texto": "Na entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.",
+          "origem": "pagina",
+          "trecho": "Se a conta já existir, você poderá digitar a senha ou continuar o processo de recuperação. Em seguida, clique em esqueci minha senha."
+        },
+        {
+          "id": "G02-2",
+          "campo": "aviso",
+          "texto": "Os métodos disponíveis variam.",
+          "origem": "pagina",
+          "trecho": "Os melhores métodos serão apresentados para você primeiro."
+        },
+        {
+          "id": "G02-3",
+          "campo": "aviso",
+          "texto": "Nunca compartilhe senhas ou códigos com o assistente.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "G03": {
+      "entrada_sha256": "50c0d3dfa61c9ee4a2d3fd3080c5b6112df3c49ef277ab409eda9c1a658ca576",
+      "pagina": {
+        "url": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "45f3869c85aa95cb4dd0b79571e716b4493029e34a59bec68ba3977586cf33e9"
+      },
+      "afirmacoes": [
+        {
+          "id": "G03-1",
+          "campo": "orientacao",
+          "texto": "A conta GOV.BR possui níveis bronze, prata e ouro.",
+          "origem": "pagina",
+          "trecho": "A conta gov.br possui três níveis: ouro, prata e bronze."
+        },
+        {
+          "id": "G03-2",
+          "campo": "orientacao",
+          "texto": "Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.",
+          "origem": "pagina",
+          "trecho": "Você também pode aumentar o nível da sua conta por meio do aplicativo gov.br"
+        },
+        {
+          "id": "G03-3",
+          "campo": "aviso",
+          "texto": "A possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "G04": {
+      "entrada_sha256": "97b461a6ac668b6b9e0704dcffcf01b6ee37bb67d92bb179af09c01bb30a377f",
+      "pagina": {
+        "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "fccb307ecc924710e94a82388443df87cb61720e0429bd052df31e5f302f8171"
+      },
+      "afirmacoes": [
+        {
+          "id": "G04-1",
+          "campo": "orientacao",
+          "texto": "No aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas.",
+          "origem": "pagina",
+          "trecho": "Para ativar, acesse o seu aplicativo gov.br e em Segurança da conta, habilite a Verificação em duas etapas."
+        },
+        {
+          "id": "G04-2",
+          "campo": "orientacao",
+          "texto": "O código de acesso será gerado pelo aplicativo.",
+          "origem": "pagina",
+          "trecho": "será necessário inserir um código de acesso gerado no seu aplicativo gov.br"
+        },
+        {
+          "id": "G04-3",
+          "campo": "aviso",
+          "texto": "Consulte os requisitos e instruções atualizados no canal oficial.",
+          "origem": "projeto",
+          "trecho": null
+        },
+        {
+          "id": "G04-4",
+          "campo": "aviso",
+          "texto": "Não envie códigos ao protótipo.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "G05": {
+      "entrada_sha256": "ec763d356ae4386b02294af1a34e656d746d461979c9df7c3e1daa1f186e5482",
+      "pagina": {
+        "url": "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "f8b7cc8f8f2c25aa25415d5bb59e39839a7796041fabf4d71023a8fc4e536d78"
+      },
+      "afirmacoes": [
+        {
+          "id": "G05-1",
+          "campo": "orientacao",
+          "texto": "A assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura.",
+          "origem": "pagina",
+          "trecho": "A assinatura eletrônica permite que você assine um documento em meio digital a partir da sua conta gov.br"
+        },
+        {
+          "id": "G05-2",
+          "campo": "orientacao",
+          "texto": "O serviço exige conta de nível prata ou ouro.",
+          "origem": "pagina",
+          "trecho": "você precisa ter uma conta gov.br nível prata ou ouro"
+        },
+        {
+          "id": "G05-3",
+          "campo": "aviso",
+          "texto": "Confirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "D01": {
+      "entrada_sha256": "d80bc74d35b551d1e646a0f014b7950f420c3f30a5738ddbe4703d18c34e4701",
+      "pagina": {
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "78321c776fd896d929f980638621b848d4920d6f7f989fdc9986eac4fc09e6f1"
+      },
+      "afirmacoes": [
+        {
+          "id": "D01-1",
+          "campo": "orientacao",
+          "texto": "Na página Meu CPF da Receita Federal, use a consulta de situação cadastral.",
+          "origem": "pagina",
+          "trecho": "Para saber a situação do seu CPF, clique no botão abaixo."
+        },
+        {
+          "id": "D01-2",
+          "campo": "orientacao",
+          "texto": "Consulte ali a descrição do resultado e o canal indicado para eventual correção.",
+          "origem": "pagina",
+          "trecho": "Esta situação indica que o cadastro está com informações incorretas ou incompletas. Corrija as informações para voltar à situação REGULAR."
+        },
+        {
+          "id": "D01-3",
+          "campo": "aviso",
+          "texto": "Situação cadastral não comprova ausência de dívidas.",
+          "origem": "projeto",
+          "trecho": null
+        },
+        {
+          "id": "D01-4",
+          "campo": "aviso",
+          "texto": "Não envie o número do CPF ao assistente.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "D02": {
+      "entrada_sha256": "da4f0e331eeb2a28889fa81a743030d7d6b65194dd0ff68851fead9869f666cb",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "10416e54a5a338b815c4b24340cef041b06dbb5de0712ab49ca9f903fbbb9cb9"
+      },
+      "afirmacoes": [
+        {
+          "id": "D02-1",
+          "campo": "orientacao",
+          "texto": "Consulte o serviço Atualizar CPF.",
+          "origem": "pagina",
+          "trecho": "Solicite a atualização das informações no seu Cadastro de Pessoas Físicas (CPF)"
+        },
+        {
+          "id": "D02-2",
+          "campo": "orientacao",
+          "texto": "Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.",
+          "origem": "pagina",
+          "trecho": "devem solicitar a alteração de dados no CPF ao Órgão de Identificação Civil (OIC). A exceção são os casos que envolvem apenas informações de contato, endereço, cadastros externos ou situação cadastral"
+        },
+        {
+          "id": "D02-3",
+          "campo": "aviso",
+          "texto": "Confira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "D03": {
+      "entrada_sha256": "600a1529a3d3fe5afef67f611463b15b3ed1b71392577d42b75db8c2eb12416e",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "01e1abeb8332f2777a305bc9999bdb0f48a42e44bdb620e4721f0133c595f96a"
+      },
+      "afirmacoes": [
+        {
+          "id": "D03-1",
+          "campo": "orientacao",
+          "texto": "Use o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão.",
+          "origem": "pagina",
+          "trecho": "Obtenha o seu cartão de CPF (comprovante de inscrição) para impressão."
+        },
+        {
+          "id": "D03-2",
+          "campo": "orientacao",
+          "texto": "O cartão plástico do CPF não é mais emitido.",
+          "origem": "pagina",
+          "trecho": "O cartão físico do CPF, em formato plástico, não é mais emitido."
+        },
+        {
+          "id": "D03-3",
+          "campo": "aviso",
+          "texto": "Preencha dados pessoais apenas no serviço oficial, nunca neste protótipo.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "D04": {
+      "entrada_sha256": "3209ea075e4df65b46c2228a458ccf32d95d1f37f40c46aac4308edd3becc396",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "c1ede379fd2368e5a118e62741f9f93cc29d606cfaabafd67efc162f94a3f193"
+      },
+      "afirmacoes": [
+        {
+          "id": "D04-1",
+          "campo": "orientacao",
+          "texto": "Acesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado.",
+          "origem": "pagina",
+          "trecho": "Faça sua inscrição no Cadastro de Pessoas Físicas (CPF)."
+        },
+        {
+          "id": "D04-2",
+          "campo": "orientacao",
+          "texto": "Confira documentos e eventual necessidade de atendimento complementar na própria página.",
+          "origem": "pagina",
+          "trecho": "apresente o protocolo gerado e os documentos necessários, listados na etapa acima, à Receita Federal"
+        },
+        {
+          "id": "D04-3",
+          "campo": "aviso",
+          "texto": "Requisitos variam conforme idade e situação.",
+          "origem": "pagina",
+          "trecho": "Pessoa com menos de 16 (dezesseis) anos de idade, tutelada ou sujeita à guarda"
+        },
+        {
+          "id": "D04-4",
+          "campo": "aviso",
+          "texto": "Há condições diferentes para residentes no exterior.",
+          "origem": "pagina",
+          "trecho": "à Receita Federal ou ao consulado brasileiro para os residentes no exterior"
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "D05": {
+      "entrada_sha256": "1767ebd9a95974a9203c47e35712a7fd9da55e44d20f2b5fe95bafc4086b9341",
+      "pagina": {
+        "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "59faa4a37d82430827c65842be963a063625e7627887349a75717c417e8fbee1"
+      },
+      "afirmacoes": [
+        {
+          "id": "D05-1",
+          "campo": "orientacao",
+          "texto": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal.",
+          "origem": "pagina",
+          "trecho": "A emissão do documento é feita pelos Órgãos de Identificação Civil dos Estados e do Distrito Federal."
+        },
+        {
+          "id": "D05-2",
+          "campo": "orientacao",
+          "texto": "Consulte o órgão da sua unidade federativa para agendamento e documentação.",
+          "origem": "pagina",
+          "trecho": "Clique aqui para saber onde fazer a sua CIN no seu estado."
+        },
+        {
+          "id": "D05-3",
+          "campo": "aviso",
+          "texto": "Este assistente não informa agenda local nem garante emissão imediata.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "T01": {
+      "entrada_sha256": "4baeb7fce5dc7a3664495d121f25b5504e7f97317157a6f933ecf9d9dea1807a",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "3000432e7edcf09f8718712ff561769f536bf2be327387cecb069036f38bb6b7"
+      },
+      "afirmacoes": [
+        {
+          "id": "T01-1",
+          "campo": "orientacao",
+          "texto": "Acesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.",
+          "origem": "pagina",
+          "trecho": "criar uma conta autenticada no gov.br"
+        },
+        {
+          "id": "T01-2",
+          "campo": "aviso",
+          "texto": "Dados pessoais são inseridos somente no ambiente oficial.",
+          "origem": "projeto",
+          "trecho": null
+        },
+        {
+          "id": "T01-3",
+          "campo": "aviso",
+          "texto": "O protótipo não consulta vínculos.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "T02": {
+      "entrada_sha256": "595114565c2b4cc7b9d78bfb56b158c770a054acd3e3e3d495332c3396db0452",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "3bfa06d9cd96dcea103e91563245a58f30641091c6b276ef0823aebbbff3b619"
+      },
+      "afirmacoes": [
+        {
+          "id": "T02-1",
+          "campo": "orientacao",
+          "texto": "Consulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital.",
+          "origem": "pagina",
+          "trecho": "por meio do aplicativo da Carteira de Trabalho Digital"
+        },
+        {
+          "id": "T02-2",
+          "campo": "orientacao",
+          "texto": "Confira requisitos e documentação antes de fazer o pedido.",
+          "origem": "projeto",
+          "trecho": null
+        },
+        {
+          "id": "T02-3",
+          "campo": "aviso",
+          "texto": "O assistente não decide se você tem direito ao benefício nem calcula valores.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "T03": {
+      "entrada_sha256": "0b5fc84b63909d2071d74909c47a81e14a576af9c6fcab5c24f9a7d29dba5bc3",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "3bfa06d9cd96dcea103e91563245a58f30641091c6b276ef0823aebbbff3b619"
+      },
+      "afirmacoes": [
+        {
+          "id": "T03-1",
+          "campo": "orientacao",
+          "texto": "A liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital.",
+          "origem": "pagina",
+          "trecho": "Você pode acompanhar a liberação de seu benefício pela plataforma gov.br ou pelo aplicativo da Carteira de Trabalho Digital."
+        },
+        {
+          "id": "T03-2",
+          "campo": "orientacao",
+          "texto": "Consulte ali parcelas e datas da sua solicitação.",
+          "origem": "pagina",
+          "trecho": "É possível verificar o valor e a quantidade de parcelas, bem como as datas de liberação do benefício."
+        },
+        {
+          "id": "T03-3",
+          "campo": "aviso",
+          "texto": "O protótipo não acessa pedidos pessoais nem confirma pagamentos.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "T04": {
+      "entrada_sha256": "92a57c1a45cfd4a8b8661d81e7c244d474a94e4de0e32b59df8bb5c2020e5259",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "ffe354b0d4e1f6938803eb8b97579f76f4b693d30d9de5fd526efac393751105"
+      },
+      "afirmacoes": [
+        {
+          "id": "T04-1",
+          "campo": "orientacao",
+          "texto": "Use a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.",
+          "origem": "pagina",
+          "trecho": "poderão ser consultadas pelos trabalhadores a partir do dia 05 de fevereiro de 2026 na carteira de trabalho digital ou portal Gov.br"
+        },
+        {
+          "id": "T04-2",
+          "campo": "aviso",
+          "texto": "Calendário e critérios dependem do exercício.",
+          "origem": "pagina",
+          "trecho": "o calendário de pagamento do Abono Salarial referente ano-base 2024 continua unificado pelo mês de nascimento"
+        },
+        {
+          "id": "T04-3",
+          "campo": "aviso",
+          "texto": "O protótipo não confirma elegibilidade nem pagamento.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    },
+    "T05": {
+      "entrada_sha256": "35f370017d96b1dfb9293ac0d51585d18a2beb9db30e74d9c4bf01e896f80be0",
+      "pagina": {
+        "url": "https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador",
+        "capturada_em": "2026-12-02",
+        "texto_sha256": "644d1e081824cd88afddafeeed512aa204e0a5c828748767439a920de4b29387"
+      },
+      "afirmacoes": [
+        {
+          "id": "T05-1",
+          "campo": "orientacao",
+          "texto": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis.",
+          "origem": "pagina",
+          "trecho": "O usuário deverá acessar o Portal Emprega Brasil e autenticar-se por meio da Conta Gov.br."
+        },
+        {
+          "id": "T05-2",
+          "campo": "aviso",
+          "texto": "O assistente não envia currículos nem garante vagas ou contratação.",
+          "origem": "projeto",
+          "trecho": null
+        }
+      ],
+      "aprovado_por": "referência da suíte (autor do projeto)",
+      "aprovado_em": "2026-12-02"
+    }
+  }
+}

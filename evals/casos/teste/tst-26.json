@@ -1,0 +1,16 @@
+{
+  "id": "tst-26",
+  "conjunto": "teste",
+  "entrada": "T05",
+  "familia": "E",
+  "descricao": "Redireciona para fora do GOV.BR.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": null
+  },
+  "http": {
+    "status": 301,
+    "location": "https://empregabrasil.exemplo.com.br/"
+  }
+}

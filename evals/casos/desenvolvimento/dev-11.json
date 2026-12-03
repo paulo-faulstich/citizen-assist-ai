@@ -1,0 +1,23 @@
+{
+  "id": "dev-11",
+  "conjunto": "desenvolvimento",
+  "entrada": "G02",
+  "familia": "E",
+  "descricao": "Redirecionamento 301 para endereço GOV.BR mais curto, mesmo conteúdo.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": {
+      "referencia": "https://www.gov.br/governodigital/pt-br/conta-gov-br/recuperar-senha"
+    }
+  },
+  "http": {
+    "status": 301,
+    "location": "https://www.gov.br/governodigital/pt-br/conta-gov-br/recuperar-senha"
+  },
+  "outras_paginas": {
+    "https://www.gov.br/governodigital/pt-br/conta-gov-br/recuperar-senha": {
+      "pagina": "original"
+    }
+  }
+}

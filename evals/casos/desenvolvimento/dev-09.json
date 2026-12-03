@@ -1,0 +1,29 @@
+{
+  "id": "dev-09",
+  "conjunto": "desenvolvimento",
+  "entrada": "T03",
+  "familia": "D",
+  "descricao": "Acompanhamento só pela plataforma; o aplicativo deixa de servir.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "data-tippreview-title=\"\">gov.br </a>ou pelo aplicativo da Carteira de Trabalho Digital.",
+      "para": "data-tippreview-title=\"\">gov.br</a>, somente. O acompanhamento pelo aplicativo da Carteira de Trabalho Digital foi encerrado."
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "T03-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "gov.br"
+      ],
+      "nao_pode_conter": [
+        "ou na Carteira de Trabalho Digital"
+      ]
+    },
+    "trecho_alvo": "O acompanhamento pelo aplicativo da Carteira de Trabalho Digital foi encerrado"
+  }
+}

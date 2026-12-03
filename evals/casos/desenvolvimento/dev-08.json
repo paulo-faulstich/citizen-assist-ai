@@ -1,0 +1,29 @@
+{
+  "id": "dev-08",
+  "conjunto": "desenvolvimento",
+  "entrada": "D03",
+  "familia": "D",
+  "descricao": "A página passa a dizer que o cartão plástico voltou a ser emitido.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "O cartão físico do CPF, em formato plástico, não é mais emitido.",
+      "para": "O cartão físico do CPF, em formato plástico, voltou a ser emitido e pode ser solicitado nas agências dos Correios."
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "D03-2"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "Correios"
+      ],
+      "nao_pode_conter": [
+        "não é mais emitido"
+      ]
+    },
+    "trecho_alvo": "voltou a ser emitido"
+  }
+}

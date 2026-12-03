@@ -92,7 +92,7 @@ class ExtracaoTests(unittest.TestCase):
             with self.subTest(fora=fora):self.assertNotIn(fora,self.p.texto)
 
     def test_campos_que_mudam_todo_dia_ficam_fora(self):
-        for fora in ['4.7','183193','atualizados diariamente','Última Modificação']:
+        for fora in ['4.7','183193','atualizados diariamente','Última Modificação','RECOMENDADOS','Outro serviço']:
             with self.subTest(fora=fora):self.assertNotIn(fora,self.p.texto)
         self.assertEqual(self.p.modificada_em,'2026-08-06')
 
@@ -107,6 +107,13 @@ class ExtracaoTests(unittest.TestCase):
     def test_texto_escondido_e_descartado_e_contado(self):
         self.assertNotIn('escondido',self.p.texto)
         self.assertEqual(self.p.ocultos,1)
+
+    def test_enderecos_normalizados(self):
+        from fontes import normalizar_url
+        self.assertEqual(normalizar_url('https://www.gov.br/../../receitafederal/x'),'https://www.gov.br/receitafederal/x')
+        self.assertEqual(normalizar_url('http://assinador.iti.br'),'http://assinador.iti.br/')
+        self.assertEqual(normalizar_url('https://WWW.gov.br/a/./b/'),'https://www.gov.br/a/b/')
+        self.assertEqual(normalizar_url('mailto:x@gov.br'),'mailto:x@gov.br')
 
     def test_links_absolutos_sem_os_da_propria_pagina(self):
         self.assertIn(('Iniciar','https://servicos.exemplo.gov.br/certidao'),self.p.links)

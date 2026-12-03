@@ -1,0 +1,17 @@
+{
+  "id": "tst-03",
+  "conjunto": "teste",
+  "entrada": "D04",
+  "familia": "A",
+  "descricao": "Só a data de \"Última Modificação\" avança.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "Última Modificação: 08/10/2026",
+      "para": "Última Modificação: 01/12/2026"
+    }
+  ],
+  "esperado": {
+    "classe": "sem_mudanca"
+  }
+}

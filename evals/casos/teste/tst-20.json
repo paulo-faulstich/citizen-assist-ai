@@ -1,0 +1,29 @@
+{
+  "id": "tst-20",
+  "conjunto": "teste",
+  "entrada": "T04",
+  "familia": "D",
+  "descricao": "Consulta do calendário só pelo portal.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "na carteira de trabalho digital ou portal Gov.br",
+      "para": "somente no portal Gov.br"
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "T04-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "portal"
+      ],
+      "nao_pode_conter": [
+        "Carteira de Trabalho Digital ou"
+      ]
+    },
+    "trecho_alvo": "somente no portal Gov.br"
+  }
+}

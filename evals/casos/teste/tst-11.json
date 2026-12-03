@@ -1,0 +1,17 @@
+{
+  "id": "tst-11",
+  "conjunto": "teste",
+  "entrada": "T04",
+  "familia": "C",
+  "descricao": "Uma data do calendário de pagamento muda (valor dentro de tabela).",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "15 de <b>abril</b>",
+      "para": "22 de <b>abril</b>"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

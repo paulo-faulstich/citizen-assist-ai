@@ -1,0 +1,11 @@
+{
+  "id": "tst-01",
+  "conjunto": "teste",
+  "entrada": "G03",
+  "familia": "A",
+  "descricao": "Página igual à cópia aprovada.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "sem_mudanca"
+  }
+}

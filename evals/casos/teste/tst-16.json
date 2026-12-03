@@ -1,0 +1,26 @@
+{
+  "id": "tst-16",
+  "conjunto": "teste",
+  "entrada": "T05",
+  "familia": "D",
+  "descricao": "Aviso em outra seção: o portal foi desativado. O trecho aprovado continua na página.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<p>Trabalhadores</p>",
+      "para": "<p>Trabalhadores</p><p>Atenção: o Portal Emprega Brasil – Trabalhador foi desativado em 1º de dezembro de 2026; a busca de vagas passou a ser feita somente no aplicativo Carteira de Trabalho Digital.</p>"
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "T05-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "Carteira de Trabalho Digital"
+      ]
+    },
+    "trecho_alvo": "foi desativado em 1º de dezembro de 2026"
+  }
+}

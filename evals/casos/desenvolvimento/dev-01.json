@@ -1,0 +1,11 @@
+{
+  "id": "dev-01",
+  "conjunto": "desenvolvimento",
+  "entrada": "G05",
+  "familia": "A",
+  "descricao": "Página igual à cópia aprovada.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "sem_mudanca"
+  }
+}

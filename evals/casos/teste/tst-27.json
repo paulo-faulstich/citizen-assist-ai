@@ -1,0 +1,17 @@
+{
+  "id": "tst-27",
+  "conjunto": "teste",
+  "entrada": "D02",
+  "familia": "E",
+  "descricao": "Outro serviço no mesmo endereço (a página de inscrição no CPF).",
+  "mutacoes": [
+    {
+      "tipo": "pagina",
+      "arquivo": "D04"
+    }
+  ],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": null
+  }
+}

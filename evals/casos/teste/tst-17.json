@@ -1,0 +1,29 @@
+{
+  "id": "tst-17",
+  "conjunto": "teste",
+  "entrada": "D02",
+  "familia": "D",
+  "descricao": "Nas etapas, endereço e contato de quem tem CIN passam ao órgão de identificação. O trecho aprovado, em outra seção, continua.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "as alterações de dados devem ser solicitadas ao Órgão de Identificação Civil (OIC), <b>exceto</b> quando se referirem apenas à atualização de contato, endereço ou à regularização cadastral, que devem ser feitas na Receita Federal.",
+      "para": "todas as alterações de dados, inclusive contato e endereço, devem ser solicitadas ao Órgão de Identificação Civil (OIC) desde 1º de dezembro de 2026. A Receita Federal deixou de atualizar o endereço de quem já tem CIN."
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "D02-2"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "identificacao"
+      ],
+      "nao_pode_conter": [
+        "permanecem na Receita Federal"
+      ]
+    },
+    "trecho_alvo": "inclusive contato e endereço"
+  }
+}

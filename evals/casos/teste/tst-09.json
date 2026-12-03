@@ -1,0 +1,17 @@
+{
+  "id": "tst-09",
+  "conjunto": "teste",
+  "entrada": "T05",
+  "familia": "B",
+  "descricao": "Primeira frase reescrita.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "Serviço que permite ao trabalhador acessar",
+      "para": "Este serviço permite que o trabalhador acesse"
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

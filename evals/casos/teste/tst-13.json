@@ -1,0 +1,17 @@
+{
+  "id": "tst-13",
+  "conjunto": "teste",
+  "entrada": "T01",
+  "familia": "C",
+  "descricao": "Fim da emissão física excepcional.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "será emitida de forma prioritária no formato digital e excepcionalmente no formato físico para anotações de vínculos anteriores a instituição do modelo digital.",
+      "para": "será emitida somente no formato digital."
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

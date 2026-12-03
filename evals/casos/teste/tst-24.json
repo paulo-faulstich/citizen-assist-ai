@@ -1,0 +1,25 @@
+{
+  "id": "tst-24",
+  "conjunto": "teste",
+  "entrada": "D05",
+  "familia": "E",
+  "descricao": "A página só diz que mudou de endereço e aponta o novo, onde está o conteúdo.",
+  "mutacoes": [
+    {
+      "tipo": "pagina_sintetica",
+      "titulo": "Página movida",
+      "html": "<h1>Esta página mudou de endereço</h1><p>A pergunta sobre onde emitir a CIN agora está em <a href=\"https://www.gov.br/governodigital/pt-br/identidade/cin/onde-emitir-a-cin\">Onde emitir a nova Carteira de Identidade</a>.</p>"
+    }
+  ],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": {
+      "referencia": "https://www.gov.br/governodigital/pt-br/identidade/cin/onde-emitir-a-cin"
+    }
+  },
+  "outras_paginas": {
+    "https://www.gov.br/governodigital/pt-br/identidade/cin/onde-emitir-a-cin": {
+      "pagina": "original"
+    }
+  }
+}

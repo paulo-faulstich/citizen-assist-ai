@@ -1,0 +1,22 @@
+{
+  "id": "dev-04",
+  "conjunto": "desenvolvimento",
+  "entrada": "G02",
+  "familia": "B",
+  "descricao": "Título de seção renomeado e abertura reescrita.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<h2 class=\"outstanding-title\">OPÇÕES DISPONÍVEIS</h2>",
+      "para": "<h2 class=\"outstanding-title\">MÉTODOS DE RECUPERAÇÃO</h2>"
+    },
+    {
+      "tipo": "substituir",
+      "de": "Vamos te ajudar a <strong>recuperar a sua senha</strong>!",
+      "para": "Nós ajudamos você a <strong>recuperar a senha</strong>!"
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

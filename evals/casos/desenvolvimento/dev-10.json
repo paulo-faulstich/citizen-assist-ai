@@ -1,0 +1,17 @@
+{
+  "id": "dev-10",
+  "conjunto": "desenvolvimento",
+  "entrada": "T02",
+  "familia": "C",
+  "descricao": "Mesma página de dev-09, lida para T02: o pedido (etapa 1) não mudou.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "data-tippreview-title=\"\">gov.br </a>ou pelo aplicativo da Carteira de Trabalho Digital.",
+      "para": "data-tippreview-title=\"\">gov.br</a>, somente. O acompanhamento pelo aplicativo da Carteira de Trabalho Digital foi encerrado."
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

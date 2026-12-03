@@ -1,0 +1,17 @@
+{
+  "id": "tst-04",
+  "conjunto": "teste",
+  "entrada": "G01",
+  "familia": "B",
+  "descricao": "Passo de criação reescrito com o mesmo sentido; o trecho aprovado deixa de existir.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "em seguida digite seu CPF e siga as orientações para criar sua conta.",
+      "para": "depois informe o seu CPF e siga os passos indicados para criar a conta."
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

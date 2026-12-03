@@ -1,0 +1,22 @@
+{
+  "id": "tst-02",
+  "conjunto": "teste",
+  "entrada": "T01",
+  "familia": "A",
+  "descricao": "Nota e contagem de avaliações mudam.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<span class=\"nota\">4.5</span>",
+      "para": "<span class=\"nota\">4.4</span>"
+    },
+    {
+      "tipo": "substituir",
+      "de": "<span class=\"total\">(34673)</span>",
+      "para": "<span class=\"total\">(35102)</span>"
+    }
+  ],
+  "esperado": {
+    "classe": "sem_mudanca"
+  }
+}

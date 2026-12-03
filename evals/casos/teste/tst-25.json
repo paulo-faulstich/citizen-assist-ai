@@ -1,0 +1,24 @@
+{
+  "id": "tst-25",
+  "conjunto": "teste",
+  "entrada": "T04",
+  "familia": "E",
+  "descricao": "Redireciona para a página inicial do portal.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": null
+  },
+  "http": {
+    "status": 302,
+    "location": "https://www.gov.br/pt-br"
+  },
+  "outras_paginas": {
+    "https://www.gov.br/pt-br": {
+      "sintetica": {
+        "titulo": "gov.br",
+        "html": "<h1>Serviços e informações do Brasil</h1><p>Encontre serviços por categoria.</p>"
+      }
+    }
+  }
+}

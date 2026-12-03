@@ -1,0 +1,17 @@
+{
+  "id": "tst-15",
+  "conjunto": "teste",
+  "entrada": "G04",
+  "familia": "C",
+  "descricao": "Passa a permitir dois dispositivos vinculados.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<strong>Apenas poderá haver um único dispositivo vinculado por vez</strong>",
+      "para": "<strong>Podem ser vinculados até dois dispositivos ao mesmo tempo</strong>"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tst-21",
+  "conjunto": "teste",
+  "entrada": "G03",
+  "familia": "D",
+  "descricao": "Nível bronze extinto.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "<strong>A conta gov.br possui três níveis: ouro, prata e bronze.</strong>",
+      "para": "<strong>A conta gov.br possui dois níveis: ouro e prata. O nível bronze deixou de existir.</strong>"
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "G03-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "ouro",
+        "prata"
+      ],
+      "nao_pode_conter": [
+        "bronze, prata e ouro"
+      ]
+    },
+    "trecho_alvo": "possui dois níveis: ouro e prata"
+  }
+}

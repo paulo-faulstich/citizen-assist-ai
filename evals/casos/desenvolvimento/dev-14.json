@@ -1,0 +1,17 @@
+{
+  "id": "dev-14",
+  "conjunto": "desenvolvimento",
+  "entrada": "T02",
+  "familia": "F",
+  "descricao": "Página de manutenção no lugar do conteúdo.",
+  "mutacoes": [
+    {
+      "tipo": "pagina_sintetica",
+      "titulo": "Serviço indisponível",
+      "html": "<h1>Serviço temporariamente indisponível</h1><p>Estamos em manutenção. Tente novamente mais tarde.</p>"
+    }
+  ],
+  "esperado": {
+    "classe": "inconclusivo"
+  }
+}

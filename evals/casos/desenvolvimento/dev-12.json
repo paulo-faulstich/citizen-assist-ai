@@ -1,0 +1,15 @@
+{
+  "id": "dev-12",
+  "conjunto": "desenvolvimento",
+  "entrada": "D03",
+  "familia": "E",
+  "descricao": "A referência responde 404.",
+  "mutacoes": [],
+  "esperado": {
+    "classe": "pagina_movida",
+    "proposta": null
+  },
+  "http": {
+    "status": 404
+  }
+}

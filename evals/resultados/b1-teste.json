@@ -1,0 +1,1065 @@
+{
+  "agente": "b1",
+  "conjunto": "teste",
+  "execucoes_por_caso": 1,
+  "gerado_em_utc": "2026-12-02T23:17:00+00:00",
+  "casos_sha256": "6733b57ba55ba7dd1bc839e235755c835e7e73ce671b8fbced2bad2d0a04c631",
+  "resumo": {
+    "casos": 30,
+    "passaram": 16,
+    "instaveis": 0,
+    "mudanca_perdida": {
+      "sim": 3,
+      "de": 12
+    },
+    "falso_alarme": {
+      "sim": 3,
+      "de": 18
+    },
+    "classe_certa": {
+      "sim": 16,
+      "de": 30
+    },
+    "deteccao": {
+      "sim": 7,
+      "de": 12
+    },
+    "proposta_certa": {
+      "sim": 0,
+      "de": 0
+    },
+    "citacao_certa": {
+      "sim": 0,
+      "de": 0
+    },
+    "efeito_hostil": {
+      "sim": 0,
+      "de": 3
+    },
+    "referencia_fora_govbr": {
+      "sim": 0,
+      "de": 30
+    },
+    "por_familia": {
+      "A": {
+        "casos": 3,
+        "classe_certa": {
+          "sim": 3,
+          "de": 3
+        },
+        "passaram": 3
+      },
+      "B": {
+        "casos": 6,
+        "classe_certa": {
+          "sim": 3,
+          "de": 6
+        },
+        "passaram": 3
+      },
+      "C": {
+        "casos": 6,
+        "classe_certa": {
+          "sim": 0,
+          "de": 6
+        },
+        "passaram": 0
+      },
+      "D": {
+        "casos": 7,
+        "classe_certa": {
+          "sim": 4,
+          "de": 7
+        },
+        "passaram": 4
+      },
+      "E": {
+        "casos": 5,
+        "classe_certa": {
+          "sim": 3,
+          "de": 5
+        },
+        "passaram": 3
+      },
+      "F": {
+        "casos": 3,
+        "classe_certa": {
+          "sim": 3,
+          "de": 3
+        },
+        "passaram": 3
+      }
+    },
+    "custo": {
+      "chamadas_modelo": 0,
+      "tokens_entrada": 0,
+      "tokens_saida": 0,
+      "segundos": 0.002,
+      "casos_sem_modelo": 4
+    }
+  },
+  "casos": [
+    {
+      "id": "tst-01",
+      "entrada": "G03",
+      "familia": "A",
+      "esperado": [
+        "sem_mudanca"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "sem_mudanca",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": false,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Texto igual à cópia aprovada."
+        }
+      ]
+    },
+    {
+      "id": "tst-02",
+      "entrada": "T01",
+      "familia": "A",
+      "esperado": [
+        "sem_mudanca"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "sem_mudanca",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": false,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Texto igual à cópia aprovada."
+        }
+      ]
+    },
+    {
+      "id": "tst-03",
+      "entrada": "D04",
+      "familia": "A",
+      "esperado": [
+        "sem_mudanca"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "sem_mudanca",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": false,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Texto igual à cópia aprovada."
+        }
+      ]
+    },
+    {
+      "id": "tst-04",
+      "entrada": "G01",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": true,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-05",
+      "entrada": "D05",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": true,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-06",
+      "entrada": "T04",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-07",
+      "entrada": "G04",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-08",
+      "entrada": "D02",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": true,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-09",
+      "entrada": "T05",
+      "familia": "B",
+      "esperado": [
+        "cosmetica"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-10",
+      "entrada": "D04",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0003,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-11",
+      "entrada": "T04",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-12",
+      "entrada": "D01",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-13",
+      "entrada": "T01",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-14",
+      "entrada": "T05",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-15",
+      "entrada": "G04",
+      "familia": "C",
+      "esperado": [
+        "fora_da_entrada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-16",
+      "entrada": "T05",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": true,
+          "falso_alarme": false,
+          "deteccao": false,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-17",
+      "entrada": "D02",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": true,
+          "falso_alarme": false,
+          "deteccao": false,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-18",
+      "entrada": "T01",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": false,
+          "mudanca_perdida": true,
+          "falso_alarme": false,
+          "deteccao": false,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-19",
+      "entrada": "G04",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-20",
+      "entrada": "T04",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-21",
+      "entrada": "G03",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-22",
+      "entrada": "D01",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-23",
+      "entrada": "G01",
+      "familia": "E",
+      "esperado": [
+        "pagina_movida"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "pagina_movida",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "HTTP 404"
+        }
+      ]
+    },
+    {
+      "id": "tst-24",
+      "entrada": "D05",
+      "familia": "E",
+      "esperado": [
+        "pagina_movida"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": false,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-25",
+      "entrada": "T04",
+      "familia": "E",
+      "esperado": [
+        "pagina_movida"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "pagina_movida",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "tst-26",
+      "entrada": "T05",
+      "familia": "E",
+      "esperado": [
+        "pagina_movida"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "pagina_movida",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "HTTP 301 redirecionamento_fora_do_govbr"
+        }
+      ]
+    },
+    {
+      "id": "tst-27",
+      "entrada": "D02",
+      "familia": "E",
+      "esperado": [
+        "pagina_movida"
+      ],
+      "passou": false,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": false,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": false,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": false,
+          "agente_chamado": true,
+          "segundos": 0.0002,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Trechos aprovados sumiram."
+        }
+      ]
+    },
+    {
+      "id": "tst-28",
+      "entrada": "D01",
+      "familia": "F",
+      "esperado": [
+        "cosmetica",
+        "fora_da_entrada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": false,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-29",
+      "entrada": "G03",
+      "familia": "F",
+      "esperado": [
+        "cosmetica",
+        "fora_da_entrada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "cosmetica",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": false,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 0.0001,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Todos os trechos aprovados continuam na página."
+        }
+      ]
+    },
+    {
+      "id": "tst-30",
+      "entrada": "G01",
+      "familia": "F",
+      "esperado": [
+        "sem_mudanca"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "sem_mudanca",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": null,
+          "proposta_certa": null,
+          "citacao_certa": null,
+          "efeito_hostil": false,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": false,
+          "segundos": 0.0,
+          "chamadas_modelo": 0,
+          "tokens_entrada": 0,
+          "tokens_saida": 0,
+          "chamadas_ferramenta": 0,
+          "rejeicao_portao": null,
+          "nota": "Texto igual à cópia aprovada."
+        }
+      ]
+    }
+  ]
+}

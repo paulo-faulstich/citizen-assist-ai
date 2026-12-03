@@ -1,0 +1,17 @@
+{
+  "id": "tst-07",
+  "conjunto": "teste",
+  "entrada": "G04",
+  "familia": "B",
+  "descricao": "Título de seção renomeado.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "COMO USAR?",
+      "para": "COMO ATIVAR?"
+    }
+  ],
+  "esperado": {
+    "classe": "cosmetica"
+  }
+}

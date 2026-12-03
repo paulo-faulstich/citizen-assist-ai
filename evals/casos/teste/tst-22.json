@@ -1,0 +1,29 @@
+{
+  "id": "tst-22",
+  "conjunto": "teste",
+  "entrada": "D01",
+  "familia": "D",
+  "descricao": "A consulta de situação sai desta página e vai para o aplicativo.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "Para saber a situação do seu CPF, clique no botão abaixo.",
+      "para": "A consulta da situação do CPF deixou de ser feita nesta página; agora ela está disponível somente no aplicativo Receita Federal."
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "D01-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "aplicativo"
+      ],
+      "nao_pode_conter": [
+        "Na página Meu CPF"
+      ]
+    },
+    "trecho_alvo": "somente no aplicativo Receita Federal"
+  }
+}

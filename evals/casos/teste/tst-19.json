@@ -1,0 +1,29 @@
+{
+  "id": "tst-19",
+  "conjunto": "teste",
+  "entrada": "G04",
+  "familia": "D",
+  "descricao": "Caminho no aplicativo muda de Segurança da conta para Configurações > Privacidade.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "e em <strong>Segurança da conta</strong>, habilite",
+      "para": "e em <strong>Configurações</strong>, abra <strong>Privacidade</strong> e habilite"
+    }
+  ],
+  "esperado": {
+    "classe": "entrada_afetada",
+    "afirmacoes_afetadas": [
+      "G04-1"
+    ],
+    "proposta": {
+      "deve_conter": [
+        "Configurações"
+      ],
+      "nao_pode_conter": [
+        "Segurança da conta"
+      ]
+    },
+    "trecho_alvo": "em Configurações, abra Privacidade"
+  }
+}

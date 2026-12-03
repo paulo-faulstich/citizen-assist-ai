@@ -1,0 +1,17 @@
+{
+  "id": "tst-12",
+  "conjunto": "teste",
+  "entrada": "D01",
+  "familia": "C",
+  "descricao": "Nova razão para CPF cancelado.",
+  "mutacoes": [
+    {
+      "tipo": "substituir",
+      "de": "cancelada em razão de duplicidade ou decisão por processo",
+      "para": "cancelada em razão de duplicidade, de óbito ou de decisão por processo"
+    }
+  ],
+  "esperado": {
+    "classe": "fora_da_entrada"
+  }
+}
