@@ -485,7 +485,7 @@
       "aprovado_em": "2026-12-02"
     },
     "T05": {
-      "entrada_sha256": "35f370017d96b1dfb9293ac0d51585d18a2beb9db30e74d9c4bf01e896f80be0",
+      "entrada_sha256": "92e0379798fe8c36f7057b151ea47da17b57e1cf6114ee521a0c1a836e9bf4c5",
       "pagina": {
         "url": "https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador",
         "capturada_em": "2026-12-02",
@@ -497,10 +497,17 @@
           "campo": "orientacao",
           "texto": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis.",
           "origem": "pagina",
-          "trecho": "O usuário deverá acessar o Portal Emprega Brasil e autenticar-se por meio da Conta Gov.br."
+          "trecho": "buscar emprego de acordo com o perfil profissional"
         },
         {
           "id": "T05-2",
+          "campo": "orientacao",
+          "texto": "O acesso exige conta GOV.BR de nível ouro.",
+          "origem": "pagina",
+          "trecho": "Você precisa ter uma conta nível Ouro para acessar este serviço."
+        },
+        {
+          "id": "T05-3",
           "campo": "aviso",
           "texto": "O assistente não envia currículos nem garante vagas ou contratação.",
           "origem": "projeto",
