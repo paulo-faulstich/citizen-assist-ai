@@ -18,7 +18,7 @@ Walkthrough in two parts, the assistant and then the source-maintenance agent
 ([video, 3 min](docs/media/walkthrough.mp4)), recorded on the local app. The review screen in the
 second part shows the agent's real proposals from the check of 2 December 2026.
 
-https://github.com/user-attachments/assets/235c0407-d016-43a4-bbac-347e57665411
+https://github.com/user-attachments/assets/b9646bdd-0f7e-4fde-9771-90e15e244004
 
 ## The problem
 
