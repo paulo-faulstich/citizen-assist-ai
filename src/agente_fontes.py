@@ -28,6 +28,12 @@ LIMITE_ENDERECOS = 3
 LIMITE_TURNOS = 12
 MAX_TOKENS = 4096
 CLASSES_AGENTE = ['cosmetica', 'fora_da_entrada', 'entrada_afetada', 'pagina_movida', 'inconclusivo']
+CLASSES_PRIMEIRA = ['primeira_verificacao', 'entrada_afetada', 'pagina_movida', 'inconclusivo']
+
+
+def primeira(versao):
+    """Versões 'primeira-*' fazem a primeira verificação: não há cópia aprovada nem trechos."""
+    return versao.startswith('primeira')
 URL_API = 'https://api.anthropic.com/v1/messages'
 
 
@@ -92,7 +98,22 @@ def _sem_nulos(ferramentas):
     return ferramentas[:-1] + [registrar]
 
 
+def _primeira(ferramentas):
+    registrar = json.loads(json.dumps(ferramentas[-1]))
+    props = registrar['input_schema']['properties']
+    props['classe']['enum'] = CLASSES_PRIMEIRA
+    props['afirmacoes'] = {'type': 'array', 'description': 'Todas as frases da entrada.', 'items': {
+        'type': 'object', 'required': ['id', 'origem', 'situacao', 'trecho'],
+        'properties': {'id': {'type': 'string'},
+                       'origem': {'type': 'string', 'enum': ['pagina', 'projeto']},
+                       'situacao': {'type': 'string', 'enum': ['sustentada', 'contradita', 'sem_suporte'],
+                                    'description': 'Em origem projeto, use sustentada.'},
+                       'trecho': {'type': 'string', 'description': 'Vazio em origem projeto.'}}}}
+    return ferramentas[:-1] + [registrar]
+
+
 FERRAMENTAS_POR_VERSAO = {'fontes-v1': FERRAMENTAS, 'fontes-v2': _sem_nulos(FERRAMENTAS)}
+FERRAMENTAS_POR_VERSAO['primeira-v1'] = _primeira(FERRAMENTAS_POR_VERSAO['fontes-v2'])
 
 
 def ferramentas_da_versao(versao):
@@ -140,6 +161,8 @@ class Ferramentas:
         pagina = self.ctx.pagina
         if pagina is None:
             return 'A página de referência não abriu nesta execução; não há texto para comparar.'
+        if not self.ctx.texto_aprovado:
+            return 'Não há cópia aprovada desta página: é a primeira verificação. Use abrir, buscar e ler_secao.'
         antes, depois = self.ctx.texto_aprovado.splitlines(), pagina.texto.splitlines()
         linhas = [l for l in difflib.unified_diff(antes, depois, lineterm='', n=0)
                   if l[:1] in '+-' and not l.startswith(('+++', '---'))]
@@ -258,22 +281,36 @@ def _normalizar_formato(r):
     return r
 
 
-def conferir_resultado(ctx, r):
+def conferir_resultado(ctx, r, modo_primeira=False):
     """Portão do lado do agente. Devolve o resultado limpo ou levanta ValueError com o motivo."""
     r = _normalizar_formato(r)
     classe = r.get('classe')
-    if classe not in CLASSES_AGENTE:
+    if classe not in (CLASSES_PRIMEIRA if modo_primeira else CLASSES_AGENTE):
         raise ValueError(f'classe inválida: {classe}')
-    ids = {a['id'] for a in ctx.evidencia['afirmacoes']}
+    ids = [a['id'] for a in ctx.evidencia['afirmacoes']]
     afirmacoes = []
     for a in r.get('afirmacoes') or []:
         if not isinstance(a, dict) or a.get('id') not in ids:
             raise ValueError(f"afirmação desconhecida: {a.get('id') if isinstance(a, dict) else a}")
         if a.get('situacao') not in {'sustentada', 'contradita', 'sem_suporte'}:
             raise ValueError(f"situação inválida em {a['id']}")
-        if a.get('trecho') and not _tem_trecho(ctx, a['trecho']):
+        item = {'id': a['id'], 'situacao': a['situacao'], 'trecho': a.get('trecho') or None}
+        if modo_primeira:
+            if a.get('origem') not in {'pagina', 'projeto'}:
+                raise ValueError(f"origem inválida em {a['id']}")
+            item['origem'] = a['origem']
+            if a['origem'] == 'projeto':
+                item.update(situacao='sustentada', trecho=None)
+            elif a['situacao'] != 'sem_suporte' and not item['trecho']:
+                raise ValueError(f"{a['id']} vem da página e não tem trecho")
+        if item['trecho'] and not _tem_trecho(ctx, item['trecho']):
             raise ValueError(f"trecho de {a['id']} não está em nenhuma página aberta")
-        afirmacoes.append({'id': a['id'], 'situacao': a['situacao'], 'trecho': a.get('trecho')})
+        afirmacoes.append(item)
+    if modo_primeira:
+        if sorted(a['id'] for a in afirmacoes) != sorted(ids):
+            raise ValueError('a primeira verificação precisa de cada frase da entrada uma vez')
+        if classe == 'primeira_verificacao' and any(a['origem'] == 'pagina' and a['situacao'] != 'sustentada' for a in afirmacoes):
+            raise ValueError('primeira_verificacao com frase da página não sustentada')
     proposta = r.get('proposta') or None
     if proposta is not None:
         proposta = {k: (v if v not in ('', [], {}) else None) for k, v in proposta.items()}
@@ -332,7 +369,7 @@ def cliente_http(chave=None, modelo=None):
     return chamar
 
 
-def mensagem_inicial(ctx):
+def mensagem_inicial(ctx, modo_primeira=False):
     c = ctx.captura
     resumo = [f"Entrada {ctx.registro['id']} — {ctx.registro['titulo']}",
               f"Referência: {ctx.registro['referencia']}",
@@ -340,7 +377,11 @@ def mensagem_inicial(ctx):
               f'Endereço final: {c.url_final}']
     if c.erro:
         resumo.append(f'Erro na captura: {c.erro}' + (f' (destino: {c.destino_recusado})' if c.destino_recusado else ''))
-    resumo.append('A página abriu e o texto difere da cópia aprovada.' if ctx.pagina else 'Não há texto da página nesta captura.')
+    if modo_primeira:
+        resumo.append('Primeira verificação: não há cópia aprovada nem trechos registrados.'
+                      if ctx.pagina else 'Primeira verificação, e não há texto da página nesta captura.')
+    else:
+        resumo.append('A página abriu e o texto difere da cópia aprovada.' if ctx.pagina else 'Não há texto da página nesta captura.')
     return '\n'.join(resumo) + '\n\nEntrada e afirmações aprovadas:\n' + Ferramentas(ctx)._ler_entrada()
 
 
@@ -349,7 +390,8 @@ def agente(ctx, chamar=None, versao=VERSAO_PROMPT):
     chamar = chamar or cliente_http()
     system = prompt_sistema(versao)
     ferramentas = Ferramentas(ctx)
-    mensagens = [{'role': 'user', 'content': mensagem_inicial(ctx)}]
+    modo_primeira = primeira(versao)
+    mensagens = [{'role': 'user', 'content': mensagem_inicial(ctx, modo_primeira)}]
     custo = {'chamadas': 0, 'tokens_entrada': 0, 'tokens_saida': 0, 'ferramentas': 0}
     final, avisos = None, 0
     for _ in range(LIMITE_TURNOS):
@@ -382,7 +424,7 @@ def agente(ctx, chamar=None, versao=VERSAO_PROMPT):
         return {'classe': 'inconclusivo', 'nota': 'O agente não registrou resultado.', 'custo': custo,
                 'rejeicao_portao': 'sem_registro'}
     try:
-        limpo = conferir_resultado(ctx, final)
+        limpo = conferir_resultado(ctx, final, modo_primeira)
     except (ValueError, TypeError, AttributeError) as exc:
         return {'classe': 'inconclusivo', 'nota': f'Resultado descartado pelo portão: {exc}', 'custo': custo,
                 'rejeicao_portao': str(exc), 'bruto': final}

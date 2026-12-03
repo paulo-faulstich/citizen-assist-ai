@@ -50,6 +50,20 @@ class Repositorio:
     decididos = property(lambda s: s.manutencao/'decididos')
     historico = property(lambda s: s.manutencao/'historico.jsonl')
     execucoes = property(lambda s: s.manutencao/'execucoes')
+    aprovadas = property(lambda s: s.manutencao/'aprovadas')
+
+
+def relativo_ao_repo(repo, caminho):
+    try:
+        return str(Path(caminho).resolve().relative_to(repo.raiz.resolve()))
+    except ValueError:
+        return str(caminho)
+
+
+def copia_aprovada(repo, ident):
+    """Texto da página da última aprovação da entrada, ou None."""
+    caminho = repo.aprovadas/f'{ident}.json'
+    return ler_json(caminho) if caminho.exists() else None
 
 
 def ler_json(caminho):
@@ -161,9 +175,11 @@ def conferir(repo, item, hoje=None):
     if capturada < date.fromisoformat(registro['verificado_em']):
         raise Recusa('A cópia é mais antiga que a última checagem da entrada.')
     evidencias = carregar_evidencias(repo.evidencias, base)
-    if classe == 'primeira_verificacao' and ident in evidencias:
+    em_dia = ident in evidencias and evidencias[ident]['entrada_sha256'] == sha_entrada(registro)
+    if classe == 'primeira_verificacao' and em_dia:
         raise Recusa('A entrada já tem evidências; primeira_verificacao não se aplica.')
-    if classe != 'primeira_verificacao' and ident not in evidencias:
+    if classe in CONFIRMACAO - {'primeira_verificacao'} and ident not in evidencias:
+        # Estas classes comparam com uma cópia aprovada, que ainda não existe.
         raise Recusa('A entrada ainda não tem evidências; o primeiro item precisa ser primeira_verificacao.')
     pagina = _copia(repo, item)
     if not url_oficial(item['pagina']['url']):
@@ -304,7 +320,7 @@ def aprovar(repo, caminho_item, por, hoje=None, agora=None):
     hoje = hoje or date.today()
     item = ler_json(caminho_item)
     sha_item = sha_arquivo(caminho_item)
-    base, nova, _ = conferir(repo, item, hoje)
+    base, nova, pagina = conferir(repo, item, hoje)
     ident = item['entrada']
     antes = base.por_id[ident]
 
@@ -322,6 +338,9 @@ def aprovar(repo, caminho_item, por, hoje=None, agora=None):
     evid['entradas'][ident] = evidencia_do_item(item, nova, por, hoje)
     evid['entradas'] = dict(sorted(evid['entradas'].items(), key=lambda kv: [r['id'] for r in base.registros].index(kv[0])))
     arquivos.append((repo.evidencias, texto_json(evid)))
+    # O texto aprovado é o que a próxima checagem compara. Sem ele, não há diferença a mostrar.
+    copia = {k: pagina.get(k) for k in ('url', 'capturada_em', 'titulo', 'texto', 'links', 'texto_sha256', 'extrator')}
+    arquivos.append((repo.aprovadas/f'{ident}.json', texto_json(copia)))
     _gravar_juntos(arquivos)
 
     alterados = [c for c in ('orientacao', 'aviso', 'referencia', 'fonte', 'verificado_em') if antes[c] != nova[c]]

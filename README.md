@@ -117,7 +117,7 @@ Do not type personal data in either interface.
 ## Evaluation
 
 ```bash
-python3 -m unittest discover -s tests -v    # 130 tests
+python3 -m unittest discover -s tests -v    # 136 tests
 python3 src/avaliar.py                      # writes docs/resultados/
 ```
 

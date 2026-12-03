@@ -1,8 +1,9 @@
 # Source maintenance agent: specification
 
-Status: steps 1 to 3 of the build order are done, and the agent for step 4 is written
-(`prompts/fontes-v1.md`, `src/agente_fontes.py`) and tested against a simulated model. It has
-not been run against the real model yet. Written 2 Dec 2026.
+Status: steps 1 to 4 are done (fontes-v2 beat the baselines on the test set; see the eval
+design). Step 5 is written and tested against a simulated model and network: `verificar` puts
+one item per entry in the queue, and a first-verification mode builds the evidence for entries
+that have none. It has not run on the live pages yet. Written 2 Dec 2026.
 
 ## Why
 
@@ -267,5 +268,14 @@ a person reads each item. The eval suite includes pages with planted instruction
    result into `inconclusivo` when a passage is not on any page opened in the run, a field is
    not allowed, a reference was not opened with status 200, or text changes without English.
    Model set by `FONTES_MODELO` (default `claude-sonnet-5-5`), key from `ANTHROPIC_API_KEY`.
-5. First run on the live pages, approved by the author.
+5. First run on the live pages, approved by the author. **Written, not yet run:**
+   `src/verificacao.py`, `python3 src/manutencao.py verificar`. Per entry: same text as the
+   approved copy and unchanged entry → `sem_mudanca` built by code, no model; no evidence yet
+   (or the entry was edited by hand) → `prompts/primeira-v1.md`, which ties every sentence to a
+   passage and may also propose a fix; otherwise → `fontes-v2` against the approved copy. A
+   first item may be `entrada_afetada` or `pagina_movida`, because an entry can already be wrong
+   on its first check. Approving an item also stores the approved page text in
+   `data/manutencao/aprovadas/<id>.json` (committed): it is what the next check compares
+   against. The first-verification mode has no eval set of its own; the author reads all 15
+   items before approving.
 6. Test round, results document, README, video, site.

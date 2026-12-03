@@ -4,6 +4,7 @@ Entrada separada de sistema.py de propósito: o que atende o cidadão não acess
 rede. Nenhum comando aqui chama modelo.
 
   capturar   abre as páginas oficiais e grava cópias da execução (não altera a base)
+  verificar  captura e põe na fila um item por entrada; o agente só roda onde o texto mudou
   ler        mostra o texto de uma cópia, inteiro ou só as linhas com um termo
   rechecar   uma pessoa confere uma entrada contra a cópia e cria um item na fila
   fila       lista os itens e diz se cada um passa no portão
@@ -27,7 +28,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 PAUSA = 1.0   # segundos entre páginas; são 14 endereços, sem pressa
 
 
-def capturar(base, evidencias, saida, ids=None, transporte=None, pausa=PAUSA, hoje=None):
+def capturar(base, evidencias, saida, ids=None, transporte=None, pausa=PAUSA, hoje=None, capturas=None):
     """Abre a referência de cada entrada e compara com a cópia aprovada, se houver."""
     hoje = hoje or date.today()
     saida = Path(saida)
@@ -45,6 +46,8 @@ def capturar(base, evidencias, saida, ids=None, transporte=None, pausa=PAUSA, ho
             captura = buscar(url, transporte=transporte)
             pagina = extrair(captura.html, captura.url_final) if captura.status == 200 and not captura.erro else None
             por_url[url] = (captura, pagina, ident)
+            if capturas is not None:
+                capturas[url] = (captura, pagina, saida/f'{ident}.json' if pagina else None)
             if captura.html:
                 (saida / f'{ident}.html').write_text(captura.html, encoding='utf-8')
             if pagina:
@@ -303,6 +306,8 @@ def main(argv=None):
     c = comandos.add_parser('rechecar', help='Conferir uma entrada contra a cópia e criar um item na fila.')
     c.add_argument('id')
     c.add_argument('--execucao', type=Path)
+    c = comandos.add_parser('verificar', help='Capturar e pôr na fila um item por entrada (chama o modelo onde o texto mudou).')
+    c.add_argument('--id', action='append', help='Só esta entrada (pode repetir).')
     comandos.add_parser('fila', help='Listar os itens e o estado no portão.')
     c = comandos.add_parser('revisar', help='Mostrar um item e aprovar ou rejeitar.')
     c.add_argument('item')
@@ -341,6 +346,22 @@ def main(argv=None):
             _mostrar_linhas(pagina['texto'], args.termo, sys.stdout, limite=50)
         else:
             print(pagina['texto'])
+        return 0
+    if args.comando == 'verificar':
+        from verificacao import verificar
+        ids = {i.upper() for i in args.id} if args.id else None
+        if ids and ids - set(base.por_id):
+            print('Identificador inexistente: ' + ', '.join(sorted(ids - set(base.por_id))), file=sys.stderr)
+            return 2
+        try:
+            linhas = verificar(repo, ids)
+        except RuntimeError as exc:
+            print(f'Erro: {exc}', file=sys.stderr)
+            return 2
+        prontos = sum(e == 'pronto' for *_, e in linhas)
+        print(f'\n{len(linhas)} itens na fila, {prontos} prontos para aprovar. Nada foi alterado na base.')
+        print('Para ver: python3 src/manutencao.py fila')
+        print('Para decidir: python3 src/manutencao.py revisar <item> --por "Seu nome"')
         return 0
     if args.comando == 'rechecar':
         return 0 if rechecar(repo, ident, pasta=args.execucao) else 1
