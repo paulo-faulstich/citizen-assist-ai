@@ -161,12 +161,16 @@ is set to Portuguese, and the choice is not stored.
 English is a display layer in [`web/en.json`](web/en.json): interface text plus a translation
 of each entry's title, guidance and warning. Official service names keep their Portuguese name
 in parentheses, as the citizen will find them on GOV.BR. Portuguese remains the verified source.
-That has three consequences:
+In practice:
 
 - Questions can be typed in **Portuguese or English**. Portuguese is matched first. English
   uses its own search vocabulary in [`data/busca_en.json`](data/busca_en.json), with the same
   rule: every meaningful word must be covered, or the assistant asks or declines.
 - The official sources are Brazilian government pages in Portuguese.
+- The source review screen has the same PT / EN switch. In English, entry titles come from
+  `web/en.json`, and sentences, page passages and the agent's notes come from
+  [`web/revisao/traducoes.json`](web/revisao/traducoes.json), a display translation. The check
+  itself still compares the Portuguese text word for word, and the original shows on hover.
 - The translations were written for this repository and have not been reviewed by a second
   person.
 
@@ -199,7 +203,7 @@ Do not type personal data in either interface.
 ## Evaluation
 
 ```bash
-python3 -m unittest discover -s tests -v    # 147 tests
+python3 -m unittest discover -s tests -v    # 148 tests
 python3 src/avaliar.py                      # writes docs/resultados/
 ```
 

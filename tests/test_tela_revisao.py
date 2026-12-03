@@ -56,6 +56,23 @@ class TelaTests(Base):
         for ruim in ['G05','../data/base','x'*80,caminho.stem+'-9']:
             with self.subTest(ruim=ruim):self.assertEqual(self.pedir('GET','/api/item?id='+ruim)[0],404)
 
+    def test_ingles_de_exibicao(self):
+        caminho=self.item()
+        e=json.loads(self.pedir('GET','/api/estado')[1])
+        d=json.loads(self.pedir('GET','/api/item?id='+caminho.stem)[1])
+        self.assertEqual(e['fila'][0]['titulo_en'],'Sign a document with GOV.BR')
+        self.assertEqual(d['titulo_en'],'Sign a document with GOV.BR')
+        codigo,corpo=self.pedir('GET','/traducoes.json')
+        textos=json.loads(corpo)['textos']
+        self.assertEqual(codigo,200)
+        # Toda frase da base tem tradução de exibição; o português segue sendo o verificado.
+        from evidencias import frases
+        base=json.loads((ROOT/'data/base.json').read_text(encoding='utf-8'))
+        for r in base['registros']:
+            for campo in ('orientacao','aviso'):
+                for f in frases(r[campo]):
+                    with self.subTest(frase=f[:40]):self.assertIn(f,textos)
+
     def test_aprovar_pelo_mesmo_portao_e_com_o_revisor_do_servidor(self):
         caminho=self.item()
         codigo,corpo=self.decidir({'id_item':caminho.stem,'decisao':'aprovar','por':'Outra Pessoa'})

@@ -26,6 +26,8 @@ ARQUIVOS = {
     '/revisao.css': ('revisao/revisao.css', 'text/css; charset=utf-8'),
     '/revisao.js': ('revisao/revisao.js', 'text/javascript; charset=utf-8'),
     '/favicon.svg': ('favicon.svg', 'image/svg+xml'),
+    # Tradução de exibição; as evidências continuam comparadas em português.
+    '/traducoes.json': ('revisao/traducoes.json', 'application/json; charset=utf-8'),
 }
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; "
        "img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'")
@@ -41,15 +43,25 @@ def _historico(repo, limite=30):
             for l in reversed(linhas[-limite:])]
 
 
+def _titulos_en(repo):
+    """Títulos em inglês de web/en.json; sem o arquivo, a tela mostra o português."""
+    try:
+        return {k: v.get('titulo', '') for k, v in json.loads(repo.en.read_text(encoding='utf-8'))['registros'].items()}
+    except (OSError, ValueError, KeyError, AttributeError):
+        return {}
+
+
 def estado_geral(repo, hoje=None):
     base = carregar_base(repo.base)
     evidencias = carregar_evidencias(repo.evidencias, base)
     estados = situacao(evidencias, base)
+    titulos_en = _titulos_en(repo)
     itens = []
     for caminho in fila.itens(repo):
         item = fila.ler_json(caminho)
         registro = base.por_id.get(item.get('entrada'), {})
         itens.append({'id_item': caminho.stem, 'entrada': item.get('entrada'), 'titulo': registro.get('titulo', ''),
+                      'titulo_en': titulos_en.get(item.get('entrada'), ''),
                       'classe': item.get('classe'), 'origem': item.get('origem'), 'criado_em': item.get('criado_em'),
                       'estado': fila.estado_item(repo, caminho, hoje)})
     return {
@@ -78,7 +90,8 @@ def detalhe_item(repo, id_item, hoje=None):
                 'trecho': a.get('trecho')}
                for a in (item.get('agente') or {}).get('afirmacoes_marcadas', [])]
     return {
-        'id_item': id_item, 'entrada': item['entrada'], 'titulo': registro['titulo'], 'classe': item['classe'],
+        'id_item': id_item, 'entrada': item['entrada'], 'titulo': registro['titulo'],
+        'titulo_en': _titulos_en(repo).get(item['entrada'], ''), 'classe': item['classe'],
         'origem': item['origem'], 'nota': item.get('nota', ''), 'criado_em': item['criado_em'],
         'expira_em': item['expira_em'], 'pagina': item['pagina']['url'],
         'capturada_em': item['pagina']['capturada_em'], 'verificado_em': registro['verificado_em'],

@@ -14,7 +14,13 @@
     <img src="/favicon.svg" alt="" width="44" height="42">
     <span class="brand-copy"><strong>Citizen Assist AI</strong><small>Source review</small></span>
   </div>
-  <div class="reviewer" id="revisor" aria-live="polite"></div>
+  <div class="header-right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    </div>
+    <div class="reviewer" id="revisor" aria-live="polite"></div>
+  </div>
 </header>
 
 <main class="layout">
@@ -76,6 +82,7 @@
           <span class="muted" id="i-ev-resumo"></span>
         </summary>
         <ul class="evidence-list" id="i-frases"></ul>
+        <p class="muted small translated" id="i-traduzido">Translated for display. The check compares the Portuguese text word for word; hover a sentence to see the original.</p>
       </details>
 
       <details class="note-box" id="b-nota">

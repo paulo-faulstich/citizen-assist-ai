@@ -17,7 +17,19 @@ const SITUACOES = { contradita: 'The page now says otherwise', sem_suporte: 'The
 const MESES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const $ = id => document.getElementById(id);
+// Idioma de exibição. A base e as páginas são em português; em inglês, as frases,
+// os trechos e a nota do agente vêm de /traducoes.json, com o original no title.
+let idioma = 'en';
+let TRAD = {};
+const tr = texto => (idioma === 'en' && texto && TRAD[texto]) || texto;
+const titulo = i => (idioma === 'en' && i.titulo_en) || i.titulo;
+function texto(tag, cls, original) {
+  const n = el(tag, { class: cls, text: tr(original) });
+  if (tr(original) !== original) { n.title = original; n.lang = 'en'; } else if (original) n.lang = 'pt-BR';
+  return n;
+}
 let atual = null;
+let ultimoItem = null;
 let verTodos = false;
 const VISIVEIS = 5;
 
@@ -53,7 +65,7 @@ function itemFila(i) {
   const pronto = i.estado === 'pronto';
   const b = el('button', { type: 'button', 'data-item': i.id_item, 'aria-current': String(atual === i.id_item) },
     el('span', { class: 'q-id', text: i.entrada }),
-    el('span', { class: 'q-title', text: i.titulo }),
+    el('span', { class: 'q-title', text: titulo(i) }),
     pronto ? null : el('span', { class: 'q-block', title: i.estado, text: 'blocked' }));
   b.addEventListener('click', () => abrir(i.id_item));
   return el('li', {}, b);
@@ -111,12 +123,12 @@ function resumo(d, removidas, adicionadas) {
   }
 }
 
-function linhaMudanca(tipo, texto, detalhe) {
+function linhaMudanca(tipo, conteudo, detalhe) {
   return el('div', { class: 'diff ' + tipo },
     el('span', { class: 'diff-mark', 'aria-hidden': 'true', text: tipo === 'sai' ? '−' : '+' }),
     el('div', {},
-      el('p', { class: 'diff-text', text: texto }),
-      detalhe ? el('p', { class: 'why', text: detalhe }) : null));
+      texto('p', 'diff-text', conteudo),
+      detalhe || null));
 }
 
 function renderMudancas(d) {
@@ -139,10 +151,14 @@ function renderMudancas(d) {
     blocos.push(el('p', { class: 'field', text: CAMPOS[m.campo] }));
     for (const t of sai) {
       const marcada = d.marcadas.find(x => x.texto === t);
-      blocos.push(linhaMudanca('sai', t, marcada ? SITUACOES[marcada.situacao] || '' : ''));
+      const motivo = marcada ? SITUACOES[marcada.situacao] : '';
+      blocos.push(linhaMudanca('sai', t, motivo ? el('p', { class: 'why', text: motivo }) : null));
     }
     for (const a of entra) {
-      blocos.push(linhaMudanca('entra', a.texto, a.trecho ? `Page: “${a.trecho}”` : 'The project’s own warning'));
+      const porque = a.trecho
+        ? el('p', { class: 'why' }, 'Page: “', texto('span', '', a.trecho), '”')
+        : el('p', { class: 'why', text: 'The project’s own warning' });
+      blocos.push(linhaMudanca('entra', a.texto, porque));
     }
     if (iguais) blocos.push(el('p', { class: 'same muted', text: `${plural(iguais, 'other sentence')} unchanged` }));
     if (m.ingles) ingles.push(`${CAMPOS[m.campo]}: ${m.ingles}`);
@@ -163,8 +179,8 @@ function renderEvidencias(d) {
     const linha = el('details', { class: 'ev' },
       el('summary', {},
         el('span', { class: 'ev-icon ' + (pagina ? 'ok' : 'proj'), 'aria-hidden': 'true', text: pagina ? '✓' : '•' }),
-        el('span', { class: 'ev-text', text: a.texto })),
-      el('p', { class: pagina ? 'passage' : 'own', text: pagina ? a.trecho : 'The project’s own warning. It does not depend on the page.' }));
+        texto('span', 'ev-text', a.texto)),
+      pagina ? texto('p', 'passage', a.trecho) : el('p', { class: 'own', text: 'The project’s own warning. It does not depend on the page.' }));
     return el('li', {}, linha);
   }));
 }
@@ -175,7 +191,10 @@ function renderItem(d) {
   $('item').hidden = false;
   $('barra-decisao').hidden = false;
   $('i-meta').textContent = `${d.entrada} · checked by ${origem(d.origem)} · page captured ${data(d.capturada_em)}`;
-  $('i-titulo').textContent = d.titulo;
+  ultimoItem = d;
+  $('i-titulo').textContent = titulo(d);
+  $('i-titulo').title = idioma === 'en' && d.titulo_en ? d.titulo : '';
+  $('i-traduzido').hidden = idioma !== 'en';
   const tag = $('i-classe');
   tag.textContent = CLASSES[d.classe] || d.classe;
   tag.className = 'tag ' + d.classe;
@@ -185,7 +204,7 @@ function renderItem(d) {
   $('i-resumo').textContent = resumo(d, removidas, adicionadas);
   renderEvidencias(d);
   $('b-evidencias').open = !d.mudancas.length;
-  $('i-nota').textContent = d.nota;
+  $('i-nota').textContent = tr(d.nota);
   $('b-nota').open = false;
 
   const pronto = d.estado === 'pronto';
@@ -208,6 +227,18 @@ function renderItem(d) {
 async function abrir(id) {
   try { renderItem(await api('/api/item?id=' + encodeURIComponent(id))); }
   catch (e) { $('retorno').textContent = e.message; }
+}
+
+function trocarIdioma(novo) {
+  idioma = novo;
+  document.documentElement.lang = novo === 'en' ? 'en' : 'pt-BR';
+  for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.dataset.lang === novo));
+  if (ultimoEstado) renderEstado(ultimoEstado);
+  if (ultimoItem) {
+    const aberto = $('b-evidencias').open, nota = $('b-nota').open;
+    renderItem(ultimoItem);
+    $('b-evidencias').open = aberto; $('b-nota').open = nota;
+  }
 }
 
 async function carregar(abrirPrimeiro) {
@@ -259,4 +290,7 @@ $('rejeitar').addEventListener('click', () => {
 });
 $('motivo').addEventListener('keydown', ev => { if (ev.key === 'Enter') decidir('rejeitar'); });
 
-carregar(true).catch(e => { $('sem-item').textContent = e.message; });
+for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => trocarIdioma(b.dataset.lang));
+
+fetch('/traducoes.json').then(r => r.ok ? r.json() : {}).then(t => { TRAD = t.textos || {}; }).catch(() => {})
+  .finally(() => carregar(true).catch(e => { $('sem-item').textContent = e.message; }));
