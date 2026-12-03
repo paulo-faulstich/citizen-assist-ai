@@ -322,14 +322,24 @@ def rodar_caso(caso, agente, base, aprovado, paginas, execucoes=1, evals=EVALS):
         if sem_mudanca_por_codigo(ctx):
             resultado, modelo = {'classe': 'sem_mudanca', 'nota': 'Texto igual à cópia aprovada.'}, False
         else:
-            resultado, modelo = agente(ctx), True
+            modelo = True
+            try:
+                resultado = agente(ctx)
+            except RuntimeError:
+                raise   # chave, cota ou API fora: para a rodada
+            except Exception as exc:   # um caso com problema não derruba os outros
+                resultado = {'classe': 'inconclusivo', 'nota': f'Erro no agente: {type(exc).__name__}: {exc}',
+                             'rejeicao_portao': f'erro: {type(exc).__name__}'}
         segundos = time.perf_counter() - inicio
         p = pontuar(caso, resultado, getattr(agente, 'propoe', True))
         custo = resultado.get('custo') or {}
         rodadas.append({**p, 'agente_chamado': modelo, 'segundos': round(segundos, 4),
                         'chamadas_modelo': custo.get('chamadas', 0), 'tokens_entrada': custo.get('tokens_entrada', 0),
                         'tokens_saida': custo.get('tokens_saida', 0), 'chamadas_ferramenta': custo.get('ferramentas', 0),
-                        'rejeicao_portao': resultado.get('rejeicao_portao'), 'nota': resultado.get('nota', '')})
+                        'rejeicao_portao': resultado.get('rejeicao_portao'), 'nota': resultado.get('nota', ''),
+                        # O que a pessoa leria na fila: para a leitura manual dos trechos.
+                        'afirmacoes': resultado.get('afirmacoes') or [], 'proposta': resultado.get('proposta'),
+                        'bruto_descartado': resultado.get('bruto')})
         if not modelo:
             break   # determinístico: não há o que repetir
     passou = [r['passou'] for r in rodadas]
@@ -427,7 +437,8 @@ def imprimir(resultado, arquivo=sys.stdout):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Avalia um agente de manutenção nos casos com mudanças plantadas.')
-    parser.add_argument('--agente', choices=sorted(AGENTES) + ['fontes-v1'], required=True)
+    versoes = sorted(p.stem for p in (RAIZ/'prompts').glob('fontes-v*.md'))
+    parser.add_argument('--agente', choices=sorted(AGENTES) + versoes, required=True)
     parser.add_argument('--conjunto', choices=CONJUNTOS, default='desenvolvimento')
     parser.add_argument('--execucoes', type=int, help='Execuções por caso (padrão: 1 nos baselines, 3 no agente).')
     parser.add_argument('--casos', help='Só estes casos, separados por vírgula (ex.: dev-07,dev-08).')

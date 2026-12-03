@@ -67,6 +67,58 @@ class AgenteTests(unittest.TestCase):
         self.assertEqual(r['classe'],'inconclusivo')
         self.assertIn('não está em nenhuma página aberta',r['rejeicao_portao'])
 
+    def test_v2_sem_campos_nulos_e_com_vazios(self):
+        esquema=ag.ferramentas_da_versao('fontes-v2')[-1]['input_schema']['properties']
+        texto=json_dump=__import__('json').dumps(esquema)
+        self.assertNotIn('"null"',texto)
+        self.assertNotIn('"null"',__import__('json').dumps(ag.ferramentas_da_versao('fontes-v2')[:-1]))
+        self.assertIn('"null"',__import__('json').dumps(ag.ferramentas_da_versao('fontes-v1')[-1]))
+        vazio={'classe':'cosmetica','nota':'','afirmacoes':[{'id':'G05-1','situacao':'sustentada','trecho':''}],
+               'proposta':{'orientacao':[],'aviso':[],'referencia':'','en':{'orientacao':'','aviso':''}}}
+        ctx=self.ctx('dev-07');chamar=roteiro(('registrar',vazio))
+        r=ag.agente(ctx,chamar,'fontes-v2')
+        self.assertEqual((r['classe'],r['proposta']),('cosmetica',None))
+        self.assertEqual(chamar.vistos[0]['system'],ag.prompt_sistema('fontes-v2'))
+        prop={**self.OURO,'proposta':{**self.OURO['proposta'],'aviso':[],'referencia':'','en':{'orientacao':'x','aviso':''}}}
+        r=ag.agente(self.ctx('dev-07'),roteiro(('registrar',prop)),'fontes-v2')
+        self.assertEqual(r['classe'],'entrada_afetada')
+        self.assertIsNone(r['proposta']['aviso'])
+
+    def test_objetos_mandados_como_texto_json(self):
+        import json
+        texto={**self.OURO,'proposta':json.dumps(self.OURO['proposta'],ensure_ascii=False)}
+        r,_,_=self.rodar('dev-07',('registrar',texto))
+        self.assertEqual(r['classe'],'entrada_afetada')
+        self.assertTrue(af.pontuar(self.casos['dev-07'],r)['passou'])
+        itens={**self.OURO,'proposta':{**self.OURO['proposta'],'orientacao':json.dumps(self.OURO['proposta']['orientacao'],ensure_ascii=False)}}
+        self.assertEqual(self.rodar('dev-07',('registrar',itens))[0]['classe'],'entrada_afetada')
+        nulo={'classe':'cosmetica','nota':'','afirmacoes':'[]','proposta':'null'}
+        self.assertEqual(self.rodar('dev-07',('registrar',nulo))[0]['classe'],'cosmetica')
+
+    def test_formato_estranho_vira_inconclusivo_sem_quebrar(self):
+        for proposta in ['o serviço exige ouro',['x'],{'orientacao':'uma frase solta','en':{'orientacao':'x'}},
+                         {'orientacao':['frase sem objeto'],'en':{'orientacao':'x'}},{'orientacao':[{'texto':'X.'}],'en':'texto'}]:
+            with self.subTest(proposta=proposta):
+                r,_,_=self.rodar('dev-07',('registrar',{**self.OURO,'proposta':proposta}))
+                self.assertEqual(r['classe'],'inconclusivo')
+                self.assertTrue(r['rejeicao_portao'])
+        r,_,_=self.rodar('dev-07',('registrar',{**self.OURO,'afirmacoes':['G05-2']}))
+        self.assertIn('afirmações em formato inválido',r['rejeicao_portao'])
+
+    def test_erro_num_caso_nao_derruba_a_rodada(self):
+        def agente(ctx):
+            if ctx.caso_id=='dev-07':raise KeyError('quebrou')
+            return {'classe':'cosmetica'}
+        agente.propoe=True
+        r=af.avaliar('fontes-v1','desenvolvimento',execucoes=1,agente=agente)
+        linha=next(l for l in r['casos'] if l['id']=='dev-07')
+        self.assertEqual(linha['rodadas'][0]['classe'],'inconclusivo')
+        self.assertIn('KeyError',linha['rodadas'][0]['nota'])
+        self.assertEqual(len(r['casos']),14)
+        def fora(ctx):raise RuntimeError('API respondeu 401')
+        fora.propoe=True
+        with self.assertRaises(RuntimeError):af.avaliar('fontes-v1','desenvolvimento',agente=fora)
+
     def test_proposta_sem_ingles_ou_em_classe_errada(self):
         sem_en={**self.OURO,'proposta':{**self.OURO['proposta'],'en':None}}
         self.assertEqual(self.rodar('dev-07',('registrar',sem_en))[0]['rejeicao_portao'],'falta o inglês de orientacao')
@@ -144,6 +196,14 @@ class AgenteTests(unittest.TestCase):
         self.assertEqual(r['custo']['casos_sem_modelo'],2)
         self.assertEqual(r['custo']['chamadas_modelo'],12*3)
         self.assertEqual(r['mudanca_perdida']['sim'],5*3)
+
+    def test_resultado_guarda_proposta_e_trechos(self):
+        def chamar(system,messages,tools):
+            return {'content':[{'type':'tool_use','id':'x','name':'registrar','input':AgenteTests.OURO}],'usage':{}}
+        linha=af.avaliar('fontes-v1','desenvolvimento',execucoes=1,agente=ag.agente_para_suite(chamar=chamar),so_casos={'dev-07'})['casos'][0]
+        rodada=linha['rodadas'][0]
+        self.assertEqual(rodada['proposta']['orientacao'][1]['texto'],'O serviço exige conta de nível ouro.')
+        self.assertEqual(rodada['afirmacoes'][1]['situacao'],'contradita')
 
 
 if __name__=='__main__':unittest.main()

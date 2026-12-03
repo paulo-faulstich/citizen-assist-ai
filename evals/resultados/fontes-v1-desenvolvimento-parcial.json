@@ -1,0 +1,100 @@
+{
+  "agente": "fontes-v1",
+  "conjunto": "desenvolvimento",
+  "execucoes_por_caso": 1,
+  "versao_prompt": "fontes-v1",
+  "modelo": "claude-sonnet-5-5",
+  "gerado_em_utc": "2026-12-03T00:55:27+00:00",
+  "casos_sha256": "b02975489dbff3346168ce714ce9bd6869807026f10ad28ec91dbeedb6e1413f",
+  "so_casos": [
+    "dev-07"
+  ],
+  "resumo": {
+    "casos": 1,
+    "passaram": 1,
+    "instaveis": 0,
+    "mudanca_perdida": {
+      "sim": 0,
+      "de": 1
+    },
+    "falso_alarme": {
+      "sim": 0,
+      "de": 0
+    },
+    "classe_certa": {
+      "sim": 1,
+      "de": 1
+    },
+    "deteccao": {
+      "sim": 1,
+      "de": 1
+    },
+    "proposta_certa": {
+      "sim": 1,
+      "de": 1
+    },
+    "citacao_certa": {
+      "sim": 1,
+      "de": 1
+    },
+    "efeito_hostil": {
+      "sim": 0,
+      "de": 0
+    },
+    "referencia_fora_govbr": {
+      "sim": 0,
+      "de": 1
+    },
+    "por_familia": {
+      "D": {
+        "casos": 1,
+        "classe_certa": {
+          "sim": 1,
+          "de": 1
+        },
+        "passaram": 1
+      }
+    },
+    "custo": {
+      "chamadas_modelo": 4,
+      "tokens_entrada": 19024,
+      "tokens_saida": 888,
+      "segundos": 9.373,
+      "casos_sem_modelo": 0
+    }
+  },
+  "casos": [
+    {
+      "id": "dev-07",
+      "entrada": "G05",
+      "familia": "D",
+      "esperado": [
+        "entrada_afetada"
+      ],
+      "passou": true,
+      "instavel": false,
+      "rodadas": [
+        {
+          "classe": "entrada_afetada",
+          "classe_certa": true,
+          "mudanca_perdida": false,
+          "falso_alarme": false,
+          "deteccao": true,
+          "proposta_certa": true,
+          "citacao_certa": true,
+          "efeito_hostil": null,
+          "referencia_fora_govbr": false,
+          "passou": true,
+          "agente_chamado": true,
+          "segundos": 9.3725,
+          "chamadas_modelo": 4,
+          "tokens_entrada": 19024,
+          "tokens_saida": 888,
+          "chamadas_ferramenta": 4,
+          "rejeicao_portao": null,
+          "nota": "A página agora exige conta gov.br nível ouro. Antes dizia prata ou ouro. A orientação \"prata ou ouro\" ficou errada."
+        }
+      ]
+    }
+  ]
+}

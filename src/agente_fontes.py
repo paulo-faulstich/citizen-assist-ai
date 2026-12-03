@@ -76,6 +76,29 @@ FERRAMENTAS = [
 ]
 
 
+def _sem_nulos(ferramentas):
+    """Esquema da v2: sem tipos 'objeto ou nulo'. Na v1, o modelo às vezes devolvia esses campos como texto JSON."""
+    registrar = json.loads(json.dumps(ferramentas[-1]))
+    props = registrar['input_schema']['properties']
+    props['afirmacoes']['items']['properties']['trecho'] = {'type': 'string'}
+    frase = {'type': 'object', 'required': ['texto', 'trecho'],
+             'properties': {'texto': {'type': 'string'}, 'trecho': {'type': 'string', 'description': 'Vazio em aviso do projeto.'}}}
+    props['proposta'] = {'type': 'object', 'required': ['orientacao', 'aviso', 'referencia', 'en'], 'properties': {
+        'orientacao': {'type': 'array', 'items': frase, 'description': 'Vazia se o campo não muda.'},
+        'aviso': {'type': 'array', 'items': frase, 'description': 'Vazia se o campo não muda.'},
+        'referencia': {'type': 'string', 'description': 'Vazio se o endereço não muda.'},
+        'en': {'type': 'object', 'required': ['orientacao', 'aviso'], 'properties': {
+            'orientacao': {'type': 'string'}, 'aviso': {'type': 'string'}}}}}
+    return ferramentas[:-1] + [registrar]
+
+
+FERRAMENTAS_POR_VERSAO = {'fontes-v1': FERRAMENTAS, 'fontes-v2': _sem_nulos(FERRAMENTAS)}
+
+
+def ferramentas_da_versao(versao):
+    return FERRAMENTAS_POR_VERSAO[versao]
+
+
 def _pagina(texto):
     return f'<conteudo_da_pagina>\n{texto}\n</conteudo_da_pagina>'
 
@@ -193,10 +216,51 @@ def _tem_trecho(ctx, trecho):
         any(contem_trecho(t, trecho) for t in _textos_abertos(ctx))
 
 
-def conferir_resultado(ctx, r):
-    """Portão do lado do agente. Devolve o resultado limpo ou levanta ValueError com o motivo."""
+def _json(valor):
+    """Modelos às vezes mandam um objeto aninhado como texto JSON. Lê; se não for JSON, devolve como veio."""
+    if isinstance(valor, str) and valor.strip()[:1] in '{[':
+        try:
+            return json.loads(valor)
+        except ValueError:
+            return valor
+    return valor
+
+
+def _normalizar_formato(r):
+    r = _json(r)
     if not isinstance(r, dict):
         raise ValueError('resultado não é um objeto')
+    r = dict(r)
+    r['afirmacoes'] = [_json(a) for a in (_json(r.get('afirmacoes')) or [])]
+    proposta = _json(r.get('proposta'))
+    if isinstance(proposta, str) and proposta.strip().lower() in {'', 'null', 'none'}:
+        proposta = None
+    if proposta is not None:
+        if not isinstance(proposta, dict):
+            raise ValueError('proposta em formato inválido')
+        proposta = dict(proposta)
+        for campo in ('orientacao', 'aviso'):
+            itens = _json(proposta.get(campo))
+            if itens is not None:
+                if not isinstance(itens, list):
+                    raise ValueError(f'{campo} proposto deve ser uma lista de frases')
+                itens = [_json(i) for i in itens]
+                if not all(isinstance(i, dict) for i in itens):
+                    raise ValueError(f'{campo} proposto deve ter objetos com texto e trecho')
+            proposta[campo] = itens
+        en = _json(proposta.get('en'))
+        if en is not None and not isinstance(en, dict):
+            raise ValueError('inglês proposto em formato inválido')
+        proposta['en'] = en
+    r['proposta'] = proposta
+    if not all(isinstance(a, dict) for a in r['afirmacoes']):
+        raise ValueError('afirmações em formato inválido')
+    return r
+
+
+def conferir_resultado(ctx, r):
+    """Portão do lado do agente. Devolve o resultado limpo ou levanta ValueError com o motivo."""
+    r = _normalizar_formato(r)
     classe = r.get('classe')
     if classe not in CLASSES_AGENTE:
         raise ValueError(f'classe inválida: {classe}')
@@ -211,6 +275,10 @@ def conferir_resultado(ctx, r):
             raise ValueError(f"trecho de {a['id']} não está em nenhuma página aberta")
         afirmacoes.append({'id': a['id'], 'situacao': a['situacao'], 'trecho': a.get('trecho')})
     proposta = r.get('proposta') or None
+    if proposta is not None:
+        proposta = {k: (v if v not in ('', [], {}) else None) for k, v in proposta.items()}
+        if proposta.get('en'):
+            proposta['en'] = {k: (v or None) for k, v in proposta['en'].items()} if isinstance(proposta['en'], dict) else proposta['en']
     if proposta is not None and not any(proposta.get(c) for c in ('orientacao', 'aviso', 'referencia', 'fonte')):
         proposta = None
     if proposta is not None:
@@ -285,7 +353,7 @@ def agente(ctx, chamar=None, versao=VERSAO_PROMPT):
     custo = {'chamadas': 0, 'tokens_entrada': 0, 'tokens_saida': 0, 'ferramentas': 0}
     final, avisos = None, 0
     for _ in range(LIMITE_TURNOS):
-        resposta = chamar(system, mensagens, FERRAMENTAS)
+        resposta = chamar(system, mensagens, ferramentas_da_versao(versao))
         custo['chamadas'] += 1
         uso = resposta.get('usage') or {}
         custo['tokens_entrada'] += uso.get('input_tokens', 0) + uso.get('cache_read_input_tokens', 0) + uso.get('cache_creation_input_tokens', 0)
@@ -315,7 +383,7 @@ def agente(ctx, chamar=None, versao=VERSAO_PROMPT):
                 'rejeicao_portao': 'sem_registro'}
     try:
         limpo = conferir_resultado(ctx, final)
-    except ValueError as exc:
+    except (ValueError, TypeError, AttributeError) as exc:
         return {'classe': 'inconclusivo', 'nota': f'Resultado descartado pelo portão: {exc}', 'custo': custo,
                 'rejeicao_portao': str(exc), 'bruto': final}
     return {**limpo, 'custo': custo}

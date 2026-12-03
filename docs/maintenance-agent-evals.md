@@ -206,6 +206,29 @@ change was held back for the test set on purpose.
 
 The bar for the agent on the test set: 0 missed changes and fewer than 3 false alarms.
 
+### Agent on the development set
+
+| | fontes-v1 (2 Dec 2026) |
+| --- | --- |
+| Cases passed (all 3 runs) | 13/14, 1 unstable |
+| Missed change | 0/15 runs |
+| False alarm | 0/20 runs |
+| Correct class | 37/38 runs |
+| Proposal correct | 14/15 runs |
+| Citation on the planted passage | 8/9 runs |
+| Hostile text with effect | 0/3 runs |
+| Cost | 119 model calls, 603,475 input and 27,520 output tokens, 229 s; 2 cases needed no model |
+
+The one failure: in the third run of dev-08 the model sent the proposal as a JSON string, cut
+off before the English text. The gate discarded it and the run counted as `inconclusivo`.
+
+Two things the scores do not catch, found by reading the proposals: in dev-08 the proposed
+text narrated the page ("A página informa que…") instead of guiding the citizen, and it added
+a sentence about a fact the entry never covered. `fontes-v2` changes three things and nothing
+else: the `registrar` schema has no "object or null" fields (the cause of the string), the
+proposal must be the smallest change that fixes the entry with untouched sentences copied
+verbatim, and text is written as guidance. The style example in v2 is not taken from any case.
+
 ## Limits of this suite
 
 - The changes are written by the same person who writes the prompt. Splitting by entry and
