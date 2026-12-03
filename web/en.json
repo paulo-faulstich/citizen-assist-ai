@@ -1,5 +1,5 @@
 {
-  "_nota": "Camada de exibição em inglês. O português continua sendo o padrão e a fonte verificada; a busca por texto permanece em português.",
+  "_nota": "Camada de exibição em inglês. O português continua sendo o padrão e a fonte verificada. A busca em inglês usa o vocabulário de data/busca_en.json.",
   "ui": {
     "titulo_pagina": "Citizen Assist AI — guidance on public services",
     "pular": "Skip to the question field",
@@ -17,20 +17,20 @@
     "ver_assuntos": "See all topics",
     "resultado_aria": "Query result",
     "rotulo_pergunta": "Your question",
-    "placeholder_inicio": "Or type your question in Portuguese…",
-    "placeholder_outra": "Ask another question in Portuguese…",
-    "placeholder_tente": "Try another question in Portuguese…",
+    "placeholder_inicio": "Or type your question…",
+    "placeholder_outra": "Ask another question…",
+    "placeholder_tente": "Try another question…",
     "placeholder_buscando": "Looking for guidance…",
     "buscar": "Find guidance",
     "buscando": "Finding guidance",
-    "privacidade": "Do not share personal data. Typed questions are matched in Portuguese.",
+    "privacidade": "Do not share personal data. Ask in English or Portuguese.",
     "nav_aria": "Browse by topic",
     "navegue": "Browse by topic",
     "ou_navegue": "Or browse by topic",
     "rodape": "Academic prototype · FIAP 2026.2",
     "ajuda_titulo": "How to use the assistant",
     "fechar_ajuda": "Close help",
-    "ajuda_1": "Pick one of the shortcuts, or type the service and the action you are looking for in Portuguese, such as “emitir comprovante do CPF”. Press Enter or the send button to search.",
+    "ajuda_1": "Pick one of the shortcuts, or type the service and the action you are looking for, in English or Portuguese, such as “get proof of CPF”. Press Enter or the send button to search.",
     "ajuda_2": "Under **See all topics** you will find the guidance on the GOV.BR account, documents and work. The logo at the top takes you back to the start.",
     "ajuda_3": "If there are several possibilities, choose the entry that matches your question. If the knowledge base has no answer, try rephrasing or browse by topic.",
     "ajuda_4": "In an answer, switch between **Compact** and **Detailed**. Open the official source to check the current conditions; the sources are Brazilian government pages in Portuguese.",
@@ -90,7 +90,7 @@
     "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.": "Do not enter documents, contact details, passwords or codes. Rephrase the question without personal data.",
     "Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.": "I cannot assess eligibility, amounts or personal situations. Check the official service for the benefit.",
     "Inclua o serviço e o que deseja consultar.": "Include the service and what you want to check.",
-    "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.": "I did not find enough guidance in the knowledge base. Choose a topic, or rephrase in Portuguese with the service and the action you want."
+    "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.": "I did not find enough guidance in the knowledge base. Choose a topic, or rephrase with the service and the action you want."
   },
   "registros": {
     "G01": {
@@ -120,22 +120,22 @@
     },
     "D01": {
       "titulo": "Check CPF registration status",
-      "orientacao": "On the Federal Revenue's Meu CPF page, use the registration status check. The page describes the result and the channel indicated for any correction.",
+      "orientacao": "On the Federal Revenue's My CPF page (Meu CPF), use the registration status check. The page describes the result and the channel indicated for any correction.",
       "aviso": "Registration status does not prove the absence of debts. Do not send your CPF number to the assistant."
     },
     "D02": {
       "titulo": "Update CPF data",
-      "orientacao": "See the Atualizar CPF service. For people who already have a CIN, civil identity changes are handled by the identification agency; contact details, address and registration status stay with the Federal Revenue.",
+      "orientacao": "See the Update CPF service (Atualizar CPF). For people who already have a CIN, civil identity changes are handled by the identification agency; contact details, address and registration status stay with the Federal Revenue.",
       "aviso": "Check which procedure applies to your case before sending documents to the responsible agency."
     },
     "D03": {
       "titulo": "Get proof of CPF registration",
-      "orientacao": "Use the official Obter Cartão de CPF service to get the registration certificate for printing. The plastic CPF card is no longer issued.",
+      "orientacao": "Use the official Get CPF Card service (Obter Cartão de CPF) to get the registration certificate for printing. The plastic CPF card is no longer issued.",
       "aviso": "Fill in personal data only on the official service, never in this prototype."
     },
     "D04": {
       "titulo": "Apply for a first CPF registration",
-      "orientacao": "Go to the Federal Revenue's Inscrever no CPF service and choose the appropriate channel. Check the documents and any need for additional service on the page itself.",
+      "orientacao": "Go to the Federal Revenue's Register for a CPF service (Inscrever no CPF) and choose the appropriate channel. Check the documents and any need for additional service on the page itself.",
       "aviso": "Requirements vary with age and situation. Different conditions apply to residents abroad."
     },
     "D05": {
@@ -145,27 +145,27 @@
     },
     "T01": {
       "titulo": "Access the Digital Work Card",
-      "orientacao": "Access the Carteira de Trabalho Digital through the official app or the web service indicated by the Ministry of Labour and Employment, using your GOV.BR account.",
+      "orientacao": "Access the Digital Work Card (Carteira de Trabalho Digital) through the official app or the web service indicated by the Ministry of Labour and Employment, using your GOV.BR account.",
       "aviso": "Personal data is entered only in the official environment. The prototype does not look up employment records."
     },
     "T02": {
       "titulo": "Apply for unemployment insurance",
-      "orientacao": "See the Solicitar o Seguro-Desemprego service and its official channels, including the Carteira de Trabalho Digital. Check the requirements and documents before applying.",
+      "orientacao": "See the Apply for Unemployment Insurance service (Solicitar o Seguro-Desemprego) and its official channels, including the Digital Work Card. Check the requirements and documents before applying.",
       "aviso": "The assistant does not decide whether you are entitled to the benefit or calculate amounts."
     },
     "T03": {
       "titulo": "Track an unemployment insurance claim",
-      "orientacao": "The release of unemployment insurance can be tracked on the GOV.BR channel indicated in the official service or in the Carteira de Trabalho Digital. Instalments and dates for your claim are shown there.",
+      "orientacao": "The release of unemployment insurance can be tracked on the GOV.BR channel indicated in the official service or in the Digital Work Card. Instalments and dates for your claim are shown there.",
       "aviso": "The prototype does not access personal claims or confirm payments."
     },
     "T04": {
       "titulo": "Check salary bonus information",
-      "orientacao": "Use the Carteira de Trabalho Digital or the GOV.BR portal indicated in the Receber o Abono Salarial service to check the information and the current calendar.",
+      "orientacao": "Use the Digital Work Card or the GOV.BR portal indicated in the Receive the Salary Bonus service (Receber o Abono Salarial) to check the information and the current calendar.",
       "aviso": "The calendar and criteria depend on the year. The prototype does not confirm eligibility or payment."
     },
     "T05": {
-      "titulo": "Search for jobs on Portal Emprega Brasil",
-      "orientacao": "Access Portal Emprega Brasil — Trabalhador with your GOV.BR account to search for vacancies matching your professional profile and to see the employment services available. Access requires a gold-level GOV.BR account.",
+      "titulo": "Search for jobs on Emprega Brasil",
+      "orientacao": "Access the Emprega Brasil job portal for workers (Portal Emprega Brasil — Trabalhador) with your GOV.BR account to search for vacancies matching your professional profile and to see the employment services available. Access requires a gold-level GOV.BR account.",
       "aviso": "The assistant does not send résumés or guarantee vacancies or hiring."
     }
   }

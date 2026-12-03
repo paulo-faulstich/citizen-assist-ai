@@ -124,4 +124,49 @@ class ValidacaoTests(unittest.TestCase):
                 with self.subTest(caso=i), self.assertRaises(ErroBase): carregar_base(p)
 
 
+class BuscaInglesTests(unittest.TestCase):
+    """Inglês só entra quando o português não casa, com a mesma regra de cobertura."""
+    @classmethod
+    def setUpClass(cls):
+        cls.base = carregar_base(ROOT / 'data/base.json')
+
+    def status(self, texto):
+        r = consultar(self.base, texto, hoje=date(2026, 12, 2))
+        return r.status, [x['id'] for x in r.registros]
+
+    def test_perguntas_em_ingles(self):
+        casos = {'How do I get proof of CPF?': 'D03', 'Where do I get the national ID card?': 'D05',
+                 'I forgot my gov.br password': 'G02', 'How do I turn on two-factor authentication?': 'G04',
+                 'Is my CPF valid?': 'D01', 'Track my unemployment claim': 'T03',
+                 'How do I look for jobs?': 'T05', 'first cpf for my baby': 'D04',
+                 'salary bonus calendar': 'T04', 'digital work card': 'T01'}
+        for pergunta, ident in casos.items():
+            with self.subTest(pergunta=pergunta):
+                self.assertEqual(self.status(pergunta), ('respondida', [ident]))
+
+    def test_ingles_tambem_rejeita_e_desambigua(self):
+        self.assertEqual(self.status('How do I renew my passport?')[0], 'sem_resposta')
+        self.assertEqual(self.status('Am I eligible for the salary bonus?'), ('sem_resposta', []))
+        self.assertEqual(self.status('How much will I receive?'), ('sem_resposta', []))
+        status, ids = self.status('unemployment insurance')
+        self.assertEqual((status, set(ids)), ('ambigua', {'T02', 'T03'}))
+        self.assertEqual(self.status('My CPF is 123.456.789-09, is it valid?')[0], 'privacidade')
+
+    def test_portugues_tem_precedencia(self):
+        self.assertEqual(self.status('Como emitir comprovante do CPF?'), ('respondida', ['D03']))
+
+    def test_vocabulario_cobre_a_base_ou_falha(self):
+        original = json.loads((ROOT / 'data/busca_en.json').read_text())
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d)/'base.json').write_text((ROOT / 'data/base.json').read_text())
+            # Sem o arquivo, a busca fica só em português.
+            self.assertIsNone(carregar_base(Path(d)/'base.json').indice_en)
+            ruins = ['{', '[]', json.dumps({k: v for k, v in original.items() if k != 'D01'}),
+                     json.dumps({**original, 'D01': []}), json.dumps({**original, 'X99': ['x']})]
+            for texto in ruins:
+                (Path(d)/'busca_en.json').write_text(texto)
+                with self.subTest(texto=texto[:20]), self.assertRaises(ErroBase):
+                    carregar_base(Path(d)/'base.json')
+
+
 if __name__ == '__main__': unittest.main()

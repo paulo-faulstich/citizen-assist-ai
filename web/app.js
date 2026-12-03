@@ -13,9 +13,9 @@ const dialog = document.querySelector('#dialogo');
 let base = null;
 let busy = false;
 
-// Idioma de exibição. O português é a fonte verificada: a base, a busca por
-// texto e as páginas oficiais permanecem em português. O inglês traduz apenas
-// o que aparece na tela, a partir de /en.json.
+// Idioma de exibição. O português é a fonte verificada: a base e as páginas
+// oficiais permanecem em português. O inglês traduz o que aparece na tela, a
+// partir de /en.json; a busca aceita inglês pelo vocabulário de data/busca_en.json.
 const PT = {
   titulo_pagina: 'Citizen Assist AI — orientação cidadã',
   placeholder_inicio: 'Ou escreva sua dúvida…',

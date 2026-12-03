@@ -157,11 +157,13 @@ The interface has a **PT / EN** switch in the header. It opens in English unless
 is set to Portuguese, and the choice is not stored.
 
 English is a display layer in [`web/en.json`](web/en.json): interface text plus a translation
-of each entry's title, guidance and warning. Portuguese remains the verified source. That has
-three consequences:
+of each entry's title, guidance and warning. Official service names keep their Portuguese name
+in parentheses, as the citizen will find them on GOV.BR. Portuguese remains the verified source.
+That has three consequences:
 
-- Typed questions are matched **in Portuguese only**. In English, the shortcuts and the topic
-  browser reach all 15 entries.
+- Questions can be typed in **Portuguese or English**. Portuguese is matched first. English
+  uses its own search vocabulary in [`data/busca_en.json`](data/busca_en.json), with the same
+  rule: every meaningful word must be covered, or the assistant asks or declines.
 - The official sources are Brazilian government pages in Portuguese.
 - The translations were written for this repository and have not been reviewed by a second
   person.
@@ -195,7 +197,7 @@ Do not type personal data in either interface.
 ## Evaluation
 
 ```bash
-python3 -m unittest discover -s tests -v    # 135 tests
+python3 -m unittest discover -s tests -v    # 147 tests
 python3 src/avaliar.py                      # writes docs/resultados/
 ```
 

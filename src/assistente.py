@@ -18,6 +18,7 @@ class Base:
     registros: list
     por_id: dict
     indice: dict
+    indice_en: dict | None = None
 
 
 @dataclass
@@ -51,6 +52,51 @@ SINONIMOS = {
 def tokens(texto):
     texto = normalizar(texto).replace('govbr', 'gov br')
     return {SINONIMOS.get(t, t) for t in texto.split() if t not in IGNORAR}
+
+
+# Busca em inglês: vocabulário próprio (data/busca_en.json), usado só quando a
+# pergunta não casa em português. É vocabulário de busca, não texto verificado.
+IGNORAR_EN = set('a an the of to in on at for from with by and or is are am be been do does did '
+                 'can could would should will may might i me my mine we our us you your it its '
+                 'this that these those how what where when which who why want need like please '
+                 'help know tell show find get got obtain make use go there here about any some '
+                 'just now t not cannot dont time page site website online service official'.split())
+SINONIMOS_EN = {
+    'forgot': 'recover', 'forget': 'recover', 'forgotten': 'recover', 'lost': 'recover',
+    'reset': 'recover', 'recovery': 'recover', 'retrieve': 'recover',
+    'signature': 'sign', 'signing': 'sign', 'signed': 'sign',
+    'id': 'identity', 'identification': 'identity',
+    'vacancy': 'job', 'vacancie': 'job', 'opening': 'job',
+    'labour': 'labor', 'installment': 'payment', 'instalment': 'payment',
+}
+
+
+def tokens_en(texto):
+    saida = set()
+    for t in normalizar(texto).replace('govbr', 'gov br').split():
+        if t in IGNORAR_EN:
+            continue
+        # Plural simples; o mesmo corte vale para o vocabulário e para a pergunta.
+        if len(t) > 3 and t.endswith('s') and not t.endswith('ss'):
+            t = t[:-1]
+        saida.add(SINONIMOS_EN.get(t, t))
+    return saida
+
+
+def carregar_busca_en(caminho, ids):
+    """Vocabulário inglês por orientação; ausente, a busca fica só em português."""
+    caminho = Path(caminho)
+    if not caminho.exists():
+        return None
+    try:
+        dados = json.loads(caminho.read_text(encoding='utf-8'))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise ErroBase('Não foi possível ler o vocabulário de busca em inglês.') from exc
+    if (not isinstance(dados, dict) or set(dados) != set(ids)
+            or not all(isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v)
+                       for v in dados.values())):
+        raise ErroBase('O vocabulário em inglês deve ter uma lista de termos para cada orientação.')
+    return {i: tokens_en(' '.join(v)) for i, v in dados.items()}
 
 
 def carregar_base(caminho):
@@ -110,7 +156,8 @@ def carregar_base(caminho):
         indice[r['id']] = tokens(' '.join([r['titulo'], *r['perguntas'], *r['palavras_chave']]))
     if {r['tema'] for r in dados['registros']} != set(temas):
         raise ErroBase('Todo tema precisa de ao menos uma orientação.')
-    return Base(temas, dados['registros'], por_id, indice)
+    indice_en = carregar_busca_en(Path(caminho).with_name('busca_en.json'), por_id)
+    return Base(temas, dados['registros'], por_id, indice, indice_en)
 
 
 def contem_dado_pessoal(pergunta):
@@ -138,12 +185,27 @@ def consultar(base, pergunta, hoje=None):
     texto = normalizar(pergunta)
     if re.search(r'tenho direito|sou elegivel|vou receber|quanto.*receber|qual.*valor.*(?:meu|minha)|(?:meu|minha).*aprovad', texto):
         return Resultado('sem_resposta', [], 'Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.')
+    if re.search(r'\bam i (?:eligible|entitled)|\bhow much will i\b|\bwill i (?:get|receive) (?:the |my |any )?(?:benefit|payment|money|bonus|unemployment)|\bis my \w+(?: \w+)? approved', texto):
+        return Resultado('sem_resposta', [], 'Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.')
     consulta = tokens(pergunta)
     if not consulta:
         return Resultado('invalida', [], 'Inclua o serviço e o que deseja consultar.')
+    melhores = _casar(base.registros, base.indice, consulta)
+    if not melhores and base.indice_en:
+        consulta = tokens_en(pergunta)
+        melhores = _casar(base.registros, base.indice_en, consulta) if consulta else []
+    if not melhores:
+        return Resultado('sem_resposta', [], 'Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.')
+    if len(melhores) > 1 or len(consulta) < 2:
+        return Resultado('ambigua', melhores, 'Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.')
+    return resultado_registro(melhores[0], hoje)
+
+
+def _casar(registros, indice, consulta):
+    """Mesma regra nos dois idiomas: todos os termos cobertos, desempate leve."""
     pontuacoes = []
-    for r in base.registros:
-        documento = base.indice[r['id']]
+    for r in registros:
+        documento = indice[r['id']]
         comuns = consulta & documento
         cobertura = len(comuns) / len(consulta)
         # Jaccard é apenas um desempate leve; cobertura evita coincidências isoladas.
@@ -154,11 +216,8 @@ def consultar(base, pergunta, hoje=None):
             pontuacoes.append((0.9 * cobertura + 0.1 * jaccard, r))
     pontuacoes.sort(key=lambda x: (-x[0], x[1]['id']))
     if not pontuacoes:
-        return Resultado('sem_resposta', [], 'Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.')
-    melhores = [r for score, r in pontuacoes if pontuacoes[0][0] - score < 0.08]
-    if len(melhores) > 1 or len(consulta) < 2:
-        return Resultado('ambigua', melhores, 'Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.')
-    return resultado_registro(melhores[0], hoje)
+        return []
+    return [r for score, r in pontuacoes if pontuacoes[0][0] - score < 0.08]
 
 
 AVISO_GERAL = 'Protótipo acadêmico não oficial. Confirme as informações no órgão responsável.'

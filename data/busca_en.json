@@ -1,0 +1,142 @@
+{
+  "G01": [
+    "create a gov.br account",
+    "open a gov.br account",
+    "new gov.br account",
+    "register for gov.br",
+    "sign up for gov.br",
+    "gov.br registration",
+    "first access to gov.br"
+  ],
+  "G02": [
+    "recover gov.br password",
+    "forgot my gov.br password",
+    "reset gov.br password",
+    "lost password",
+    "cannot log in to gov.br",
+    "cannot sign in to gov.br account",
+    "password recovery"
+  ],
+  "G03": [
+    "gov.br account level",
+    "bronze silver gold account",
+    "raise account level",
+    "increase account level",
+    "upgrade account level",
+    "validate gov.br account",
+    "levels of the gov.br account"
+  ],
+  "G04": [
+    "two-step verification",
+    "two-factor authentication",
+    "2fa",
+    "mfa",
+    "turn on two-step verification",
+    "enable two-factor",
+    "activate two-step verification",
+    "gov.br account security",
+    "protect gov.br account"
+  ],
+  "G05": [
+    "sign a document with gov.br",
+    "electronic signature",
+    "digital signature",
+    "sign a pdf",
+    "sign document online",
+    "gov.br signature"
+  ],
+  "D01": [
+    "cpf status",
+    "check cpf status",
+    "cpf registration status",
+    "is my cpf regular",
+    "is my cpf valid",
+    "is my cpf ok",
+    "cpf situation",
+    "cpf standing",
+    "irregular or suspended cpf"
+  ],
+  "D02": [
+    "update cpf data",
+    "update cpf details",
+    "correct cpf data",
+    "change cpf address",
+    "change cpf name",
+    "fix cpf information",
+    "edit cpf registration"
+  ],
+  "D03": [
+    "proof of cpf",
+    "cpf certificate",
+    "cpf card",
+    "print cpf card",
+    "copy of cpf",
+    "replacement cpf card",
+    "second copy of cpf",
+    "cpf document",
+    "proof of cpf registration"
+  ],
+  "D04": [
+    "first cpf",
+    "apply for a cpf",
+    "register for a cpf",
+    "cpf registration for the first time",
+    "new cpf number",
+    "cpf for a child or baby",
+    "cpf for a foreigner"
+  ],
+  "D05": [
+    "national identity card",
+    "national id card",
+    "cin",
+    "new id card",
+    "new identity card",
+    "issue an identity card",
+    "identity card agency",
+    "rg"
+  ],
+  "T01": [
+    "digital work card",
+    "work card",
+    "ctps",
+    "employment record card",
+    "labor card",
+    "labour card",
+    "access the work card"
+  ],
+  "T02": [
+    "unemployment insurance",
+    "apply for unemployment insurance",
+    "unemployment benefit",
+    "claim unemployment",
+    "request unemployment insurance"
+  ],
+  "T03": [
+    "track unemployment insurance",
+    "unemployment claim status",
+    "unemployment insurance payments",
+    "check unemployment insurance status",
+    "unemployment payment dates",
+    "track my unemployment claim"
+  ],
+  "T04": [
+    "salary bonus",
+    "abono salarial",
+    "pis pasep",
+    "salary bonus calendar",
+    "check salary bonus",
+    "salary bonus payment dates",
+    "wage bonus"
+  ],
+  "T05": [
+    "job search",
+    "search for jobs",
+    "job vacancies",
+    "job openings",
+    "look for work",
+    "emprega brasil",
+    "sine",
+    "employment portal",
+    "jobs portal"
+  ]
+}
