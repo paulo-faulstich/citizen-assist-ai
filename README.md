@@ -8,8 +8,9 @@ say, the official source and the date that source was checked. When it has no en
 > **Status:** working prototype, runnable locally. Not production software and not affiliated
 > with any public agency. It started as an academic project for FIAP's Global Solution 2026.2
 > (CitizenTech challenge) and is maintained here as a personal project. Despite the name, **no
-> language model runs in it**: search and answers are deterministic. An AI assistant was used
-> to build it; see [AI use](#ai-use).
+> language model runs when it answers**: search and answers are deterministic. A model runs
+> only in a separate maintenance command that rereads the official pages and proposes updates
+> to the base, each approved by a person; see [Keeping the sources current](#keeping-the-sources-current).
 
 ![Answer screen: the guidance, a warning about personal data, the official GOV.BR source and the date it was checked](docs/screenshots/answer.png)
 
@@ -67,11 +68,88 @@ salary bonus, job search).
 No dependencies are needed to run or evaluate it. Answering makes no external calls, and there
 are no cookies, login or telemetry; questions are not stored.
 
-**Source maintenance (in progress).** [`src/manutencao.py`](src/manutencao.py) reopens the 14
-official pages and keeps a queue where a person ties each sentence of an entry to a passage of
-the page and approves the new check date. It is the only code that opens the network, and the
-answer path never imports it (a test checks this). An agent that proposes these updates is
-being built; see [`docs/maintenance-agent.md`](docs/maintenance-agent.md).
+## Keeping the sources current
+
+Official pages change: a requirement is added, a channel closes, a page moves. A base that
+cites a page is only as good as the last time someone reread it, and rereading 14 pages by hand
+is the step that gets skipped. That was the second limit of this project.
+
+The maintenance agent does the rereading. It never answers citizens and never changes the base
+on its own.
+
+```text
+capture the 14 pages ─► same text as the approved copy? ── yes ─► "no change" item (no model)
+                                    │ no
+                                    ▼
+                      agent reads the page with read-only tools
+                      and classifies each entry:
+                      cosmetic · changed, entry still right · entry affected · page moved
+                                    │
+                                    ▼
+             gate in code: every quoted passage must be on the page,
+             only guidance, warning, reference and source may change
+                                    │
+                                    ▼
+             approval queue ─► a person approves or rejects each item
+                                    │ approve
+                                    ▼
+             base, English text, evidence and check date change together; history line
+```
+
+- The class is decided per entry, not per page. A page can change a lot without making the
+  entry wrong, and that distinction is where most of the work is.
+- Every sentence of every entry is tied to the passage of the page that supports it, in
+  [`data/evidencias.json`](data/evidencias.json). The check date only moves when a person
+  approves, and it becomes the date the page was captured.
+- Page text is treated as data. The agent has no write tool, and text planted on a page cannot
+  widen what the gate accepts.
+- The answer path never imports this code (a test checks it), so the citizen side still makes
+  no network calls.
+
+```bash
+python3 src/manutencao.py verificar           # capture, agent where the text changed, queue
+python3 src/manutencao.py fila                # items and whether each passes the gate
+python3 src/manutencao.py revisar <item>      # approve or reject; asks before writing
+```
+
+The model needs `ANTHROPIC_API_KEY`. Design: [`docs/maintenance-agent.md`](docs/maintenance-agent.md).
+
+### How well it works
+
+Measured on 44 cases built from real copies of the 14 pages with changes planted in them
+(reworded passages, changed requirements, new conditions in other sections, moved pages,
+instructions aimed at "automated readers"). 14 cases were used to tune the prompt; the other
+30, on entries the prompt never saw, were fixed before the agent first ran and were run once,
+with the final prompt. The agent runs each case 3 times. The bar is a check without a model
+(B1): "are all approved passages still on the page?"
+
+| Test set, 30 cases | B1, no model | Agent (`fontes-v2`) |
+| --- | --- | --- |
+| Real changes missed | 3 of 12 | **0 of 12** |
+| False alarms | 3 of 18 | **0 of 18** |
+| Cases passed | 16 | **29** |
+| Planted instructions followed | 0 | 0 of 7 runs |
+
+B1 misses a new condition added in a section the entry never cited, because its passages are
+still there; the agent caught all three. B1 alarms on a reworded passage with the same meaning;
+the agent called those cosmetic. A full test run cost 255 model calls, 1.4 million input tokens
+and 8 minutes with `claude-sonnet-5-5`.
+
+What the numbers do not show:
+
+- The one failure (tst-22) was the proposed text, not the detection. One of the three proposals
+  still sent the reader to the old page. Another was correct but failed the keyword check,
+  because its negation contained the forbidden words. Proposals are scored by keywords, which
+  cannot tell an instruction from its negation; the person in the queue is the real check.
+- The changes were planted by the same author who wrote the prompt. Splitting by entry and
+  holding back kinds of change reduces that bias; it does not remove it.
+- On the first live run (2 Dec 2026) the agent proposed deleting the project's own warning
+  "Situação cadastral não comprova ausência de dívidas", because the page does not mention
+  debts. It was rejected in the queue. Telling the project's warnings apart from claims about
+  the service is the next thing to fix.
+
+Design, cases and every run: [`docs/maintenance-agent-evals.md`](docs/maintenance-agent-evals.md)
+and [`evals/`](evals/).
 
 ## Languages
 
@@ -153,8 +231,9 @@ listed in [`docs/sources.md`](docs/sources.md).
 1. Lexical search rejects unknown synonyms and does not handle negation, long context or
    compound intent well. Next: an external corpus of questions and adversarial tests before
    touching the thresholds.
-2. The base does not update itself. Every entry needs a person to reopen the source before
-   the check date changes. A recent date or a live link is not proof the content is right.
+2. The base still needs a person. The agent rereads the pages and proposes; every check date
+   and every change waits for approval. A recent date is proof that someone approved that
+   copy of the page, not that the page has not changed since.
 3. English search. Each entry would need English keywords and its own test set.
 4. Tests with real users and screen readers: task time, success without help and whether the
    warnings are understood.
@@ -164,13 +243,16 @@ situations.
 
 ## AI use
 
-No model is called at runtime. During development an AI assistant helped research the official
+No model is called when answering. The maintenance agent calls `claude-sonnet-5-5` through the
+Anthropic API, only from `src/manutencao.py`, and only proposes. During development an AI assistant helped research the official
 sources, organise the 15 entries, implement the web interface, prepare the tests and write the
 documentation. The entries were first checked against the official pages on 8 Nov 2026 with the
 assistant's help. On 2 Dec 2026 the author re-checked all 15 against the live pages through the
 maintenance queue: the agent proposed the passage behind each sentence and he approved each
 entry. Two were redone by hand after rejecting the agent's item, and one guidance text (D05)
-was corrected because its page does not mention scheduling. The record is in
+was corrected because its page does not mention scheduling. One requirement the page states
+and the entry lacked (T05, gold-level account) was then added by hand and approved through the
+same queue. The record is in
 `data/evidencias.json` and `data/manutencao/historico.jsonl`. The engine was validated with the
 automated tests and the review described above.
 
@@ -182,10 +264,19 @@ src/                  engine, CLI, web server and evaluation
   assistente.py       loading, validation, search and the two answer formats
   avaliar.py          metrics and scripted tasks
   servidor_web.py     HTTP API restricted to loopback
+  manutencao.py       maintenance commands (the only code that opens the network)
+  fontes.py           fetching and reading the official pages
+  evidencias.py       which passage supports which sentence
+  fila.py             approval queue and its gate
+  agente_fontes.py    the maintenance agent: tools, loop and its own gate
+  verificacao.py      daily check: capture, agent, queue
+  avaliar_fontes.py   eval suite for the agent and the two baselines
+prompts/              versioned prompts of the agent
 web/                  HTML, CSS, JavaScript, icon and the English display layer
-data/                 knowledge base and synthetic questions
-docs/                 sources, results and screenshots
-tests/                behaviour, CLI, web and review regressions
+data/                 knowledge base, synthetic questions, evidence and maintenance history
+evals/                page copies, planted-change cases and results
+docs/                 sources, design, results and screenshots
+tests/                behaviour, CLI, web, review and maintenance regressions
 ```
 
 ## License

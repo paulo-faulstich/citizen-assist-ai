@@ -1,9 +1,9 @@
 # Source maintenance agent: specification
 
-Status: steps 1 to 4 are done (fontes-v2 beat the baselines on the test set; see the eval
-design). Step 5 is written and tested against a simulated model and network: `verificar` puts
-one item per entry in the queue, and a first-verification mode builds the evidence for entries
-that have none. It has not run on the live pages yet. Written 2 Dec 2026.
+Status: steps 1 to 5 are done. fontes-v2 beat the baselines on the test set (see the eval
+design), and on 2 Dec 2026 `verificar` ran on the 15 live entries and the author approved all
+of them through the queue (two redone by hand after rejecting the agent's item; D05 corrected;
+T05 then extended by hand and re-approved). Remaining: the demo video. Written 2 Dec 2026.
 
 ## Why
 
@@ -268,7 +268,7 @@ a person reads each item. The eval suite includes pages with planted instruction
    result into `inconclusivo` when a passage is not on any page opened in the run, a field is
    not allowed, a reference was not opened with status 200, or text changes without English.
    Model set by `FONTES_MODELO` (default `claude-sonnet-5-5`), key from `ANTHROPIC_API_KEY`.
-5. First run on the live pages, approved by the author. **Written, not yet run:**
+5. First run on the live pages, approved by the author. **Done on 2 Dec 2026:**
    `src/verificacao.py`, `python3 src/manutencao.py verificar`. Per entry: same text as the
    approved copy and unchanged entry → `sem_mudanca` built by code, no model; no evidence yet
    (or the entry was edited by hand) → `prompts/primeira-v1.md`, which ties every sentence to a
