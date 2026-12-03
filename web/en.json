@@ -165,7 +165,7 @@
     },
     "T05": {
       "titulo": "Search for jobs on Portal Emprega Brasil",
-      "orientacao": "Access Portal Emprega Brasil — Trabalhador with your GOV.BR account to search for vacancies matching your professional profile and to see the employment services available.",
+      "orientacao": "Access Portal Emprega Brasil — Trabalhador with your GOV.BR account to search for vacancies matching your professional profile and to see the employment services available. Access requires a gold-level GOV.BR account.",
       "aviso": "The assistant does not send résumés or guarantee vacancies or hiring."
     }
   }
