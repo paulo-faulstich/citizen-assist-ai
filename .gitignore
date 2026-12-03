@@ -13,6 +13,9 @@ playwright-report/
 test-results/
 *.log
 /tmp/
+data/manutencao/execucoes/
+data/manutencao/fila/
+data/manutencao/decididos/
 
 # Local configuration and credentials
 .env

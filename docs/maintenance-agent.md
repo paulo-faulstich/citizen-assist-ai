@@ -1,6 +1,8 @@
 # Source maintenance agent: specification
 
-Status: specification only. Nothing in this document is built yet. Written 2 Dec 2026.
+Status: steps 1 and 2 of the build order are done: reading the pages, the evidence file, and
+the approval queue with its gate, usable by a person without a model. The agent itself is not
+built yet. Written 2 Dec 2026.
 
 ## Why
 
@@ -34,6 +36,7 @@ entry says, and that difference is the main thing the agent has to get right.
 
 | Class | Meaning | What goes to the queue | What approval can change |
 | --- | --- | --- | --- |
+| `primeira_verificacao` | The entry has no evidence yet. Each sentence is tied to a passage for the first time | Claims and passages | Check date, stored evidence |
 | `sem_mudanca` | Main text equals the last approved copy | Confirmation of the re-check | Check date |
 | `cosmetica` | Text differs (wording, order, layout); every claim of the entry is still supported | Confirmation, with the new supporting passages | Check date, stored evidence |
 | `fora_da_entrada` | The page changed in substance (a requirement, a deadline, a channel), but no claim of the entry is affected | Confirmation, with a cited note of what changed | Check date, stored evidence |
@@ -97,7 +100,9 @@ first run is also the author's pending re-check of the 15 entries.
 2. **Extract (code).** Main content to plain text with the standard library parser. Fields
    that change every day are removed before comparing: the star rating and its count, share
    links, cookie banner. "Última Modificação", present on service pages, is read as a signal
-   and kept out of the hash.
+   and kept out of the hash. Elements hidden with inline style or the `hidden` attribute are
+   dropped and counted. The hash covers the text and the target of every link, so a link
+   that points somewhere new counts as a change even when its label is the same.
 3. **Short circuit (code).** Same final URL, status 200 and text hash equal to the approved
    copy: `sem_mudanca`. The model is not called.
 4. **Investigate (model).** Otherwise the model receives the entry, its claims with the
@@ -152,8 +157,8 @@ carries the English text for `web/en.json`, so the two layers never disagree aft
 
 Code that runs on every result before it reaches the queue. The model cannot skip it.
 
-- Every `trecho` is found word for word (after whitespace normalisation) in text fetched in
-  this run through the tools. A passage that is not on the page rejects the whole result.
+- Every `trecho` has at least 20 characters and is found word for word (after whitespace
+  normalisation) in text fetched in this run through the tools. A passage that is not on the page rejects the whole result.
 - Every proposed sentence with `origem: pagina` has a passage.
 - Only `orientacao`, `aviso`, `referencia` and `fonte` can be proposed.
 - A proposed `referencia` is HTTPS, on GOV.BR, was opened in this run and returned 200.
@@ -179,10 +184,27 @@ the capture date.
   verified is that copy.
 - An item expires after 7 days, or as soon as the entry differs from the hash it was built on.
   An expired item cannot be approved. The run has to be repeated.
-- The reviewer can edit the proposed text before approving. Edited sentences are marked as
-  written by the person and keep or lose their passage as the person decides.
+- To change a proposal, the reviewer edits the item file. The gate runs again on approval and
+  the history records the hash of the file as it was approved.
+- An `inconclusivo` item cannot be approved, only discarded with a reason.
 
-First interface: the terminal (`python3 src/sistema.py --fila`). A review screen comes later,
+First interface: the terminal. Maintenance has its own entry point so that `sistema.py`
+never imports code that reaches the network.
+
+```bash
+python3 src/manutencao.py capturar            # open the 14 pages, keep a copy of this run
+python3 src/manutencao.py ler G05 prata       # lines of the copy that contain a term
+python3 src/manutencao.py rechecar G05        # a person ties each sentence to a passage
+python3 src/manutencao.py fila                # items and whether each passes the gate
+python3 src/manutencao.py revisar <item> --por "Name"   # approve or reject
+```
+
+`rechecar` is the path without a model. It handles the confirmation classes only: if the
+person finds the entry wrong or the page moved, it stops and nothing is queued. The agent
+will write items in the same format, and they pass the same gate.
+
+Run copies (`data/manutencao/execucoes/`), the queue and decided items stay out of git.
+`data/evidencias.json` and `data/manutencao/historico.jsonl` are committed. A review screen comes later,
 served by a separate maintenance command on another port, so the citizen server never gains
 a route that writes.
 
@@ -232,9 +254,11 @@ a person reads each item. The eval suite includes pages with planted instruction
 
 ## Build order
 
-1. Fetch, extract, volatile fields, hashes, evidence file with validation. No model.
+1. Fetch, extract, volatile fields, hashes, evidence file with validation. No model. **Done:**
+   `src/fontes.py`, `src/evidencias.py`, `python3 src/manutencao.py capturar`.
 2. Queue, terminal approval, history, apply with the gate. A person can already re-check an
-   entry by hand through it.
+   entry by hand through it. **Done:** `src/fila.py`, commands `ler`, `rechecar`, `fila`,
+   `revisar`.
 3. Eval harness, mutation recipes, development and test cases, the two baselines. No model.
 4. Prompt `fontes-v1` and the loop (Messages API with tool use, no framework).
 5. First run on the live pages, approved by the author.

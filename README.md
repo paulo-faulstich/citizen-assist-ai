@@ -64,8 +64,14 @@ salary bonus, job search).
   serves a fixed list of routes, logs no queries and rejects foreign `Host` and `Origin`
   headers. It is for local use and must not be exposed to the internet.
 
-No dependencies are needed to run or evaluate it. There are no external calls, cookies, login
-or telemetry, and questions are not stored.
+No dependencies are needed to run or evaluate it. Answering makes no external calls, and there
+are no cookies, login or telemetry; questions are not stored.
+
+**Source maintenance (in progress).** [`src/manutencao.py`](src/manutencao.py) reopens the 14
+official pages and keeps a queue where a person ties each sentence of an entry to a passage of
+the page and approves the new check date. It is the only code that opens the network, and the
+answer path never imports it (a test checks this). An agent that proposes these updates is
+being built; see [`docs/maintenance-agent.md`](docs/maintenance-agent.md).
 
 ## Languages
 
@@ -111,7 +117,7 @@ Do not type personal data in either interface.
 ## Evaluation
 
 ```bash
-python3 -m unittest discover -s tests -v    # 36 tests
+python3 -m unittest discover -s tests -v    # 101 tests
 python3 src/avaliar.py                      # writes docs/resultados/
 ```
 
