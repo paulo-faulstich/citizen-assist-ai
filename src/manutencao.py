@@ -9,6 +9,7 @@ rede. Nenhum comando aqui chama modelo.
   rechecar   uma pessoa confere uma entrada contra a cópia e cria um item na fila
   fila       lista os itens e diz se cada um passa no portão
   revisar    mostra um item; aprovar escreve base, inglês, evidências e histórico
+  tela       abre a tela de revisão da fila no navegador (porta 8766, só local)
 """
 import argparse
 from dataclasses import asdict
@@ -319,6 +320,10 @@ def main(argv=None):
     c = comandos.add_parser('verificar', help='Capturar e pôr na fila um item por entrada (chama o modelo onde o texto mudou).')
     c.add_argument('--id', action='append', help='Só esta entrada (pode repetir).')
     comandos.add_parser('fila', help='Listar os itens e o estado no portão.')
+    c = comandos.add_parser('tela', help='Tela de revisão da fila no navegador (só local, não chama modelo).')
+    c.add_argument('--porta', type=int, default=8766)
+    c.add_argument('--abrir', action='store_true', help='Abrir no navegador.')
+    c.add_argument('--por', help='Nome de quem decide (padrão: user.name do git).')
     c = comandos.add_parser('revisar', help='Mostrar um item e aprovar ou rejeitar.')
     c.add_argument('item')
     c.add_argument('--por', help='Nome de quem decide; vai para o histórico (padrão: user.name do git).')
@@ -384,6 +389,13 @@ def main(argv=None):
             item = fila_mod.ler_json(caminho)
             print(f"{caminho.stem:32} {item.get('classe', '?'):20} {fila_mod.estado_item(repo, caminho)}")
         return 0
+    if args.comando == 'tela':
+        from servidor_revisao import iniciar
+        por = args.por or quem_decide(repo)
+        if not por:
+            print('Informe quem decide com --por, ou configure user.name no git.', file=sys.stderr)
+            return 2
+        return iniciar(repo, por, args.porta, args.abrir)
     por = args.por or quem_decide(repo)
     if not por:
         print('Informe quem decide com --por, ou configure user.name no git.', file=sys.stderr)

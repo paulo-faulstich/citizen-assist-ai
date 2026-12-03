@@ -84,7 +84,8 @@ class Base(unittest.TestCase):
 class AprovacaoTests(Base):
     def test_primeira_verificacao_so_muda_a_data(self):
         nova,alterados=fila.aprovar(self.repo,self.item(),'Revisor')
-        self.assertEqual(alterados,['verificado_em'])
+        # A data só aparece como alterada se a base ainda não estava checada hoje.
+        self.assertEqual(alterados,[] if self.registro['verificado_em']==HOJE.isoformat() else ['verificado_em'])
         depois=json.loads(self.repo.base.read_text(encoding='utf-8'))
         esperado=json.loads(json.dumps(self.base_json))
         next(r for r in esperado['registros'] if r['id']=='G05')['verificado_em']=HOJE.isoformat()

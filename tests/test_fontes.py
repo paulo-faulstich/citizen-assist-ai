@@ -160,7 +160,7 @@ class TrechoTests(unittest.TestCase):
 
 class IsolamentoTests(unittest.TestCase):
     """A resposta ao cidadão não importa nada que acesse a rede ou a manutenção."""
-    PROIBIDOS={'fontes','evidencias','manutencao','fila','urllib.request','urllib.error','socket','http.client','ssl'}
+    PROIBIDOS={'fontes','evidencias','manutencao','fila','servidor_revisao','verificacao','agente_fontes','urllib.request','urllib.error','socket','http.client','ssl'}
 
     def importados(self,arquivo,vistos=None):
         vistos=vistos if vistos is not None else set()

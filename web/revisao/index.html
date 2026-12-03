@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source review — Citizen Assist AI</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/revisao.css">
+<script src="/revisao.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="brand">
+    <img src="/favicon.svg" alt="" width="44" height="42">
+    <span class="brand-copy"><strong>Citizen Assist AI</strong><small>Source review</small></span>
+  </div>
+  <div class="reviewer" id="revisor" aria-live="polite"></div>
+</header>
+
+<main class="layout">
+  <aside class="side glass">
+    <section class="progress-block" aria-labelledby="t-fontes">
+      <div class="row">
+        <h2 id="t-fontes">Sources</h2>
+        <span class="muted small" id="resumo-fontes"></span>
+      </div>
+      <div class="bar" aria-hidden="true"><span id="barra"></span></div>
+    </section>
+
+    <section class="group" id="g-decidir" aria-labelledby="t-decidir">
+      <h2 class="group-title" id="t-decidir">Needs a decision <span class="count" id="c-decidir">0</span></h2>
+      <ul class="queue" id="fila-decidir"></ul>
+    </section>
+
+    <section class="group" id="g-confirmar" aria-labelledby="t-confirmar">
+      <h2 class="group-title" id="t-confirmar">Confirm only <span class="count soft" id="c-confirmar">0</span></h2>
+      <p class="hint muted">The page still supports every sentence.</p>
+      <ul class="queue" id="fila-confirmar"></ul>
+      <button type="button" class="more" id="mais-confirmar" hidden></button>
+    </section>
+
+    <p class="empty muted" id="fila-vazia" hidden>Nothing waiting. Every entry has an approved check.</p>
+
+    <details class="history-box" id="caixa-historico">
+      <summary>History <span class="muted" id="c-hist"></span></summary>
+      <ol class="history" id="historico"></ol>
+    </details>
+  </aside>
+
+  <section class="glass detail" id="detalhe" aria-live="polite">
+    <p class="muted placeholder" id="sem-item">Select an item in the queue.</p>
+    <article id="item" hidden>
+      <header class="item-head">
+        <div>
+          <p class="meta" id="i-meta"></p>
+          <h1 id="i-titulo"></h1>
+        </div>
+        <span class="tag" id="i-classe"></span>
+      </header>
+
+      <p class="summary" id="i-resumo"></p>
+      <p class="blocked" id="i-portao" hidden></p>
+
+      <section class="card change-card" id="b-mudanca" hidden>
+        <h3>What changes</h3>
+        <div id="i-mudancas"></div>
+        <details class="english" id="b-ingles" hidden>
+          <summary>English text</summary>
+          <p id="i-ingles"></p>
+        </details>
+      </section>
+
+      <details class="card evidence" id="b-evidencias">
+        <summary>
+          <span class="ev-title">Evidence</span>
+          <span class="muted" id="i-ev-resumo"></span>
+        </summary>
+        <ul class="evidence-list" id="i-frases"></ul>
+      </details>
+
+      <details class="note-box" id="b-nota">
+        <summary>Agent's full note</summary>
+        <p id="i-nota"></p>
+      </details>
+    </article>
+
+    <footer class="decision" id="barra-decisao" hidden>
+      <div class="reject-box" id="caixa-rejeicao" hidden>
+        <input id="motivo" type="text" placeholder="Why reject? Goes to the history" aria-label="Reason for rejecting">
+      </div>
+      <p class="feedback" id="retorno" role="status"></p>
+      <div class="decision-row">
+        <p class="date-line" id="i-data"></p>
+        <div class="buttons">
+          <a class="source-link" id="i-pagina" target="_blank" rel="noopener noreferrer">Official page ↗</a>
+          <button type="button" class="btn ghost-btn" id="rejeitar">Reject</button>
+          <button type="button" class="btn primary" id="aprovar">Approve</button>
+        </div>
+      </div>
+    </footer>
+  </section>
+</main>
+</body>
+</html>
