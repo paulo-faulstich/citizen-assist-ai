@@ -67,7 +67,7 @@ class MotorTests(unittest.TestCase):
         self.assertNotEqual(*outputs)
         for texto in outputs:
             self.assertIn(r.registros[0]['referencia'], texto)
-            self.assertIn('2026-11-08', texto)
+            self.assertIn(r.registros[0]['verificado_em'], texto)
             self.assertIn('não oficial', texto)
 
     def test_base_antiga_avisa_e_data_nao_pode_ser_futura(self):

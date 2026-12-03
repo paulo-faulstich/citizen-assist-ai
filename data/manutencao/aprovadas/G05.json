@@ -1,0 +1,66 @@
+{
+  "url": "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica",
+  "capturada_em": "2026-12-02",
+  "titulo": "Assinatura Eletrônica — Governo Digital",
+  "texto": "[imagem: Banner decorativo com o texto 'Banner Assinatura Eletrônica']\nO que é e para que serve?\nA assinatura eletrônica permite que você assine um documento em meio digital a partir da sua conta gov.br.\nValidade da Assinatura Eletrônica\nO documento com a assinatura digital tem a mesma validade de um documento com assinatura física e é regulamentado pelo Decreto nº 10.543, de 13/11/2020.\nQuem pode usar o serviço?\nPara utilizar este serviço, você precisa ter uma conta gov.br nível prata ou ouro.\nClique aqui para verificar se sua conta está validada para utilizar a assinatura gov.br.\n[imagem: Desenho vetorial de uma mulher trabalhando com o notebook, a esquerda três documentos de assinatura]\n[imagem: Banner com link para a página Saiba mais sobre a Assinatura Eletrônica]\nConheça as etapas para a realização deste serviço\nEtapa 1\nAcesse o Portal de Assinatura Eletrônica utilizando a sua conta gov.br ou baixe o aplicativo gov.br em Android e iOS.\n[imagem: Fundo branco com três traços azuis]\nCertifique-se de que sua conta gov.br está validada para realizar a assinatura digital.\nCaso você não tenha uma conta gov.br: acesse o portal gov.br e crie uma conta “prata” ou “ouro” (saiba mais).\n[imagem: Desenho vetorial de pessoas trabalhando com dispositivos eletrônicos]\nEtapa 2\nFaça o login na sua conta gov.br usando seu CPF e senha\n[imagem: Fundo branco com três traços azuis]\nCaso tenha habilitado o código de verificação em duas etapas, digite o código recebido. Após o login, você será direcionado para a tela de \"Assinatura de documento\"\n[imagem: Ilustração de uma pessoa com o notebook, efetuando autenticando no GOV.BR]\nEtapa 3\nAdicione o arquivo que será assinado\n[imagem: Fundo branco com três traços azuis]\nClique em “Escolher arquivo” e selecione um arquivo do computador, celular ou tablet. Os arquivos devem ter extensão .DOC ou .DOCX ou .ODT ou .JPG ou .PNG ou .PDF, com até 100MB.\n[imagem: Pessoa no computador com um copo; arquivos DOC, DOCX, ODT, JPG, PNG e PDF ao lado.]\nEtapa 4\nEscolha o local da sua assinatura no documento\n[imagem: Fundo branco com três traços azuis]\nClique no documento para definir onde sua assinatura vai ser posicionada. Em seguida, clique em “Assinar digitalmente” para validar a assinatura\n[imagem: Desenho vetorial de pessoas trabalhando com dispositivos eletrônicos]\nEtapa 5\nAssine o documento\n[imagem: Fundo branco com três traços azuis]\nPara receber o código de autorização no seu aplicativo gov.br, é preciso que você acesse as configurações do seu celular e permita o recebimento das notificações do aplicativo gov.br.\nVocê verá uma mensagem de sucesso e será redirecionado para a página de onde deverá baixar o documento assinado.\n[imagem: Pessoa pega código no app GOV.BR no celular e insere no notebook]\nEtapa 6\nBaixe o documento assinado\n[imagem: Fundo branco com três traços azuis]\nClique no ícone\n[imagem: ícone de download]\npara baixar o arquivo assinado e escolha o local para salvar seu arquivo.\nAtenção: Não utilize a função de imprimir o arquivo para salvar, pois o arquivo salvo dessa forma não incluirá a assinatura e o documento impresso não possui validade.\n[imagem: Pessoa no celular e escrevendo em caderno; ícone de download ao lado]\nEtapa 7\nConsultar assinatura do documento\n[imagem: Fundo branco com três traços azuis]\nVerifique a assinatura no endereço https://validar.iti.gov.brou no app VALIDAR, que pode ser baixado gratuitamente em Android e iOS.\nTambém é possível verificar a assinatura no portal de assinatura, basta adicionar o arquivo assinado e as assinaturas serão listadas próximas ao documento, no campo “Assinado digitalmente por\".\n[imagem: Desenho vetorial de pessoas trabalhando com dispositivos eletrônicos]\nSaiba como importar os Certificados do gov.br no Adobe Acrobat Reader\n[imagem: Banner com link para a página Saiba mais sobre a Assinatura Eletrônica]\n[imagem: Banner com link para a página Assinatura Eletrônica GOV.BR - Integração para órgãos e entes públicos]",
+  "links": [
+    [
+      "assinatura eletrônica",
+      "http://assinador.iti.br/"
+    ],
+    [
+      "Decreto nº 10.543, de 13/11/2020",
+      "http://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2020/Decreto/D10543.htm"
+    ],
+    [
+      "Clique aqui",
+      "https://confiabilidades.acesso.gov.br/"
+    ],
+    [
+      "",
+      "https://www.gov.br/governodigital/pt-br/assinatura-eletronica/saiba-mais-sobre-a-assinatura-eletronica/"
+    ],
+    [
+      "Portal de Assinatura Eletrônica",
+      "http://assinador.iti.br/"
+    ],
+    [
+      "Android",
+      "https://play.google.com/store/apps/details?id=br.gov.meugovbr"
+    ],
+    [
+      "iOS",
+      "https://apps.apple.com/br/app/gov-br/id1506827551"
+    ],
+    [
+      "saiba mais",
+      "https://confiabilidades.acesso.gov.br/"
+    ],
+    [
+      "https://validar.iti.gov.br",
+      "https://validar.iti.gov.br/"
+    ],
+    [
+      "Android",
+      "https://play.google.com/store/apps/details?id=br.gov.iti.verificadoricpbrasil"
+    ],
+    [
+      "iOS",
+      "https://apps.apple.com/br/app/validar-qrcode/id1489368263"
+    ],
+    [
+      "Saiba como importar os Certificados do gov.br no Adobe Acrobat Reader",
+      "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica/saiba-como-importar-os-certificados-do-gov-br-no-adobe-acrobat-reader"
+    ],
+    [
+      "",
+      "https://www.gov.br/governodigital/pt-br/assinatura-eletronica/saiba-mais-sobre-a-assinatura-eletronica/"
+    ],
+    [
+      "",
+      "https://www.gov.br/governodigital/pt-br/assinatura-eletronica/assinatura-eletronica-para-orgaos"
+    ]
+  ],
+  "texto_sha256": "f8b7cc8f8f2c25aa25415d5bb59e39839a7796041fabf4d71023a8fc4e536d78",
+  "extrator": 2
+}

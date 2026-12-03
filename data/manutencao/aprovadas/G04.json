@@ -1,0 +1,34 @@
+{
+  "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas",
+  "capturada_em": "2026-12-02",
+  "titulo": "Ativar a verificação em duas etapas — Governo Digital",
+  "texto": "[imagem: Fundo branco com duas setas azuis apontadas para o lado direito e com três retângulos na vertical. Texto: Ativar a verificação em duas etapas]\nO QUE É?\nA verificação em duas etapas da conta gov.br é um recurso que acrescenta uma camada adicional de segurança para sua conta. Também conhecida como duplo fator de autenticação, ou até 2FA, esta funcionalidade é amplamente utilizada no processo de autenticação de login para trazer mais segurança ao usuário.\nAo ativar esta funcionalidade, sempre que você acessar algum serviço com a sua conta gov.br, será necessário inserir um código de acesso gerado no seu aplicativo gov.br. Assim, mesmo que um terceiro mal-intencionado tenha acesso ao seu CPF e a sua senha, ou ao seu banco ou certificado digital, ele não poderá acessar sua conta sem o código de acesso.\nO QUE EU PRECISO?\nVocê pode ativar ou desativar a verificação em duas etapas da sua conta gov.br a qualquer momento. Porém, para utilizar o recurso, são necessários alguns requisitos:\n[imagem: Conta Prata ou Ouro]\nPara ativar a verificação em duas etapas é necessário possuir uma conta gov.br nível Prata ou Ouro. O grau de segurança no processo de validação desses níveis evita fraudes no uso deste recurso.\nAtenção: Recomendamos que as contas de nível ouro ativem a verificação em duas etapas para garantir uma camada de segurança extra à sua conta\nCaso tenha alguma dúvida para aumentar o nível de sua conta gov.br, acesse:\nDúvidas para aumentar o nível da conta gov.br\n[imagem: Aplicativo gov.br]\nÉ necessário instalar o aplicativo gov.br em seu dispositivo móvel e realizar o login nele com a sua conta gov.br. É nele que você vai gerar o código de acesso. O aplicativo está disponível nas lojas de aplicativos abaixo:\n[imagem: Instalar o aplicativo gov.br em dispositivo android]\n[imagem: Instalar o aplicativo gov.br em dispositivo ios]\nEm seu primeiro acesso ao aplicativo gov.br, o seu dispositivo será vinculado à sua conta gov.br.Apenas poderá haver um único dispositivo vinculado por vez. Desta forma, a segurança do processo será mantida e o código de acesso apenas será gerado neste dispositivo.\nCaso tenha alguma dificuldade para realizar o reconhecimento facial, acesse:\nDúvidas no reconhecimento facial\n[imagem: Hora sincronizada]\nPara que o código seja gerado corretamente no aplicativo, é necessário que a data e a hora em seu dispositivo estejam sincronizadas com a internet.\nCOMO USAR?\nAtenção: A verificação em duas etapas apenas pode ser ativada no aplicativo gov.br.\nPara ativar, acesse o seu aplicativo gov.br e em Segurança da conta, habilite a Verificação em duas etapas. Pronto! Sua conta já está mais segura.\n[imagem: Habilitar a verificação em duas etapas]\nQuando acessar a sua conta gov.br será necessário gerar o código em seu aplicativo gov.br.\n[imagem: Imagem apresentando a solicitação do código de acesso ao realizar o login]\nNo seu aplicativo gov.br, gere um código de acesso e use esse código para acessar a sua conta.\nAtenção: O código pode ser gerado dentro do app ou em sua tela de login. Se estiver acessando o serviço no seu celular, também é possível gerar o código no texto em azul na própria tela de solicitação do código.\n[imagem: Gerar código de acesso na tela de login do app, no Início ou na tela de solicitação do código, em Gerar código de acesso]\nCadastre um e-mail de recuperação para ajudar você caso tenha dificuldades para gerar o código de acesso.\nSaiba mais\n[imagem: Imagem apresentando a mensagem de verificação em duas etapas ativada e sugerindo o cadastro do e-mail de recuperação]\nAtenção: Não remova o aplicativo gov.br ou troque de dispositivo celular com a verificação em duas etapas ativa ou ficará sem acesso a sua conta gov.br! Neste caso siga as orientações ao final desta página.\nGESTÃO DE DISPOSITIVOS\nNo acesso à conta gov.br em um novo dispositivo ou navegador com a verificação em duas etapas habilitada, será possível marcar a opção para que não seja mais solicitado o código para este dispositivo específico.\n[imagem: Imagem apresentando a opção para não solicitar o código novamente]\nDesta forma, este será considerado um dispositivo confiável e estará disponível na lista de dispositivos autorizados. Para acessar a lista, acesse Segurança da conta e, em Verificação em duas etapas, abra Dispositivos autorizados.\n[imagem: Dispositivos autorizados acessando pelo navegador]\nAtualmente, somente é possível remover um dispositivo autorizado ao remover todos ao mesmo tempo. Para isso, acesse Dispositivos autorizadosno aplicativo gov.br e clique em Excluir todos.\n[imagem: Dispositivos autorizados acessando pelo aplicativo]\nAtenção: Caso clique em Sair e desvincular sua conta deste aparelho ou desative a verificação em duas etapas no aplicativo gov.br, todos os dispositivos autorizados serão excluidos.\nDESATIVAR\nCaso deseje desativar a verificação em duas etapas, siga os passos abaixo:\n[imagem: Desativar a verificação em duas etapas]\nDesativar a verificação em duas etapas",
+  "links": [
+    [
+      "Dúvidas para aumentar o nível da conta gov.br",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/duvidas-para-aumentar-o-nivel-da-conta-gov.br"
+    ],
+    [
+      "",
+      "https://play.google.com/store/apps/details?id=br.gov.meugovbr&amp;hl=pt_BR&amp;gl=US"
+    ],
+    [
+      "",
+      "https://apps.apple.com/br/app/gov-br/id1506827551"
+    ],
+    [
+      "Dúvidas no reconhecimento facial",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-no-aplicativo-gov.br/duvidas-no-reconhecimento-facial"
+    ],
+    [
+      "Saiba mais",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas/cadastrar-e-mail-de-recuperacao-no-app-gov.br/cadastrar-e-mail-de-recuperacao-no-app-gov.br"
+    ],
+    [
+      "Desativar a verificação em duas etapas",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/desativar-a-verificacao-em-duas-etapas"
+    ]
+  ],
+  "texto_sha256": "fccb307ecc924710e94a82388443df87cb61720e0429bd052df31e5f302f8171",
+  "extrator": 2
+}

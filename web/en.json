@@ -140,7 +140,7 @@
     },
     "D05": {
       "titulo": "Find the agency that issues the CIN",
-      "orientacao": "The CIN is issued by the civil identification agencies of the states and the Federal District. Contact the agency in your state for scheduling and documents.",
+      "orientacao": "The CIN is issued by the civil identification agencies of the states and the Federal District. Check with the agency in your federative unit to find out where to get the CIN, and bring your updated birth or marriage certificate.",
       "aviso": "This assistant does not provide local schedules or guarantee immediate issuance."
     },
     "T01": {

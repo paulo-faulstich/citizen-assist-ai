@@ -117,7 +117,7 @@ Do not type personal data in either interface.
 ## Evaluation
 
 ```bash
-python3 -m unittest discover -s tests -v    # 136 tests
+python3 -m unittest discover -s tests -v    # 135 tests
 python3 src/avaliar.py                      # writes docs/resultados/
 ```
 
@@ -166,9 +166,13 @@ situations.
 
 No model is called at runtime. During development an AI assistant helped research the official
 sources, organise the 15 entries, implement the web interface, prepare the tests and write the
-documentation. The entries were checked against the official pages on 8 Nov 2026 with the
-assistant's help; the project notes record the author's own re-check of each page as still
-pending. The engine was validated with the automated tests and the review described above.
+documentation. The entries were first checked against the official pages on 8 Nov 2026 with the
+assistant's help. On 2 Dec 2026 the author re-checked all 15 against the live pages through the
+maintenance queue: the agent proposed the passage behind each sentence and he approved each
+entry. Two were redone by hand after rejecting the agent's item, and one guidance text (D05)
+was corrected because its page does not mention scheduling. The record is in
+`data/evidencias.json` and `data/manutencao/historico.jsonl`. The engine was validated with the
+automated tests and the review described above.
 
 ## Layout
 

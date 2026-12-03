@@ -223,7 +223,7 @@ def rechecar(repo, ident, por_entrada=input, saida=sys.stdout, pasta=None, hoje=
     destino = fila_mod.gravar_item(repo, item)
     estado = fila_mod.estado_item(repo, destino, hoje)
     print(f"\nItem criado: {item['id_item']} ({classe}). Portão: {estado}", file=saida)
-    print(f"Para decidir: python3 src/manutencao.py revisar {item['id_item']} --por \"Seu nome\"", file=saida)
+    print(f"Para decidir: python3 {RAIZ/'src/manutencao.py'} revisar {item['id_item']}", file=saida)
     return destino
 
 
@@ -292,6 +292,16 @@ def revisar(repo, nome, por, por_entrada=input, saida=sys.stdout, hoje=None):
     return 0
 
 
+def quem_decide(repo):
+    """Nome de quem aprova: o user.name do git do repositório."""
+    import subprocess
+    try:
+        r = subprocess.run(['git', '-C', str(repo.raiz), 'config', 'user.name'], capture_output=True, text=True, timeout=5)
+    except (OSError, subprocess.SubprocessError):
+        return ''
+    return r.stdout.strip()
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Manutenção das fontes oficiais. Só revisar com aprovação altera a base.')
     parser.add_argument('--raiz', type=Path, default=RAIZ, help=argparse.SUPPRESS)
@@ -311,7 +321,7 @@ def main(argv=None):
     comandos.add_parser('fila', help='Listar os itens e o estado no portão.')
     c = comandos.add_parser('revisar', help='Mostrar um item e aprovar ou rejeitar.')
     c.add_argument('item')
-    c.add_argument('--por', required=True, help='Nome de quem decide; vai para o histórico.')
+    c.add_argument('--por', help='Nome de quem decide; vai para o histórico (padrão: user.name do git).')
     args = parser.parse_args(argv)
     repo = Repositorio(args.raiz)
     try:
@@ -360,8 +370,9 @@ def main(argv=None):
             return 2
         prontos = sum(e == 'pronto' for *_, e in linhas)
         print(f'\n{len(linhas)} itens na fila, {prontos} prontos para aprovar. Nada foi alterado na base.')
-        print('Para ver: python3 src/manutencao.py fila')
-        print('Para decidir: python3 src/manutencao.py revisar <item> --por "Seu nome"')
+        print(f"Para ver: python3 {RAIZ/'src/manutencao.py'} fila")
+        for ident, classe, caminho, estado in linhas:
+            print(f"Para decidir {ident}: python3 {RAIZ/'src/manutencao.py'} revisar {caminho.stem}")
         return 0
     if args.comando == 'rechecar':
         return 0 if rechecar(repo, ident, pasta=args.execucao) else 1
@@ -373,7 +384,11 @@ def main(argv=None):
             item = fila_mod.ler_json(caminho)
             print(f"{caminho.stem:32} {item.get('classe', '?'):20} {fila_mod.estado_item(repo, caminho)}")
         return 0
-    return revisar(repo, args.item, args.por)
+    por = args.por or quem_decide(repo)
+    if not por:
+        print('Informe quem decide com --por, ou configure user.name no git.', file=sys.stderr)
+        return 2
+    return revisar(repo, args.item, por)
 
 
 if __name__ == '__main__':

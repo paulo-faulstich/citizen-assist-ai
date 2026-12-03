@@ -61,7 +61,7 @@
       "orientacao": "Entre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.",
       "fonte": "Criar sua conta GOV.BR",
       "referencia": "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Não informe CPF ou senha neste protótipo."
     },
     {
@@ -82,7 +82,7 @@
       "orientacao": "Na entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.",
       "fonte": "Recuperar senha da conta gov.br",
       "referencia": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Os métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente."
     },
     {
@@ -103,7 +103,7 @@
       "orientacao": "A conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.",
       "fonte": "Saiba mais sobre os níveis da conta gov.br",
       "referencia": "https://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "A possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade."
     },
     {
@@ -124,7 +124,7 @@
       "orientacao": "No aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.",
       "fonte": "Ativar a verificação em duas etapas",
       "referencia": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Consulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo."
     },
     {
@@ -145,7 +145,7 @@
       "orientacao": "A assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.",
       "fonte": "Assinatura Eletrônica",
       "referencia": "https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Confirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos."
     },
     {
@@ -166,7 +166,7 @@
       "orientacao": "Na página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.",
       "fonte": "Meu CPF — Receita Federal",
       "referencia": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Situação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente."
     },
     {
@@ -187,7 +187,7 @@
       "orientacao": "Consulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.",
       "fonte": "Atualizar CPF",
       "referencia": "https://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Confira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente."
     },
     {
@@ -208,7 +208,7 @@
       "orientacao": "Use o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.",
       "fonte": "Obter Cartão de CPF",
       "referencia": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Preencha dados pessoais apenas no serviço oficial, nunca neste protótipo."
     },
     {
@@ -229,7 +229,7 @@
       "orientacao": "Acesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.",
       "fonte": "Inscrever Cidadão no Cadastro de Pessoas Físicas",
       "referencia": "https://www.gov.br/pt-br/servicos/inscrever-no-cpf",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Requisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior."
     },
     {
@@ -247,10 +247,10 @@
         "nova identidade",
         "emitir cin"
       ],
-      "orientacao": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para agendamento e documentação.",
+      "orientacao": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.",
       "fonte": "Onde emitir a nova Carteira de Identidade",
       "referencia": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Este assistente não informa agenda local nem garante emissão imediata."
     },
     {
@@ -271,7 +271,7 @@
       "orientacao": "Acesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.",
       "fonte": "Obter a Carteira de Trabalho",
       "referencia": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Dados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos."
     },
     {
@@ -292,7 +292,7 @@
       "orientacao": "Consulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.",
       "fonte": "Solicitar o Seguro-Desemprego",
       "referencia": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "O assistente não decide se você tem direito ao benefício nem calcula valores."
     },
     {
@@ -313,7 +313,7 @@
       "orientacao": "A liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.",
       "fonte": "Solicitar o Seguro-Desemprego",
       "referencia": "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "O protótipo não acessa pedidos pessoais nem confirma pagamentos."
     },
     {
@@ -334,7 +334,7 @@
       "orientacao": "Use a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.",
       "fonte": "Receber o Abono Salarial",
       "referencia": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "Calendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento."
     },
     {
@@ -356,7 +356,7 @@
       "orientacao": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis.",
       "fonte": "Acessar Portal Emprega Brasil — Trabalhador",
       "referencia": "https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador",
-      "verificado_em": "2026-11-08",
+      "verificado_em": "2026-12-02",
       "aviso": "O assistente não envia currículos nem garante vagas ou contratação."
     }
   ]

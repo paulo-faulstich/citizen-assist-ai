@@ -1,0 +1,34 @@
+{
+  "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
+  "capturada_em": "2026-12-02",
+  "titulo": "Recuperar senha da conta gov.br — Governo Digital",
+  "texto": "[imagem: Fundo branco com duas setas azuis apontadas para o lado direito e com três retângulos na vertical. Texto: Recuperar senha da conta gov.br]\nVamos te ajudar a recuperar a sua senha! Primeiro, escolha abaixo por onde vai seguir o processo de recuperação.\nAtenção: Após abrir uma das opções abaixo, volte nessa página aqui para seguir as orientações seguintes!\n[imagem: Acesse pelo navegador]\n[imagem: Instale o aplicativo gov.br disponível no google play]\n[imagem: Instale o aplicativo gov.br disponível na app store]\nOrientações\n[imagem: Digite o cpf e clique em continuar. Caso ainda não exista uma conta para este CPF, você deverá criar a conta primeiro. Se a conta já existir, você poderá digitar a senha ou continuar o processo de recuperação. Em seguida, clique em esqueci minha senha.]\nOPÇÕES DISPONÍVEIS\nOs melhores métodos serão apresentados para você primeiro. O nível da sua conta poderá ser aumentado ou reduzido, a depender do seu nível atual e do método usado.\n[imagem: Reconhecimento facial]\nSe estiver no navegador: Use o aplicativo gov.br, na opção QR code, para ler o código apresentado na tela e realizar o reconhecimento facial com seu celular.\nSe estiver no celular: Use o aplicativo gov.br para fazer o reconhecimento facial com seu celular.\nDurante o processo de reconhecimento facial, precisaremos comparar a sua foto com as bases biométricas faciais que você tem cadastro para poder prosseguir. Pode ser mais fácil ou mais difícil, a depender da semelhança entre a foto dessa base e a sua foto atual. Saiba mais sobre o reconhecimento facial ao lado.\nDúvidas no reconhecimento facial\nSe não tiver biometria facial nas bases, o reconhecimento facial não estará disponível para você. Se quiser tentar outra opção, clique em \"Não tenho celular\".\n[imagem: Bancos]\nA recuperação por bancos é segura, pois você fará o login no ambiente do banco e após logar, poderá cadastrar a nova senha. Não temos acesso a nenhum dos seus dados bancários.\nImportante: Após clicar no ícone do banco, a página seguinte e todo o procedimento de autenticação necessário será realizado no ambiente do banco, não temos acesso ao procedimento ou aos dados utilizados na autenticação. Se tiver dificuldade nessa etapa, procure o banco que selecionou e solicite esclarecimentos.\n[imagem: E-mail]\nSe não tiver conta em nenhum dos bancos apresentados, clique em “Recuperar de outra forma” e você poderá recuperar sua senha com o e-mail cadastrado. Informe o código recebido no seu e-mail e cadastre uma nova senha.\n[imagem: Celular]\nCaso não tenha acesso ao e-mail cadastrado, clique na opção \"Não tenho acesso a este e-mail\" e você será redirecionado para o fluxo de recuperação pelo celular. Informe o código recebido no seu celular e cadastre uma nova senha.\n[imagem: Formulário de atendimento]\nCaso não tenha acesso ao celular cadastrado, clique na opção \"Não tenho acesso a este celular\". Se não conseguiu recuperar sua senha com as opções apresentadas, ainda poderá registrar uma solicitação de alteração de e-mail cadastrado na conta gov.br em nosso Formulário de Atendimento. Para isso, clique na opção “Ir para o formulário”.\nCaso o titular da conta seja criança ou adolescente ou o representante legal esteja solicitando por meio de procuração, termo de curatela ou similar, leia as orientações abaixo antes de enviar o formulário.\nSolicitar atendimento da conta gov.br para criança ou adolescente\nSolicitar atendimento da conta gov.br para pessoa adulta\nCONFIRA TODAS AS ORIENTAÇÕES NESTE VÍDEO",
+  "links": [
+    [
+      "",
+      "http://acesso.gov.br/"
+    ],
+    [
+      "",
+      "https://play.google.com/store/apps/details?id=br.gov.meugovbr&hl=pt_BR&gl=US"
+    ],
+    [
+      "",
+      "https://apps.apple.com/br/app/gov-br/id1506827551"
+    ],
+    [
+      "Dúvidas no reconhecimento facial",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-no-aplicativo-gov.br/duvidas-no-reconhecimento-facial"
+    ],
+    [
+      "Solicitar atendimento da conta gov.br para criança ou adolescente",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/solicitar-atendimento-da-conta-gov.br-para-outra-pessoa/solicitar-atendimento-da-conta-gov.br-para-crianca-ou-adolescente"
+    ],
+    [
+      "Solicitar atendimento da conta gov.br para pessoa adulta",
+      "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/solicitar-atendimento-da-conta-gov.br-para-outra-pessoa/solicitar-atendimento-da-conta-gov.br-para-pessoa-adulta"
+    ]
+  ],
+  "texto_sha256": "f3711e84640bc159d7875ec30ceb420e1c7d0b899042b1fa86ef0d0d4af661f3",
+  "extrator": 2
+}

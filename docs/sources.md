@@ -1,7 +1,9 @@
 # Verified sources
 
-Every entry in `data/base.json` was written from an official GOV.BR page, checked on 8 Nov 2026
-with the help of an AI assistant. The author's own re-check of each page is still pending.
+Every entry in `data/base.json` was written from an official GOV.BR page, first checked on 8 Nov
+2026 with the help of an AI assistant. On 2 Dec 2026 the author re-checked every page through the
+maintenance queue and approved each entry; the passage behind each sentence is in
+`data/evidencias.json`.
 The texts in the base are original summaries that point to the right channel. They are not
 official service. The pages are in Portuguese.
 
@@ -22,5 +24,6 @@ official service. The pages are in Portuguese.
 | T04 | [Receber o Abono Salarial](https://www.gov.br/pt-br/servicos/receber-o-abono-salarial) |
 | T05 | [Acessar Portal Emprega Brasil — Trabalhador](https://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador) |
 
-The base does not update itself. To refresh an entry, reopen its page, review the content and
-only then change `verificado_em`. Links can redirect and content can change.
+The base does not update itself. `python3 src/manutencao.py verificar` reopens the pages and puts
+one item per entry in a queue; `verificado_em` changes only when a person approves the item.
+Links can redirect and content can change.

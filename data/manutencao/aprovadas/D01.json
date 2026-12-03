@@ -1,0 +1,74 @@
+{
+  "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf",
+  "capturada_em": "2026-12-02",
+  "titulo": "Meu CPF — Receita Federal",
+  "texto": "[imagem: Meu CPF]\n[imagem: Meu CPF]\nMeu CPF\nSeu CPF é a sua identidade!\nO Cadastro de Pessoas Físicas (CPF) contém suas informações pessoais, como nome, data de nascimento, endereço, entre outras. Não há idade mínima para ter um CPF e cidadãos brasileiros ou estrangeiros podem se inscrever, morando no Brasil ou no exterior.\nO número do CPF é único e definitivo para cada cidadão. Se você não sabe o seu número, procure uma de nossas unidades e não esqueça de levar um documento de identificação com foto.\nVocê pode inscrever, consultar e atualizar o seu CPF sem pagar nada.\nServiços\nConsultar CPF\nInscrever-se no CPF\nAtualizar o CPF\nIncluir, alterar ou excluir Nome Social no CPF\nObter o cartão de CPF\nOptar pela ciência eletrônica (DTE)\nProteger meu CPF\nProblemas com seu CPF?\n[imagem: Consultar Situação]\nConsulte a Situação do seu CPF\nO primeiro passo é descobrir o que deu errado. Normalmente o problema está na situação do seu cadastro (CPF). Para saber a situação do seu CPF, clique no botão abaixo.\nConsultar\n[imagem: Consultar Situação]\nPossíveis Situações do CPF\n[imagem: Regular]\nRegular\nEsta situação indica que o cadastro não possui pendências. Atualize o cadastro se trocar de nome ou endereço, por exemplo.\nAtualizar o CPF\n[imagem: Suspenso]\nSuspenso\nEsta situação indica que o cadastro está com informações incorretas ou incompletas. Corrija as informações para voltar à situação REGULAR.\nCorrigir o CPF\n[imagem: Pendente]\nPendente de Regularização\nEsta situação indica que alguma declaração de imposto de renda não foi enviada à Receita Federal. Envie as declarações faltantes para voltar à situação REGULAR.\nFazer a Declaração\n[imagem: Falecido]\nFalecido\nEsta situação indica que a inscrição no CPF está com data de falecimento informada.\n[imagem: Cancelado]\nCancelado\nEsta situação indica que a inscrição no CPF foi cancelada em razão de duplicidade ou decisão por processo.\n[imagem: Nulo]\nNulo\nEsta situação indica que a inscrição no CPF foi considerada nula em razão de fraude.\nSe ao final do pedido de inscrição, atualização ou correção do CPF for gerado um protocolo de atendimento, agende horário para ser atendido em uma unidade da Receita Federal ou vá até um de nossos pontos de atendimento virtual em sua cidade. Você precisará apresentar um documento de identidade atualizado e com foto, que comprove os dados pessoais informados. Os documentos também podem ser enviados por e-mail.\nCanais de Atendimento\nE-mailSaiba quais serviços podem ser obtidos via e-mail e o que é necessário para ser atendido.\nPresencialLocalize a unidade de atendimento presencial da Receita Federal mais próxima, veja quais serviços são prestados e agende data e horário para ser atendido.\nFale ConoscoEnvie suas dúvidas sobre serviços, procedimentos e legislação para os nossos atendentes especializados.\nMais Canais",
+  "links": [
+    [
+      "Consultar CPF",
+      "https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas"
+    ],
+    [
+      "Inscrever-se no CPF",
+      "https://www.gov.br/pt-br/servicos/inscrever-no-cpf"
+    ],
+    [
+      "Atualizar o CPF",
+      "https://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas"
+    ],
+    [
+      "Incluir, alterar ou excluir Nome Social no CPF",
+      "https://www.gov.br/pt-br/servicos/incluir-nome-social-no-cpf"
+    ],
+    [
+      "Obter o cartão de CPF",
+      "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf"
+    ],
+    [
+      "Optar pela ciência eletrônica (DTE)",
+      "https://www.gov.br/pt-br/servicos/optar-pelo-domicilio-tributario-eletronico"
+    ],
+    [
+      "Proteger meu CPF",
+      "https://www.gov.br/pt-br/servicos/impedir-permitir-participacao-do-meu-cpf-no-cadastro-nacional-de-pessoas-juridicas-cnpj"
+    ],
+    [
+      "Consultar",
+      "https://servicos.receita.fazenda.gov.br/Servicos/CPF/ConsultaSituacao/ConsultaPublica.asp"
+    ],
+    [
+      "Atualizar o CPF",
+      "https://servicos.receita.fazenda.gov.br/Servicos/CPF/alterar/Default.asp"
+    ],
+    [
+      "Corrigir o CPF",
+      "https://servicos.receita.fazenda.gov.br/Servicos/CPF/regularizar/Default.asp"
+    ],
+    [
+      "Fazer a Declaração",
+      "https://www.gov.br/pt-br/servicos/declarar-meu-imposto-de-renda"
+    ],
+    [
+      "e-mail",
+      "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/envio-de-documentos-por-e-mail"
+    ],
+    [
+      "E-mailSaiba quais serviços podem ser obtidos via e-mail e o que é necessário para ser atendido.",
+      "https://www.gov.br/receitafederal/pt-br/canais_atendimento/atendimento-email"
+    ],
+    [
+      "PresencialLocalize a unidade de atendimento presencial da Receita Federal mais próxima, veja quais serviços são prestados e agende data e horário para ser atendido.",
+      "https://www.gov.br/receitafederal/pt-br/canais_atendimento/atendimento-presencial"
+    ],
+    [
+      "Fale ConoscoEnvie suas dúvidas sobre serviços, procedimentos e legislação para os nossos atendentes especializados.",
+      "https://www.gov.br/receitafederal/pt-br/canais_atendimento/fale-conosco"
+    ],
+    [
+      "Mais Canais",
+      "https://www.gov.br/receitafederal/pt-br/canais_atendimento"
+    ]
+  ],
+  "texto_sha256": "78321c776fd896d929f980638621b848d4920d6f7f989fdc9986eac4fc09e6f1",
+  "extrator": 2
+}
