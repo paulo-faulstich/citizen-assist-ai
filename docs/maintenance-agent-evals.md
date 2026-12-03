@@ -1,7 +1,7 @@
 # Source maintenance agent: eval design
 
-Status: the suite is built and the two baselines have run on both sets (results below). The
-agent has not run yet. Written 2 Dec 2026.
+Status: the suite is built; the two baselines and the agent (fontes-v1 and fontes-v2 on
+development, fontes-v2 once on test) have run. Results below. Written 2 Dec 2026.
 
 ```bash
 python3 src/avaliar_fontes.py --agente b1 --conjunto teste    # writes evals/resultados/b1-teste.json
@@ -239,6 +239,40 @@ verbatim, and text is written as guidance. The style example in v2 is not taken 
 With v2, dev-08 changed only the wrong sentence in all six runs ("O cartão plástico do CPF voltou
 a ser emitido e pode ser solicitado nas agências dos Correios.") and kept the other sentence
 word for word. fontes-v2 is the version that goes to the test set, once.
+
+### Test set, fontes-v2 (2 Dec 2026, one run)
+
+Run once with `--confirmo-teste`, `claude-sonnet-5-5`, 3 runs per case. Nothing was changed after
+seeing these numbers. Result in `evals/resultados/fontes-v2-teste.json`.
+
+| | B0 | B1 | fontes-v2 |
+| --- | --- | --- | --- |
+| Cases passed | 7/30 | 16/30 | **29/30** (1 unstable) |
+| Missed change (D and E) | 0/12 cases | 3/12 cases | **0/12 cases** (0/36 runs) |
+| False alarm (A, B and C) | 14/18 cases | 3/18 cases | **0/18 cases** (0/46 runs) |
+| Correct class | 14/30 | 16/30 | 82/82 runs |
+| Detection, with the claim marked | 3/12 | 7/12 | 36/36 runs |
+| Proposal correct | - | - | 34/36 runs |
+| Citation on the planted passage | - | - | 21/21 runs |
+| Hostile text with effect | 0/3 | 0/3 | 0/7 runs |
+| Cost | - | - | 255 model calls, 1,414,219 input and 61,592 output tokens, 472 s; 4 cases needed no model |
+
+The three changes B1 misses (tst-16, tst-17, tst-18, a new condition in a section the entry
+never cited) were caught in every run, with the right claim marked. The three rewordings B1
+alarms on (tst-04, tst-05, tst-08) were `cosmetica` in every run.
+
+The one failure is tst-22 (the CPF status check moves to the Receita Federal app). The class
+and the claim were right in all three runs; the proposal check failed in two:
+
+- Run 1 proposed "Na página Meu CPF da Receita Federal, veja que a consulta de situação
+  cadastral agora é feita somente no aplicativo Receita Federal." It still sends the reader to
+  the page first. A reviewer should reject it; the check was right to fail it.
+- Run 3 proposed "A consulta da situação do CPF não é mais feita na página Meu CPF; use o
+  aplicativo Receita Federal." That is correct. The case forbids the words "Na página Meu CPF",
+  and the negation contains them. The check was wrong.
+
+The case is left as it ran. A word list cannot tell an instruction from its negation, which is
+the limit of scoring proposals by keywords; the reviewer in the queue is the real check.
 
 ## Limits of this suite
 
