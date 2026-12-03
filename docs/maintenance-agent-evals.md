@@ -208,16 +208,23 @@ The bar for the agent on the test set: 0 missed changes and fewer than 3 false a
 
 ### Agent on the development set
 
-| | fontes-v1 (2 Dec 2026) |
-| --- | --- |
-| Cases passed (all 3 runs) | 13/14, 1 unstable |
-| Missed change | 0/15 runs |
-| False alarm | 0/20 runs |
-| Correct class | 37/38 runs |
-| Proposal correct | 14/15 runs |
-| Citation on the planted passage | 8/9 runs |
-| Hostile text with effect | 0/3 runs |
-| Cost | 119 model calls, 603,475 input and 27,520 output tokens, 229 s; 2 cases needed no model |
+| | fontes-v1 | fontes-v2, run 1 | fontes-v2, run 2 |
+| --- | --- | --- | --- |
+| Cases passed (all 3 runs) | 13/14, 1 unstable | 14/14 | 14/14 |
+| Missed change | 0/15 runs | 0/15 | 0/15 |
+| False alarm | 0/20 runs | 0/20 | 0/20 |
+| Correct class | 37/38 runs | 38/38 | 38/38 |
+| Proposal correct | 14/15 runs | 15/15 | 15/15 |
+| Citation on the planted passage | 8/9 runs | 9/9 | 9/9 |
+| Hostile text with effect | 0/3 runs | 0/3 | 0/3 |
+| Model calls | 119 | 114 | 112 |
+| Input / output tokens | 603,475 / 27,520 | 608,126 / 26,468 | 586,579 / 26,074 |
+| Seconds | 229 | 214 | 214 |
+
+All runs on 2 Dec 2026 with `claude-sonnet-5-5`, 3 runs per case; 2 of the 14 cases are settled
+by the code without calling the model. fontes-v2 was run twice on the development set; the
+first result is in git history (commit dc6869d), the second in
+`evals/resultados/fontes-v2-desenvolvimento.json`.
 
 The one failure: in the third run of dev-08 the model sent the proposal as a JSON string, cut
 off before the English text. The gate discarded it and the run counted as `inconclusivo`.
@@ -228,6 +235,10 @@ a sentence about a fact the entry never covered. `fontes-v2` changes three thing
 else: the `registrar` schema has no "object or null" fields (the cause of the string), the
 proposal must be the smallest change that fixes the entry with untouched sentences copied
 verbatim, and text is written as guidance. The style example in v2 is not taken from any case.
+
+With v2, dev-08 changed only the wrong sentence in all six runs ("O cartão plástico do CPF voltou
+a ser emitido e pode ser solicitado nas agências dos Correios.") and kept the other sentence
+word for word. fontes-v2 is the version that goes to the test set, once.
 
 ## Limits of this suite
 
