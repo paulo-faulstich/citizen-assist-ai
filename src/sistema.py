@@ -97,7 +97,7 @@ def interagir(base, modelo='B', hoje=None):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='Assistente acadêmico não oficial de orientação cidadã.')
+    parser = argparse.ArgumentParser(description='Assistente não oficial de orientação cidadã.')
     parser.add_argument('--base', type=Path, default=RAIZ/'data/base.json')
     modos = parser.add_mutually_exclusive_group()
     modos.add_argument('--pergunta', help='Consulta única; evite dados pessoais e o histórico do shell.')

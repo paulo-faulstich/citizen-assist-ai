@@ -6,8 +6,7 @@ question to one of 15 verified entries and answers with the guidance, the limit 
 say, the official source and the date that source was checked. When it has no entry, it says so.
 
 > **Status:** working prototype, runnable locally. Not production software and not affiliated
-> with any public agency. It started as an academic project for FIAP's Global Solution 2026.2
-> (CitizenTech challenge) and is maintained here as a personal project. Despite the name, **no
+> with any public agency. Maintained as a personal project. Despite the name, **no
 > language model runs when it answers**: search and answers are deterministic. A model runs
 > only in a separate maintenance command that rereads the official pages and proposes updates
 > to the base, each approved by a person; see [Keeping the sources current](#keeping-the-sources-current).
@@ -174,8 +173,7 @@ In practice:
 - The translations were written for this repository and have not been reviewed by a second
   person.
 
-Code identifiers, comments and the knowledge base are in Portuguese, as in the original
-academic project.
+Code identifiers, comments and the knowledge base are in Portuguese.
 
 ## Run it
 

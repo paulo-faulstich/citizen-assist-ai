@@ -220,7 +220,7 @@ def _casar(registros, indice, consulta):
     return [r for score, r in pontuacoes if pontuacoes[0][0] - score < 0.08]
 
 
-AVISO_GERAL = 'Protótipo acadêmico não oficial. Confirme as informações no órgão responsável.'
+AVISO_GERAL = 'Protótipo não oficial. Confirme as informações no órgão responsável.'
 
 
 def formatar(base, resultado, modelo='B'):

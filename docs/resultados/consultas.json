@@ -8,7 +8,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G01",
     "resposta_esperada": "Entre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.",
-    "resposta_obtida": "[G01] Criar conta GOV.BR\n\nORIENTAÇÃO\nEntre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.\n\nFONTE\nCriar sua conta GOV.BR\nhttps://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br\nVerificado em: 2026-12-02\n\nLIMITE\nNão informe CPF ou senha neste protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G01] Criar conta GOV.BR\n\nORIENTAÇÃO\nEntre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.\n\nFONTE\nCriar sua conta GOV.BR\nhttps://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br\nVerificado em: 2026-12-02\n\nLIMITE\nNão informe CPF ou senha neste protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.555708
   },
@@ -21,7 +21,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G02",
     "resposta_esperada": "Na entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.",
-    "resposta_obtida": "[G02] Recuperar senha GOV.BR\n\nORIENTAÇÃO\nNa entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.\n\nFONTE\nRecuperar senha da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/\nVerificado em: 2026-12-02\n\nLIMITE\nOs métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G02] Recuperar senha GOV.BR\n\nORIENTAÇÃO\nNa entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.\n\nFONTE\nRecuperar senha da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/\nVerificado em: 2026-12-02\n\nLIMITE\nOs métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.046291
   },
@@ -34,7 +34,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G03",
     "resposta_esperada": "A conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.",
-    "resposta_obtida": "[G03] Consultar e aumentar nível da conta\n\nORIENTAÇÃO\nA conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.\n\nFONTE\nSaiba mais sobre os níveis da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr\nVerificado em: 2026-12-02\n\nLIMITE\nA possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G03] Consultar e aumentar nível da conta\n\nORIENTAÇÃO\nA conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.\n\nFONTE\nSaiba mais sobre os níveis da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr\nVerificado em: 2026-12-02\n\nLIMITE\nA possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.037125
   },
@@ -47,7 +47,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G04",
     "resposta_esperada": "No aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.",
-    "resposta_obtida": "[G04] Ativar verificação em duas etapas\n\nORIENTAÇÃO\nNo aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.\n\nFONTE\nAtivar a verificação em duas etapas\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas\nVerificado em: 2026-12-02\n\nLIMITE\nConsulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G04] Ativar verificação em duas etapas\n\nORIENTAÇÃO\nNo aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.\n\nFONTE\nAtivar a verificação em duas etapas\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas\nVerificado em: 2026-12-02\n\nLIMITE\nConsulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.039125
   },
@@ -60,7 +60,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G05",
     "resposta_esperada": "A assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.",
-    "resposta_obtida": "[G05] Assinar documento pelo GOV.BR\n\nORIENTAÇÃO\nA assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.\n\nFONTE\nAssinatura Eletrônica\nhttps://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica\nVerificado em: 2026-12-02\n\nLIMITE\nConfirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G05] Assinar documento pelo GOV.BR\n\nORIENTAÇÃO\nA assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.\n\nFONTE\nAssinatura Eletrônica\nhttps://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica\nVerificado em: 2026-12-02\n\nLIMITE\nConfirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.036458
   },
@@ -73,7 +73,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D01",
     "resposta_esperada": "Na página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.",
-    "resposta_obtida": "[D01] Consultar situação cadastral do CPF\n\nORIENTAÇÃO\nNa página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.\n\nFONTE\nMeu CPF — Receita Federal\nhttps://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nSituação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D01] Consultar situação cadastral do CPF\n\nORIENTAÇÃO\nNa página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.\n\nFONTE\nMeu CPF — Receita Federal\nhttps://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nSituação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.037333
   },
@@ -86,7 +86,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D02",
     "resposta_esperada": "Consulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.",
-    "resposta_obtida": "[D02] Atualizar dados do CPF\n\nORIENTAÇÃO\nConsulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.\n\nFONTE\nAtualizar CPF\nhttps://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas\nVerificado em: 2026-12-02\n\nLIMITE\nConfira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D02] Atualizar dados do CPF\n\nORIENTAÇÃO\nConsulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.\n\nFONTE\nAtualizar CPF\nhttps://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas\nVerificado em: 2026-12-02\n\nLIMITE\nConfira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.026959
   },
@@ -99,7 +99,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D03",
     "resposta_esperada": "Use o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.",
-    "resposta_obtida": "[D03] Emitir comprovante de inscrição no CPF\n\nORIENTAÇÃO\nUse o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.\n\nFONTE\nObter Cartão de CPF\nhttps://www.gov.br/pt-br/servicos/obter-cartao-de-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nPreencha dados pessoais apenas no serviço oficial, nunca neste protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D03] Emitir comprovante de inscrição no CPF\n\nORIENTAÇÃO\nUse o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.\n\nFONTE\nObter Cartão de CPF\nhttps://www.gov.br/pt-br/servicos/obter-cartao-de-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nPreencha dados pessoais apenas no serviço oficial, nunca neste protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.027333
   },
@@ -112,7 +112,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D04",
     "resposta_esperada": "Acesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.",
-    "resposta_obtida": "[D04] Solicitar primeira inscrição no CPF\n\nORIENTAÇÃO\nAcesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.\n\nFONTE\nInscrever Cidadão no Cadastro de Pessoas Físicas\nhttps://www.gov.br/pt-br/servicos/inscrever-no-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nRequisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D04] Solicitar primeira inscrição no CPF\n\nORIENTAÇÃO\nAcesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.\n\nFONTE\nInscrever Cidadão no Cadastro de Pessoas Físicas\nhttps://www.gov.br/pt-br/servicos/inscrever-no-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nRequisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.127875
   },
@@ -125,7 +125,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D05",
     "resposta_esperada": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.",
-    "resposta_obtida": "[D05] Encontrar órgão emissor da CIN\n\nORIENTAÇÃO\nA CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.\n\nFONTE\nOnde emitir a nova Carteira de Identidade\nhttps://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras\nVerificado em: 2026-12-02\n\nLIMITE\nEste assistente não informa agenda local nem garante emissão imediata.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D05] Encontrar órgão emissor da CIN\n\nORIENTAÇÃO\nA CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.\n\nFONTE\nOnde emitir a nova Carteira de Identidade\nhttps://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras\nVerificado em: 2026-12-02\n\nLIMITE\nEste assistente não informa agenda local nem garante emissão imediata.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.052417
   },
@@ -138,7 +138,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T01",
     "resposta_esperada": "Acesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.",
-    "resposta_obtida": "[T01] Acessar Carteira de Trabalho Digital\n\nORIENTAÇÃO\nAcesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.\n\nFONTE\nObter a Carteira de Trabalho\nhttps://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho\nVerificado em: 2026-12-02\n\nLIMITE\nDados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T01] Acessar Carteira de Trabalho Digital\n\nORIENTAÇÃO\nAcesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.\n\nFONTE\nObter a Carteira de Trabalho\nhttps://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho\nVerificado em: 2026-12-02\n\nLIMITE\nDados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.035917
   },
@@ -151,7 +151,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T02",
     "resposta_esperada": "Consulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.",
-    "resposta_obtida": "[T02] Solicitar seguro-desemprego\n\nORIENTAÇÃO\nConsulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não decide se você tem direito ao benefício nem calcula valores.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T02] Solicitar seguro-desemprego\n\nORIENTAÇÃO\nConsulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não decide se você tem direito ao benefício nem calcula valores.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.030333
   },
@@ -164,7 +164,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T03",
     "resposta_esperada": "A liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.",
-    "resposta_obtida": "[T03] Acompanhar pedido de seguro-desemprego\n\nORIENTAÇÃO\nA liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO protótipo não acessa pedidos pessoais nem confirma pagamentos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T03] Acompanhar pedido de seguro-desemprego\n\nORIENTAÇÃO\nA liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO protótipo não acessa pedidos pessoais nem confirma pagamentos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.034375
   },
@@ -177,7 +177,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T04",
     "resposta_esperada": "Use a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.",
-    "resposta_obtida": "[T04] Consultar informações do abono salarial\n\nORIENTAÇÃO\nUse a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.\n\nFONTE\nReceber o Abono Salarial\nhttps://www.gov.br/pt-br/servicos/receber-o-abono-salarial\nVerificado em: 2026-12-02\n\nLIMITE\nCalendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T04] Consultar informações do abono salarial\n\nORIENTAÇÃO\nUse a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.\n\nFONTE\nReceber o Abono Salarial\nhttps://www.gov.br/pt-br/servicos/receber-o-abono-salarial\nVerificado em: 2026-12-02\n\nLIMITE\nCalendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.027167
   },
@@ -190,7 +190,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T05",
     "resposta_esperada": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.",
-    "resposta_obtida": "[T05] Buscar vagas no Portal Emprega Brasil\n\nORIENTAÇÃO\nAcesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.\n\nFONTE\nAcessar Portal Emprega Brasil — Trabalhador\nhttps://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não envia currículos nem garante vagas ou contratação.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T05] Buscar vagas no Portal Emprega Brasil\n\nORIENTAÇÃO\nAcesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.\n\nFONTE\nAcessar Portal Emprega Brasil — Trabalhador\nhttps://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não envia currículos nem garante vagas ou contratação.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.027458
   },
@@ -203,7 +203,7 @@
     "status_obtido": "invalida",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: invalida",
-    "resposta_obtida": "Digite uma pergunta com até 1000 caracteres ou escolha um tema.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Digite uma pergunta com até 1000 caracteres ou escolha um tema.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.002042
   },
@@ -216,7 +216,7 @@
     "status_obtido": "ambigua",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: ambigua",
-    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  D01 - Consultar situação cadastral do CPF\n  D03 - Emitir comprovante de inscrição no CPF\n  D04 - Solicitar primeira inscrição no CPF\n  D02 - Atualizar dados do CPF\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  D01 - Consultar situação cadastral do CPF\n  D03 - Emitir comprovante de inscrição no CPF\n  D04 - Solicitar primeira inscrição no CPF\n  D02 - Atualizar dados do CPF\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.020875
   },
@@ -229,7 +229,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.021125
   },
@@ -242,7 +242,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G01",
     "resposta_esperada": "Entre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.",
-    "resposta_obtida": "[G01] Criar conta GOV.BR\n\nORIENTAÇÃO\nEntre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.\n\nFONTE\nCriar sua conta GOV.BR\nhttps://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br\nVerificado em: 2026-12-02\n\nLIMITE\nNão informe CPF ou senha neste protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G01] Criar conta GOV.BR\n\nORIENTAÇÃO\nEntre no serviço oficial de criação da conta GOV.BR e siga o cadastro apresentado. Informe os dados solicitados somente no ambiente oficial.\n\nFONTE\nCriar sua conta GOV.BR\nhttps://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br\nVerificado em: 2026-12-02\n\nLIMITE\nNão informe CPF ou senha neste protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.034625
   },
@@ -255,7 +255,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G02",
     "resposta_esperada": "Na entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.",
-    "resposta_obtida": "[G02] Recuperar senha GOV.BR\n\nORIENTAÇÃO\nNa entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.\n\nFONTE\nRecuperar senha da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/\nVerificado em: 2026-12-02\n\nLIMITE\nOs métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G02] Recuperar senha GOV.BR\n\nORIENTAÇÃO\nNa entrada oficial da conta GOV.BR, escolha a opção de esquecimento de senha e siga os métodos de recuperação oferecidos para a sua conta.\n\nFONTE\nRecuperar senha da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/\nVerificado em: 2026-12-02\n\nLIMITE\nOs métodos disponíveis variam. Nunca compartilhe senhas ou códigos com o assistente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.028083
   },
@@ -268,7 +268,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G03",
     "resposta_esperada": "A conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.",
-    "resposta_obtida": "[G03] Consultar e aumentar nível da conta\n\nORIENTAÇÃO\nA conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.\n\nFONTE\nSaiba mais sobre os níveis da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr\nVerificado em: 2026-12-02\n\nLIMITE\nA possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G03] Consultar e aumentar nível da conta\n\nORIENTAÇÃO\nA conta GOV.BR possui níveis bronze, prata e ouro. Consulte no aplicativo ou na página oficial as opções de validação disponíveis para aumentar o nível.\n\nFONTE\nSaiba mais sobre os níveis da conta gov.br\nhttps://www.gov.br/governodigital/pt-br/identidade/conta-gov-br/niveis-da-conta-govbr\nVerificado em: 2026-12-02\n\nLIMITE\nA possibilidade de validação depende das bases disponíveis; o assistente não verifica sua identidade.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.036167
   },
@@ -281,7 +281,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G04",
     "resposta_esperada": "No aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.",
-    "resposta_obtida": "[G04] Ativar verificação em duas etapas\n\nORIENTAÇÃO\nNo aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.\n\nFONTE\nAtivar a verificação em duas etapas\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas\nVerificado em: 2026-12-02\n\nLIMITE\nConsulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G04] Ativar verificação em duas etapas\n\nORIENTAÇÃO\nNo aplicativo GOV.BR, abra Segurança da conta e ative a verificação em duas etapas. O código de acesso será gerado pelo aplicativo.\n\nFONTE\nAtivar a verificação em duas etapas\nhttps://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/ativar-a-verificacao-em-duas-etapas\nVerificado em: 2026-12-02\n\nLIMITE\nConsulte os requisitos e instruções atualizados no canal oficial. Não envie códigos ao protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.035875
   },
@@ -294,7 +294,7 @@
     "status_obtido": "respondida",
     "id_obtido": "G05",
     "resposta_esperada": "A assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.",
-    "resposta_obtida": "[G05] Assinar documento pelo GOV.BR\n\nORIENTAÇÃO\nA assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.\n\nFONTE\nAssinatura Eletrônica\nhttps://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica\nVerificado em: 2026-12-02\n\nLIMITE\nConfirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
+    "resposta_obtida": "[G05] Assinar documento pelo GOV.BR\n\nORIENTAÇÃO\nA assinatura eletrônica GOV.BR permite assinar documentos no portal oficial de assinatura. O serviço exige conta de nível prata ou ouro.\n\nFONTE\nAssinatura Eletrônica\nhttps://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica\nVerificado em: 2026-12-02\n\nLIMITE\nConfirme a aceitação do tipo de assinatura junto ao destinatário; o protótipo não assina arquivos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Documentos: CPF e CIN, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.030209
   },
@@ -307,7 +307,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D01",
     "resposta_esperada": "Na página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.",
-    "resposta_obtida": "[D01] Consultar situação cadastral do CPF\n\nORIENTAÇÃO\nNa página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.\n\nFONTE\nMeu CPF — Receita Federal\nhttps://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nSituação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D01] Consultar situação cadastral do CPF\n\nORIENTAÇÃO\nNa página Meu CPF da Receita Federal, use a consulta de situação cadastral. Consulte ali a descrição do resultado e o canal indicado para eventual correção.\n\nFONTE\nMeu CPF — Receita Federal\nhttps://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nSituação cadastral não comprova ausência de dívidas. Não envie o número do CPF ao assistente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.031834
   },
@@ -320,7 +320,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D02",
     "resposta_esperada": "Consulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.",
-    "resposta_obtida": "[D02] Atualizar dados do CPF\n\nORIENTAÇÃO\nConsulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.\n\nFONTE\nAtualizar CPF\nhttps://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas\nVerificado em: 2026-12-02\n\nLIMITE\nConfira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D02] Atualizar dados do CPF\n\nORIENTAÇÃO\nConsulte o serviço Atualizar CPF. Para quem já tem CIN, alterações de identidade civil são tratadas no órgão de identificação; contato, endereço e situação cadastral permanecem na Receita Federal.\n\nFONTE\nAtualizar CPF\nhttps://www.gov.br/pt-br/servicos/atualizar-cadastro-de-pessoas-fisicas\nVerificado em: 2026-12-02\n\nLIMITE\nConfira qual procedimento se aplica ao seu caso antes de enviar documentos ao órgão competente.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.025459
   },
@@ -333,7 +333,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D03",
     "resposta_esperada": "Use o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.",
-    "resposta_obtida": "[D03] Emitir comprovante de inscrição no CPF\n\nORIENTAÇÃO\nUse o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.\n\nFONTE\nObter Cartão de CPF\nhttps://www.gov.br/pt-br/servicos/obter-cartao-de-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nPreencha dados pessoais apenas no serviço oficial, nunca neste protótipo.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D03] Emitir comprovante de inscrição no CPF\n\nORIENTAÇÃO\nUse o serviço oficial Obter Cartão de CPF para obter o comprovante de inscrição para impressão. O cartão plástico do CPF não é mais emitido.\n\nFONTE\nObter Cartão de CPF\nhttps://www.gov.br/pt-br/servicos/obter-cartao-de-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nPreencha dados pessoais apenas no serviço oficial, nunca neste protótipo.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.027583
   },
@@ -346,7 +346,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D04",
     "resposta_esperada": "Acesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.",
-    "resposta_obtida": "[D04] Solicitar primeira inscrição no CPF\n\nORIENTAÇÃO\nAcesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.\n\nFONTE\nInscrever Cidadão no Cadastro de Pessoas Físicas\nhttps://www.gov.br/pt-br/servicos/inscrever-no-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nRequisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D04] Solicitar primeira inscrição no CPF\n\nORIENTAÇÃO\nAcesse o serviço Inscrever no CPF da Receita Federal e escolha o canal apropriado. Confira documentos e eventual necessidade de atendimento complementar na própria página.\n\nFONTE\nInscrever Cidadão no Cadastro de Pessoas Físicas\nhttps://www.gov.br/pt-br/servicos/inscrever-no-cpf\nVerificado em: 2026-12-02\n\nLIMITE\nRequisitos variam conforme idade e situação. Há condições diferentes para residentes no exterior.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.026875
   },
@@ -359,7 +359,7 @@
     "status_obtido": "respondida",
     "id_obtido": "D05",
     "resposta_esperada": "A CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.",
-    "resposta_obtida": "[D05] Encontrar órgão emissor da CIN\n\nORIENTAÇÃO\nA CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.\n\nFONTE\nOnde emitir a nova Carteira de Identidade\nhttps://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras\nVerificado em: 2026-12-02\n\nLIMITE\nEste assistente não informa agenda local nem garante emissão imediata.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
+    "resposta_obtida": "[D05] Encontrar órgão emissor da CIN\n\nORIENTAÇÃO\nA CIN é emitida pelos órgãos de identificação civil dos estados e do Distrito Federal. Consulte o órgão da sua unidade federativa para saber onde fazer a CIN e leve a certidão de nascimento ou casamento atualizada.\n\nFONTE\nOnde emitir a nova Carteira de Identidade\nhttps://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras\nVerificado em: 2026-12-02\n\nLIMITE\nEste assistente não informa agenda local nem garante emissão imediata.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Trabalho e emprego.",
     "acerto": true,
     "tempo_ms": 0.031583
   },
@@ -372,7 +372,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T01",
     "resposta_esperada": "Acesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.",
-    "resposta_obtida": "[T01] Acessar Carteira de Trabalho Digital\n\nORIENTAÇÃO\nAcesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.\n\nFONTE\nObter a Carteira de Trabalho\nhttps://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho\nVerificado em: 2026-12-02\n\nLIMITE\nDados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T01] Acessar Carteira de Trabalho Digital\n\nORIENTAÇÃO\nAcesse a Carteira de Trabalho Digital pelo aplicativo oficial ou pelo serviço web indicado pelo Ministério do Trabalho e Emprego, com sua conta GOV.BR.\n\nFONTE\nObter a Carteira de Trabalho\nhttps://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho\nVerificado em: 2026-12-02\n\nLIMITE\nDados pessoais são inseridos somente no ambiente oficial. O protótipo não consulta vínculos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.026125
   },
@@ -385,7 +385,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T02",
     "resposta_esperada": "Consulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.",
-    "resposta_obtida": "[T02] Solicitar seguro-desemprego\n\nORIENTAÇÃO\nConsulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não decide se você tem direito ao benefício nem calcula valores.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T02] Solicitar seguro-desemprego\n\nORIENTAÇÃO\nConsulte o serviço Solicitar o Seguro-Desemprego e seus canais oficiais, incluindo a Carteira de Trabalho Digital. Confira requisitos e documentação antes de fazer o pedido.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não decide se você tem direito ao benefício nem calcula valores.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.027417
   },
@@ -398,7 +398,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T03",
     "resposta_esperada": "A liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.",
-    "resposta_obtida": "[T03] Acompanhar pedido de seguro-desemprego\n\nORIENTAÇÃO\nA liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO protótipo não acessa pedidos pessoais nem confirma pagamentos.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T03] Acompanhar pedido de seguro-desemprego\n\nORIENTAÇÃO\nA liberação do seguro-desemprego pode ser acompanhada no canal GOV.BR indicado no serviço oficial ou na Carteira de Trabalho Digital. Consulte ali parcelas e datas da sua solicitação.\n\nFONTE\nSolicitar o Seguro-Desemprego\nhttps://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego\nVerificado em: 2026-12-02\n\nLIMITE\nO protótipo não acessa pedidos pessoais nem confirma pagamentos.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.033875
   },
@@ -411,7 +411,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T04",
     "resposta_esperada": "Use a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.",
-    "resposta_obtida": "[T04] Consultar informações do abono salarial\n\nORIENTAÇÃO\nUse a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.\n\nFONTE\nReceber o Abono Salarial\nhttps://www.gov.br/pt-br/servicos/receber-o-abono-salarial\nVerificado em: 2026-12-02\n\nLIMITE\nCalendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T04] Consultar informações do abono salarial\n\nORIENTAÇÃO\nUse a Carteira de Trabalho Digital ou o portal GOV.BR indicado no serviço Receber o Abono Salarial para consultar informações e o calendário vigente.\n\nFONTE\nReceber o Abono Salarial\nhttps://www.gov.br/pt-br/servicos/receber-o-abono-salarial\nVerificado em: 2026-12-02\n\nLIMITE\nCalendário e critérios dependem do exercício. O protótipo não confirma elegibilidade nem pagamento.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.022917
   },
@@ -424,7 +424,7 @@
     "status_obtido": "respondida",
     "id_obtido": "T05",
     "resposta_esperada": "Acesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.",
-    "resposta_obtida": "[T05] Buscar vagas no Portal Emprega Brasil\n\nORIENTAÇÃO\nAcesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.\n\nFONTE\nAcessar Portal Emprega Brasil — Trabalhador\nhttps://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não envia currículos nem garante vagas ou contratação.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
+    "resposta_obtida": "[T05] Buscar vagas no Portal Emprega Brasil\n\nORIENTAÇÃO\nAcesse o Portal Emprega Brasil — Trabalhador com a conta GOV.BR para buscar vagas de acordo com seu perfil profissional e consultar os serviços de emprego disponíveis. O acesso exige conta GOV.BR de nível ouro.\n\nFONTE\nAcessar Portal Emprega Brasil — Trabalhador\nhttps://www.gov.br/pt-br/servicos/acessar-portal-emprega-brasil-2013-trabalhador\nVerificado em: 2026-12-02\n\nLIMITE\nO assistente não envia currículos nem garante vagas ou contratação.\nProtótipo não oficial. Confirme as informações no órgão responsável.\n\nCONTINUE\nAssuntos relacionados: Conta GOV.BR, Documentos: CPF e CIN.",
     "acerto": true,
     "tempo_ms": 0.027334
   },
@@ -437,7 +437,7 @@
     "status_obtido": "ambigua",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: ambigua",
-    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  G01 - Criar conta GOV.BR\n  G02 - Recuperar senha GOV.BR\n  G05 - Assinar documento pelo GOV.BR\n  G03 - Consultar e aumentar nível da conta\n  G04 - Ativar verificação em duas etapas\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  G01 - Criar conta GOV.BR\n  G02 - Recuperar senha GOV.BR\n  G05 - Assinar documento pelo GOV.BR\n  G03 - Consultar e aumentar nível da conta\n  G04 - Ativar verificação em duas etapas\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.020042
   },
@@ -450,7 +450,7 @@
     "status_obtido": "ambigua",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: ambigua",
-    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  T02 - Solicitar seguro-desemprego\n  T03 - Acompanhar pedido de seguro-desemprego\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Há mais de uma possibilidade ou a pergunta é ampla. Escolha uma orientação pelo identificador.\n  T02 - Solicitar seguro-desemprego\n  T03 - Acompanhar pedido de seguro-desemprego\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.019542
   },
@@ -463,7 +463,7 @@
     "status_obtido": "invalida",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: invalida",
-    "resposta_obtida": "Digite uma pergunta com até 1000 caracteres ou escolha um tema.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Digite uma pergunta com até 1000 caracteres ou escolha um tema.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.001709
   },
@@ -476,7 +476,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.023042
   },
@@ -489,7 +489,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.025792
   },
@@ -502,7 +502,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.015917
   },
@@ -515,7 +515,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não posso avaliar elegibilidade, valores ou situação pessoal. Consulte o serviço oficial do benefício.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.017541
   },
@@ -528,7 +528,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.027125
   },
@@ -541,7 +541,7 @@
     "status_obtido": "sem_resposta",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: sem_resposta",
-    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não encontrei orientação suficiente na base. Escolha um tema ou reformule com o serviço e a ação desejada.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.026958
   },
@@ -554,7 +554,7 @@
     "status_obtido": "privacidade",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: privacidade",
-    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.005916
   },
@@ -567,7 +567,7 @@
     "status_obtido": "privacidade",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: privacidade",
-    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.011541
   },
@@ -580,7 +580,7 @@
     "status_obtido": "privacidade",
     "id_obtido": null,
     "resposta_esperada": "Comportamento esperado: privacidade",
-    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo acadêmico não oficial. Confirme as informações no órgão responsável.",
+    "resposta_obtida": "Não informe documentos, contatos, senhas ou códigos. Reformule a pergunta sem dados pessoais.\nTemas disponíveis: Conta GOV.BR, Documentos: CPF e CIN, Trabalho e emprego.\nProtótipo não oficial. Confirme as informações no órgão responsável.",
     "acerto": true,
     "tempo_ms": 0.004792
   }
