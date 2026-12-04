@@ -15,10 +15,10 @@ say, the official source and the date that source was checked. When it has no en
 ![Answer screen: the guidance, a warning about personal data, the official GOV.BR source and the date it was checked](docs/screenshots/answer.png)
 
 Walkthrough in two parts, the assistant and then the source-maintenance agent
-([video, 3 min](docs/media/walkthrough.mp4)), recorded on the local app. The review screen in the
+([video, 3.5 min](docs/media/walkthrough.mp4)), recorded on the local app. The review screen in the
 second part shows the agent's real proposals from the check of 2 December 2026.
 
-https://github.com/user-attachments/assets/b9646bdd-0f7e-4fde-9771-90e15e244004
+https://github.com/user-attachments/assets/11cdd996-f3ac-4dc0-910b-51ae2f348549
 
 ## The problem
 

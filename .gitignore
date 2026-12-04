@@ -29,3 +29,6 @@ data/manutencao/decididos/
 .idea/
 .DS_Store
 Thumbs.db
+
+# How the walkthrough video is made: scripts, card texts and the raw recording
+video/
