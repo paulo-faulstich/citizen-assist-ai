@@ -11,13 +11,17 @@ say, the official source and the date that source was checked. When it has no en
 > only in a separate maintenance command that rereads the official pages and proposes updates
 > to the base, each approved by a person; see [Keeping the sources current](#keeping-the-sources-current).
 
-![Answer screen: the guidance, a warning about personal data, the official GOV.BR source and the date it was checked](docs/screenshots/answer.png)
+<details>
+<summary><picture><img src="docs/media/demo.svg" width="95%" alt="Expand the Citizen Assist AI demo (3:33)"></picture></summary>
 
-Walkthrough in two parts, the assistant and then the source-maintenance agent
-([video, 3.5 min](docs/media/walkthrough.mp4)), recorded on the local app. The review screen in the
+https://github.com/user-attachments/assets/2d73ed21-79b4-4de6-990c-55a98a797a40
+
+Walkthrough in two parts, the assistant and then the source-maintenance agent, recorded on the local app. The review screen in the
 second part shows the agent's real proposals from the check of 2 December 2026.
 
-https://github.com/user-attachments/assets/11cdd996-f3ac-4dc0-910b-51ae2f348549
+![Answer screen: the guidance, a warning about personal data, the official GOV.BR source and the date it was checked](docs/screenshots/answer.png)
+
+</details>
 
 ## The problem
 
